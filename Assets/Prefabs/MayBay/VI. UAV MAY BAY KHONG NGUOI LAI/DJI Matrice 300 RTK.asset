@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: DJI Matrice 300 RTK
+  m_EditorClassIdentifier: 
+  aircraftName: DJI Matrice 300 RTK
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI Matrice 300
+    RTK.prefab
+  prefab: {fileID: 7631996290042992558, guid: 71ea01eb221bf934e8ec0531d277bb0a, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Drone c\xF4ng
+    nghi\u1EC7p c\u1EE1 l\u1EDBn, khung g\u1EADp\n- Ch\xE2n \u0111\xE1p cao, th\xE2n
+    ch\u1EAFc ch\u1EAFn\n- Nhi\u1EC1u v\u1ECB tr\xED g\u1EAFn gimbal/c\u1EA3m bi\u1EBFn\n-
+    Thi\u1EBFt k\u1EBF ch\u1ED1ng n\u01B0\u1EDBc, ch\u1ED1ng b\u1EE5i\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- Th\u1EDDi gian bay t\u1ED1i \u0111a ~55 ph\xFAt\n-
+    \u0110\u1ECBnh v\u1ECB RTK + GNSS \u0111a h\u1EC7\n- Bay \u1ED5n \u0111\u1ECBnh
+    trong gi\xF3 m\u1EA1nh\n- Ho\u1EA1t \u0111\u1ED9ng \u0111\u01B0\u1EE3c trong
+    m\xF4i tr\u01B0\u1EDDng kh\u1EAFc nghi\u1EC7t\n3. V\u0169 kh\xED \u2013 trang
+    b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED\n- Mang \u0111\u01B0\u1EE3c
+    nhi\u1EC1u payload: camera zoom, camera nhi\u1EC7t, lidar\n- T\u1EA3i tr\u1ECDng
+    t\u1ED1i \u0111a ~2,7 kg\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    DJI Matrice 300 RTK\n- Nh\xE0 s\u1EA3n xu\u1EA5t: DJI\n- Qu\u1ED1c gia s\u1EA3n
+    xu\u1EA5t: Trung Qu\u1ED1c"

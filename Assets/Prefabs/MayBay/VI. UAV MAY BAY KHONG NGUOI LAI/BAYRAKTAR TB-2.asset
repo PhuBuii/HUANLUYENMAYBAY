@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: BAYRAKTAR TB-2
+  m_EditorClassIdentifier: 
+  aircraftName: BAYRAKTAR TB-2
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/BAYRAKTAR TB-2.prefab
+  prefab: {fileID: 6746454967556146295, guid: 4e74377f40850f44ea40a9eda7346841, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\xE1nh
+    c\u1ED1 \u0111\u1ECBnh c\u1EE1 trung, th\xE2n thon d\xE0i\n- \u0110\u1ED9ng c\u01A1
+    c\xE1nh qu\u1EA1t \u0111\u1EA9y ph\xEDa sau (pusher)\n- \u0110u\xF4i ch\u1EEF
+    V ng\u01B0\u1EE3c, c\xE0ng \u0111\xE1p ba b\xE1nh c\u1ED1 \u0111\u1ECBnh\n- Th\u01B0\u1EDDng
+    th\u1EA5y th\xE1p c\u1EA3m bi\u1EBFn EO/IR d\u01B0\u1EDBi m\u0169i v\xE0 gi\xE1
+    treo v\u0169 kh\xED d\u01B0\u1EDBi c\xE1nh\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    UAV \u0111a nhi\u1EC7m MALE: trinh s\xE1t, gi\xE1m s\xE1t v\xE0 t\u1EA5n c\xF4ng
+    ch\xEDnh x\xE1c\n- Th\u1EDDi gian bay d\xE0i, ho\u1EA1t \u0111\u1ED9ng ng\xE0y/\u0111\xEAm\n-
+    \u0110i\u1EC1u khi\u1EC3n ngo\xE0i t\u1EA7m nh\xECn (t\xF9y c\u1EA5u h\xECnh),
+    truy\u1EC1n video th\u1EDDi gian th\u1EF1c\n- H\u1ED7 tr\u1EE3 ch\u1EC9 th\u1ECB
+    m\u1EE5c ti\xEAu cho ph\xE1o binh/kh\xF4ng qu\xE2n v\xE0 t\u1EA5n c\xF4ng \u0111\u1ED9c
+    l\u1EADp\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Mang bom/t\xEAn l\u1EEDa d\u1EABn \u0111\u01B0\u1EDDng h\u1EA1ng nh\u1EB9 (MAM-L,
+    MAM-C\u2026)\n- Trang b\u1ECB c\u1EA3m bi\u1EBFn EO/IR, laser ch\u1EC9 th\u1ECB
+    m\u1EE5c ti\xEAu\n- H\u1EC7 th\u1ED1ng li\xEAn k\u1EBFt d\u1EEF li\u1EC7u, tr\u1EA1m
+    \u0111i\u1EC1u khi\u1EC3n m\u1EB7t \u0111\u1EA5t\n- T\u1EA3i h\u1EEFu \xEDch
+    k\u1EBFt h\u1EE3p c\u1EA3m bi\u1EBFn + v\u0169 kh\xED v\u1EDBi nhi\u1EC1u \u0111i\u1EC3m
+    treo d\u01B0\u1EDBi c\xE1nh\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Bayraktar TB-2\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Th\u1ED5
+    Nh\u0129 K\u1EF3 (Baykar)"

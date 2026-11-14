@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: B-2
+  m_EditorClassIdentifier: 
+  aircraftName: B-2
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/1. MAY BAY NEM BOM CHIEN LUOC/B-2.prefab
+  prefab: {fileID: 1341636578632265617, guid: c56cbe86af26fb24d83894244714d9cd, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc; \u0111\u1EA7u b\u1EB9p, g\u1EA7n nh\u01B0 h\xECnh thoi; bu\u1ED3ng
+    l\xE1i cao; 4 c\u1EEDa h\xFAt kh\xED k\u1EB9p hai b\xEAn th\xE2n tr\xEAn c\xE1nh
+    (m\u1ED7i b\xEAn 2 c\u1EEDa); c\xE1nh gi\u1EEFa th\xE2n; kh\xF4ng c\xF3 \u0111u\xF4i
+    \u0111\u1EE9ng.\r\n- Nh\xECn ng\u1EEDa: \u0111\u1EA7u ch\xF3p nh\u1ECDn; th\xE2n
+    h\xECnh tam gi\xE1c li\u1EC1n c\xE1nh, m\xFAt c\xE1nh h\xECnh ch\u1EEF nh\u1EADt;
+    \u0111u\xF4i nh\u1ECDn; g\u1EA5p kh\xFAc.\r\n- Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn
+    m\xFAp \u0111\u1EC1u; th\xE2n nh\u1ECDn v\u1EC1 ph\xEDa \u0111u\xF4i.\r\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\r\n- T\u1ED5 bay: 2 ng\u01B0\u1EDDi.\r\n- Th\xE2n
+    d\xE0i: 21,03m.\r\n- S\u1EA3i c\xE1nh: 52,43m.\r\n- Chi\u1EC1u cao: 5,18m.\r\n-
+    \u0110\u1ED9ng c\u01A1: 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\r\n- Vmax:
+    1.188km/h; Vtb: 800 \u0111\u1EBFn 900km/h (222 \u0111\u1EBFn 250m/s).\r\n- Hmax:
+    15.240m; Htb: 6.000m.\r\n- T\u1EA7m bay xa: 12.000km (kh\xF4ng ti\u1EBFp d\u1EA7u).\r\n                           
+    18.530km (1 l\u1EA7n ti\u1EBFp d\u1EA7u).\r\n3. V\u0169 kh\xED - trang b\u1ECB
+    - s\u1EE9c ch\u1EDF\r\n- S\u1EE9c ch\u1EDF: 18.144kg bom \u0111\u1EA1n g\u1ED3m:
+    16 t\xEAn l\u1EEDa AGM-129 ho\u1EB7c 16 bom h\u1EA1t nh\xE2n B-61, B-83; ho\u1EB7c
+    bom xung \u0111i\u1EC7n t\u1EEB \u201CBoml\u201D; ho\u1EB7c 80 bom th\u01B0\u1EDDng;
+    \u0111\u1EA1n th\xF4ng minh JDAM.\r\n- H\u1EC7 th\u1ED1ng \u0111\u1ECBnh v\u1ECB
+    GPS; rada t\xE0ng h\xECnh AN/APQ-181 c\xF3 20 ch\u1EBF \u0111\u1ED9 trong \u0111\xF3
+    c\xF3 ch\u1EBF \u0111\u1ED9 bay b\xE1m \u0111\u1ECBa h\xECnh; m\xE1y thu \u0111\u1ECBnh
+    v\u1ECB ra\u0111a \u0111\u1ED1i ph\u01B0\u01A1ng; thi\u1EBFt di\u1EC7n ph\u1EA3n
+    x\u1EA1 rada kho\u1EA3ng 0,15m.\r\n4. Ghi ch\xFA\r\nB-2 l\xE0 m\xE1y bay n\xE9m
+    bom chi\u1EBFn l\u01B0\u1EE3c t\xE0ng h\xECnh do M\u1EF9 s\u1EA3n xu\u1EA5t.
+    \u0110\xE3 \u0111\u01B0\u1EE3c M\u1EF9 b\u1EAFt \u0111\u1EA7u s\u1EED d\u1EE5ng
+    trong chi\u1EBFn tranh Nam T\u01B0, I-r\u1EAFc.\r"

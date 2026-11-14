@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: P-3
+  m_EditorClassIdentifier: 
+  aircraftName: P-3
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/P-3.prefab
+  prefab: {fileID: 5479888247607932985, guid: 0ba076d5a358d754ab7b1d066dc1b4e1, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u tr\xF2n; c\xE1nh d\u01B0\u1EDBi th\xE2n, c\xF3
+    g\xF3c ng\u1EEDa; 4 \u0111\u1ED9ng c\u01A1 hai b\xEAn c\xE1nh; \u0111u\xF4i d\u1EE9ng
+    \u0111\u01A1n, \u0111u\xF4i ngang tr\xEAn th\xE2n c\xF3 g\xF3c ng\u1EEDa.\_\r\n-
+    Nh\xECn ng\u1EEDa, \u0111\u1EA7u t\xF9; th\xE2n d\xE0i to; c\xE1nh m\xE9p tr\u01B0\u1EDBc
+    b\u1EB1ng, v\xE1t sau; 4 \u0111\u1ED9ng c\u01A1 nh\xF4 ra tr\u01B0\u1EDBc; \u0111u\xF4i
+    ngang v\xE1t \u0111\u1EC1u; ch\xF3p \u0111u\xF4i nh\u1ECF d\xE0i ra sau.\_\r\n-
+    Nh\xECn ngang: \u0111\u1EA7u t\xF9; th\xE2n to; b\u1EE5ng sau v\xE1t l\xEAn;
+    \u0111u\xF4i \u0111\u1EE9ng m\xE9p tr\u01B0\u1EDBc c\xF3 via; \u0111u\xF4i v\xE1t
+    nh\u1ECDn theo th\xE2n ra sau.\_\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n-
+    T\u1ED5 bay: 10 \u0111\u1EBFn 11 ng\u01B0\u1EDDi (c\xF9ng k\xEDp ph\u1EE5 thay
+    nhau ho\u1EA1t \u0111\u1ED9ng).\r\n- Th\xE2n d\xE0i: 35,64m.\_\r\n- S\u1EA3i
+    c\xE1nh: 30,37m.\_\r\n- Chi\u1EC1u cao: 10,29m.\_\r\n- \u0110\u1ED9ng c\u01A1:
+    4 \u0111\u1ED9ng c\u01A1 c\xE1nh qu\u1EA1t.\_\r\n- Vmax: 808km/h; Vtb: 600km/h
+    (167m/s); Vkc: 9,9m/s.\_\r\n- Hmax: 8.625m; Htb: 4.500 \u0111\u1EBFn 6.000m.\_\r\n-
+    T\u1EA7m bay xa: 8.945km.\_\r\n- B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 3.000km.\_\r\n-
+    Th\u1EDDi gian ho\u1EA1t \u0111\u1ED9ng: 12h (17h v\u1EDBi 2 \u0111\u1ED9ng c\u01A1).\_\r\n3.
+    V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\_\r\n- 8.730kg bom (2.265
+    m\xECn, 11 bom xuy\xEAn, 8 thu\u1EF7 l\xF4i ho\u1EB7c 2 bom h\u1EA1t nh\xE2n
+    + 4 thu\u1EF7 l\xF4i v\xE0 t\xEAn l\u1EEDa).\_\r\n- Ra\u0111a c\u1EA3nh gi\u1EDBi
+    APQ-115 (qu\xE9t 360), rada do cao APN-141 m\xE1y trinh s\xE1t ng\u1EA7m ASA-64,
+    m\xE1y nhi\u1EC5u ALQ: 78, 165...\_\r\n4. Ghi ch\xFA\_\r\nP-3 l\xE0 m\xE1y bay
+    trinh s\xE1t ch\u1ED1ng ng\u1EA7m c\u1EE7a h\u1EA3i qu\xE2n M\u1EF9, do M\u1EF9
+    s\u1EA3n xu\u1EA5t; EP-3 (c\u1EA3i ti\u1EBFn t\u1EEB P-3, c\xF3 anten tr\xEAn
+    l\u01B0ng) trinh s\xE1t di\u1EC7n c\xF3 m\xE1y ch\u1EE5p \u1EA3nh ng\xE0y v\xE0
+    \u0111\xEAm, kh\xF4ng mang v\u0169 kh\xED; trang b\u1ECB m\xE0 thu ph\xE1t v\xF4
+    tuy\u1EBFn di\u1EC7n, 4 m\xE1y t\xEDnh di\u1EC7n t\u1EED, m\xE1y ph\xE1t hi\u1EC7n
+    t\u1EA7n s\u1ED1 ALR-60... M\u1EF9 th\u01B0\u1EDDng xuy\xEAn s\u1EED d\u1EE5ng
+    trinh s\xE1t \u1EDF bi\u1EC3n \u0110\xF4ng.\_\r"

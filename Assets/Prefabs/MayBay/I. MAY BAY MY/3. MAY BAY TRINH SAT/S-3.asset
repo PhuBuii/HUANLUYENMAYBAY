@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: S-3
+  m_EditorClassIdentifier: 
+  aircraftName: S-3
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/S-3.prefab
+  prefab: {fileID: 2323650729427561793, guid: c01b373cd98d1e54abd9210f5e8e0f16, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\_\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u vu\xF4ng; c\u1EA3nh tr\xEAn th\xE2n; 2 \u0111\u1ED9ng
+    c\u01A1 treo d\u01B0\u1EDBi c\xE1nh; \u0111u\xF4i \u0111\u1EE9ng \u0111\u01A1n;
+    \u0111u\xF4i ngang tr\xEAn th\xE2n, c\xF3 g\xF3c ng\u1EEDa,\_\r\n- Nh\xECn ng\u1EEDa:
+    \u0111\u1EA7u t\xF9; th\xE2n to h\xECnh b\u1EA7u d\u1EE5c; c\xE1nh v\xE1t tr\u01B0\u1EDBc,
+    sau b\u1EB1ng, m\xFAt c\xE1nh b\u1EB1ng; 2 \u0111\u1ED9ng c\u01A1 nh\xF4 ra tr\u01B0\u1EDBc
+    c\xE1nh; \u0111u\xF4i ngang v\xE1t tr\u01B0\u1EDBc, m\xE9p sau b\u1EB1ng.\_\r\n-
+    Nh\xECn ngang: \u0111\u1EA7u t\xF9; bu\u1ED3ng l\xE1i ngang th\xE2n, b\u1EE5ng
+    sau v\xE1t v\u1EC1 \u0111u\xF4i, \u0111u\xF4i \u0111\u1EE9ng cao, ng\u1EA3 ra
+    sau.\_\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n- T\u1ED5 bay: 4 ng\u01B0\u1EDDi.\_\r\n-
+    S\u1EA3i c\xE1nh: 20,93m.\_\r\n- Th\xE2n d\xE0i: 16,26m.\_\r\n- Chi\u1EC1u cao:
+    6,93m.\_\r\n- \u0110\u1ED9ng c\u01A1: 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\_\r\n-
+    Vmax: 834km/h; Vtb: 650km/h (180m/s); Vkc: 15,7m/s.\_\r\n- Hmax: 10.670m; Htb:
+    3.000 \u0111\u1EBFn 5.000m.\_\r\n- T\u1EA7m bay xa: 5.558km (khi chi\u1EBFn \u0111\u1EA5u:
+    3.700km).\_\r\n- B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 1.900km (chi\u1EBFn
+    \u0111\u1EA5u: 1.300km).\r\n- Th\u1EDDi gian ho\u1EA1t \u0111\u1ED9ng: 6 \u0111\u1EBFn
+    8h.\_\r\n3. V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\_\r\n- S\u1EE9c
+    ch\u1EDF: 4 bom ph\xE1 MK-86, thu\u1EF7 l\xF4i MK-40 ho\u1EB7c bom xuy\xEAn MK-54,
+    4 min MK-53, bom VRU-11-A ho\u1EB7c 2 th\xF9ng r\u1ED1c k\xE9t LAU-65A.\_\r\n-
+    Ra\u0111a c\u1EA3nh gi\u1EDBi \u0111\xF3 cao APN-201; Tacan ARN-84; h\u1EC7 th\u1ED1ng
+    trinh s\xE1t ng\u1EA7m ANJAPS-116, SAQ-81, ANH-85.\_\r\n4. Ghi ch\xFA\_\r\nS-3
+    l\xE0 m\xE1y bay trinh s\xE1t, ch\u1ED1ng ng\u1EA7m c\u1EE7a h\u1EA3i qu\xE2n
+    M\u1EF9, do M\u1EF9 s\u1EA3n xu\u1EA5t; trang b\u1ECB cho c\xE1c t\xE0u s\xE2n
+    bay.\r"

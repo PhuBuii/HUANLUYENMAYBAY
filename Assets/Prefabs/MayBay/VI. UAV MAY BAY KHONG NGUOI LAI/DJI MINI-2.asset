@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: DJI MINI-2
+  m_EditorClassIdentifier: 
+  aircraftName: DJI MINI-2
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI MINI-2.prefab
+  prefab: {fileID: 5360942546185601102, guid: 8d798578341e55c489ab691d13e34798, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Drone quadcopter
+    si\xEAu nh\u1ECF, th\xE2n g\u1EA5p g\u1ECDn\n- Tr\u1ECDng l\u01B0\u1EE3ng d\u01B0\u1EDBi
+    249 g\n- 4 c\xE1nh qu\u1EA1t, camera gimbal 3 tr\u1EE5c ph\xEDa tr\u01B0\u1EDBc\n-
+    Kh\xF4ng c\xF3 c\u1EA3m bi\u1EBFn tr\xE1nh v\u1EADt c\u1EA3n to\xE0n h\u01B0\u1EDBng\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Th\u1EDDi gian bay t\u1ED1i \u0111a ~31
+    ph\xFAt\n- Truy\u1EC1n h\xECnh \u1EA3nh OcuSync 2.0, t\u1EA7m xa ~10 km\n- \u0110\u1ECBnh
+    v\u1ECB GPS + GLONASS + Galileo\n- Quay video 4K, gi\u1EEF v\u1ECB tr\xED \u1ED5n
+    \u0111\u1ECBnh b\u1EB1ng GPS\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED\n- Trang b\u1ECB camera CMOS 12 MP,
+    gimbal 3 tr\u1EE5c\n- Kh\xF4ng c\xF3 kh\u1EA3 n\u0103ng mang payload b\u1ED5
+    sung\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: DJI Mini 2\n- Nh\xE0
+    s\u1EA3n xu\u1EA5t: DJI\n- Qu\u1ED1c gia s\u1EA3n xu\u1EA5t: Trung Qu\u1ED1c"

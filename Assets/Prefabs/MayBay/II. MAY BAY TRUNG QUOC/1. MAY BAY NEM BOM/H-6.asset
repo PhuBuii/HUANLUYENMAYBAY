@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: H-6
+  m_EditorClassIdentifier: 
+  aircraftName: H-6
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/1. MAY BAY NEM BOM/H-6.prefab
+  prefab: {fileID: 139763281567390827, guid: 5883e1a5f30b60a4e96d135cb9909c62, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    n\xE9m bom chi\u1EBFn l\u01B0\u1EE3c, 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c
+    g\u1EAFn \u1EDF g\u1ED1c c\xE1nh\n- C\xE1nh xu\xF4i, th\xE2n l\u1EDBn; \u0111u\xF4i
+    \u0111\u1EE9ng cao\n- M\u0169i k\xEDnh (phi\xEAn b\u1EA3n c\u0169) ho\u1EB7c
+    m\u0169i k\xEDn t\xEDch h\u1EE3p radar (phi\xEAn b\u1EA3n m\u1EDBi)\n- Th\u01B0\u1EDDng
+    mang t\xEAn l\u1EEDa treo ngo\xE0i c\xE1nh/th\xE2n (\u0111\u1EB7c bi\u1EC7t \u1EDF
+    c\xE1c bi\u1EBFn th\u1EC3 hi\u1EC7n \u0111\u1EA1i)\n2. T\xEDnh n\u0103ng c\u01A1
+    b\u1EA3n\n- Nhi\u1EC7m v\u1EE5: n\xE9m bom, mang t\xEAn l\u1EEDa h\xE0nh tr\xECnh/ch\u1ED1ng
+    h\u1EA1m, r\u0103n \u0111e chi\u1EBFn l\u01B0\u1EE3c\n- Bay t\u1EA7m xa, ho\u1EA1t
+    \u0111\u1ED9ng tr\xEAn bi\u1EC3n v\xE0 \u0111\u1EA5t li\u1EC1n\n- Nhi\u1EC1u
+    bi\u1EBFn th\u1EC3 n\xE2ng c\u1EA5p s\xE2u (H-6K, H-6N, H-6J\u2026) v\u1EDBi
+    avionics hi\u1EC7n \u0111\u1EA1i\n- L\xE0 n\u1EC1n t\u1EA3ng mang t\xEAn l\u1EEDa
+    ch\u1EE7 l\u1EF1c c\u1EE7a kh\xF4ng qu\xE2n/h\u1EA3i qu\xE2n Trung Qu\u1ED1c\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Mang t\xEAn l\u1EEDa
+    h\xE0nh tr\xECnh t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t, t\xEAn l\u1EEDa ch\u1ED1ng
+    h\u1EA1m, m\u1ED9t s\u1ED1 bi\u1EBFn th\u1EC3 c\xF3 kh\u1EA3 n\u0103ng mang t\xEAn
+    - l\u1EEDa \u0111\u1EA1n \u0111\u1EA1o ph\xF3ng t\u1EEB tr\xEAn kh\xF4ng\n- Bom
+    trong khoang (\u1EDF c\u1EA5u h\xECnh n\xE9m bom truy\u1EC1n th\u1ED1ng)\n- Trang
+    b\u1ECB radar, h\u1EC7 th\u1ED1ng d\u1EABn \u0111\u01B0\u1EDDng \u2013 t\xE1c
+    chi\u1EBFn \u0111i\u1EC7n t\u1EED, li\xEAn k\u1EBFt d\u1EEF li\u1EC7u\n- T\u1EA3i
+    tr\u1ECDng v\u0169 kh\xED l\u1EDBn (treo ngo\xE0i + khoang trong t\xF9y bi\u1EBFn
+    th\u1EC3)\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Xian H-6\n- Qu\u1ED1c
+    gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Trung Qu\u1ED1c (Xi\u2019an Aircraft
+    Industrial Corporation)\n- Ngu\u1ED3n g\u1ED1c thi\u1EBFt k\u1EBF: ph\xE1t tri\u1EC3n
+    t\u1EEB Tu-16 (Li\xEAn X\xF4)"

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: JH-7
+  m_EditorClassIdentifier: 
+  aircraftName: JH-7
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU CHIEN
+    THUAT/JH-7.prefab
+  prefab: {fileID: 4962198820031212188, guid: 60b9a76900789d3418f03b25f824a81f, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n l\u1EDBn, c\xE1nh xu\xF4i
+    g\u1EAFn th\u1EA5p\n- Hai c\u1EEDa h\xFAt kh\xED b\xEAn h\xF4ng th\xE2n, m\u0169i
+    nh\u1ECDn k\xE9o d\xE0i\n- Bu\u1ED3ng l\xE1i 2 ch\u1ED7 ng\u1ED3i tr\u01B0\u1EDBc\u2013sau
+    (phi c\xF4ng + s\u0129 quan v\u0169 kh\xED)\n- K\u1EBFt c\u1EA5u ch\u1EAFc, t\u1ED1i
+    \u01B0u mang t\u1EA3i n\u1EB7ng; h\xECnh d\xE1ng thi\xEAn v\u1EC1 t\u1EA5n c\xF4ng
+    h\u01A1n kh\xF4ng chi\u1EBFn\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y
+    bay ti\xEAm k\xEDch \u2013 c\u01B0\u1EDDng k\xEDch (strike fighter)\n- Nhi\u1EC7m
+    v\u1EE5 ch\xEDnh: t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t, t\u1EA5n c\xF4ng h\u1EA3i
+    qu\xE2n, ch\u1ED1ng h\u1EA1m\n- Bay t\u1EA7m trung, ho\u1EA1t \u0111\u1ED9ng
+    t\u1ED1t \u1EDF \u0111\u1ED9 cao th\u1EA5p \u2013 trung b\xECnh\n- Bi\u1EBFn
+    th\u1EC3 JH-7A \u0111\u01B0\u1EE3c n\xE2ng c\u1EA5p avionics, radar v\xE0 kh\u1EA3
+    n\u0103ng t\xE1c chi\u1EBFn\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n\n- Mang t\xEAn l\u1EEDa ch\u1ED1ng
+    h\u1EA1m, t\xEAn l\u1EEDa \u0111\u1ED1i \u0111\u1EA5t, bom th\u01B0\u1EDDng/bom
+    d\u1EABn \u0111\u01B0\u1EDDng\n- C\xF3 kh\u1EA3 n\u0103ng mang t\xEAn l\u1EEDa
+    kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m ng\u1EAFn \u0111\u1EC3 t\u1EF1 v\u1EC7\n-
+    T\u1EA3i tr\u1ECDng v\u0169 kh\xED l\u1EDBn nh\u1EDD nhi\u1EC1u \u0111i\u1EC3m
+    treo ngo\xE0i\n- Trang b\u1ECB radar, h\u1EC7 th\u1ED1ng d\u1EABn \u0111\u01B0\u1EDDng
+    \u2013 t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Xian JH-7 (bi\u1EC7t danh: Flying Leopard)\n- Qu\u1ED1c gia ph\xE1t
+    tri\u1EC3n/s\u1EA3n xu\u1EA5t: Trung Qu\u1ED1c (Xi\u2019an Aircraft Industrial
+    Corporation)"

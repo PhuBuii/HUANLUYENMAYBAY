@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: F-111
+  m_EditorClassIdentifier: 
+  aircraftName: F-111
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-111.prefab
+  prefab: {fileID: 1296394745957288690, guid: c544c79ac3ffc2b4fa2e7a2f87f45b51, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc; d\u1EA7u b\u1EA7u d\u1EE5c; c\xE1nh tr\xEAn th\xE2n, hai c\u1EEDa
+    h\xFAt hai b\xEAn th\xE2n, d\u01B0\u1EDBi c\xE1nh; \u0111u\xF4i \u0111\u1EE9ng
+    \u0111\u01A1n cao.\r\n- Nh\xECn ng\u1EEDa: \u0111\u1EA7u nh\u1ECDn, d\xE0i, th\xE2n
+    sau to, 2 \u1ED1ng x\u1EA3 \u0111\u1ED9ng c\u01A1 th\u1EE5t sau \u0111u\xF4i;
+    c\xE1nh v\xE1t t\xEAn,c\xF3 th\u1EC3 thay \u0111\u1ED5i g\xF3c (c\u1EE5p, xo\xE8);
+    \u0111u\xF4i ngang v\xE1t t\xEAn\r\n- Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn;
+    th\xE2n gi\u1EEFa to; \u0111u\xF4i \u0111\u1EE9ng v\xE1t tr\u01B0\u1EDBc, ch\xF3p
+    \u0111u\xF4i b\u1EB1ng.\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n- T\u1ED5
+    bay: 2 ng\u01B0\u1EDDi.\r\n- S\u1EA3i c\xE1nh: 21,34m; c\u1EE5p: 9,74m.\r\n-
+    Th\xE2n d\xE0i: 22,50m.\r\n- Chi\u1EC1u cao: 5,22m.\r\n- \u0110\u1ED9ng c\u01A1:
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\r\n- Vmax: 2.970km/h; Vtb: 900 \u0111\u1EBFn
+    1.000km/h (250 \u0111\u1EBFn 278m/s).\r\n- Hmax: 18.000m; Htb: 6.000m.\r\n- T\u1EA7m
+    bay xa: 6.000km.\r\n- B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 1.500km.\r\n-
+    Th\u1EDDi gian ho\u1EA1t \u0111\u1ED9ng: 5 \u0111\u1EBFn 6h. \r\n3. V\u0169 kh\xED
+    - trang b\u1ECB - s\u1EE9c ch\u1EDF\r\n- 1 kh\u1EA9u s\xFAng 20 ly (6 n\xF2ng);
+    14.369kg bom \u0111\u1EA1n g\u1ED3m: 42 qu\u1EA3 bom 750kg; ho\u1EB7c 6 \u0111\u1EBFn
+    15 bom h\u1EA1t nh\xE2n; ho\u1EB7c 4 t\xEAn l\u1EEDa AGM-69.\r\n- Ra\u0111a n\xE9m
+    bom APQ-144, ra\u0111a do cao, \u0111\u1ECBa h\xECnh APQ-134; rada Dopple APN-200,
+    m\xE1y t\xEDnh \u0111i\u1EC1u khi\u1EC3n bom; th\xF4ng tin li\xEAn l\u1EA1c,
+    m\xE1y g\xE2y nhi\u1EC5u t\xEDch c\u1EF1c AN/ALR-23; ALQ-99E; ALQ-131...\r\n4.
+    Ghi ch\xFA\r\nF-111 l\xE0 m\xE1y bay ti\xEAm c\u01B0\u1EDDng k\xEDch do M\u1EF9
+    s\u1EA3n xu\u1EA5t, ho\u1EA1t \u0111\u1ED9ng trong m\u1ECDi \u0111i\u1EC1u ki\u1EC7n
+    th\u1EDDi ti\u1EBFt; M\u1EF9 c\u1EA3i ti\u1EBFn c\xF4ng ngh\u1EC7 t\u1EEB F-111
+    th\xE0nh EF-111, RE-111 c\xF3 trang b\u1ECB thi\u1EBFt b\u1ECB trinh s\xE1t \u0111i\u1EC7n
+    t\u1EED,trinh s\xE1t ch\u1EE5p \u1EA3nh, FB-111 l\xE0m nhi\u1EC7m v\u1EE5 n\xE9m
+    bom chi\u1EBFn thu\u1EADt v\xE0 c\xF3 th\u1EC3 l\xE0m nhi\u1EC7m v\u1EE5 chi\u1EBFn
+    l\u01B0\u1EE3c.\r"

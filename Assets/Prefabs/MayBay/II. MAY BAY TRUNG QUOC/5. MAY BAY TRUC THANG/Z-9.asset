@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: Z-9
+  m_EditorClassIdentifier: 
+  aircraftName: Z-9
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/5. MAY BAY TRUC THANG/Z-9.prefab
+  prefab: {fileID: 8305502458464534756, guid: cab9f5209ef102c419533e38e62eb453, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Tr\u1EF1c
+    th\u0103ng h\u1EA1ng nh\u1EB9\u2013trung, m\u1ED9t rotor ch\xEDnh + rotor \u0111u\xF4i\n-
+    Th\xE2n g\u1ECDn, m\u0169i tr\xF2n; c\u1EEDa tr\u01B0\u1EE3t hai b\xEAn\n- K\xEDch
+    th\u01B0\u1EDBc nh\u1ECF h\u01A1n Z-8; d\xE1ng t\u01B0\u01A1ng t\u1EF1 Dauphin\n-
+    Nhi\u1EC1u bi\u1EBFn th\u1EC3: v\u1EADn t\u1EA3i, h\u1EA3i qu\xE2n, v\u0169 trang
+    nh\u1EB9\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5 \u0111a
+    d\u1EE5ng: v\u1EADn t\u1EA3i nh\u1EB9, trinh s\xE1t, ch\u1EC9 th\u1ECB m\u1EE5c
+    ti\xEAu, tu\u1EA7n th\xE1m bi\u1EC3n\n- C\u01A1 \u0111\u1ED9ng t\u1ED1t \u1EDF
+    \u0111\u1ED9 cao th\u1EA5p; ph\xF9 h\u1EE3p t\xE0u m\u1EB7t n\u01B0\u1EDBc (b\u1EA3n
+    h\u1EA3i qu\xE2n)\n- Ho\u1EA1t \u0111\u1ED9ng ng\xE0y/\u0111\xEAm; n\u1EC1n t\u1EA3ng
+    linh ho\u1EA1t cho nhi\u1EC1u c\u1EA5u h\xECnh\n- \u0110\u01B0\u1EE3c s\u1EED
+    d\u1EE5ng r\u1ED9ng r\xE3i trong l\u1EE5c qu\xE2n v\xE0 h\u1EA3i qu\xE2n Trung
+    Qu\u1ED1c\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Phi\xEAn b\u1EA3n v\u1EADn t\u1EA3i: kh\xF4ng mang v\u0169 kh\xED; ch\u1EDF 8\u201310
+    binh s\u0129 (t\xF9y c\u1EA5u h\xECnh)\n- Phi\xEAn b\u1EA3n v\u0169 trang (Z-9W/WA):
+    rocket 70 mm, t\xEAn l\u1EEDa ch\u1ED1ng t\u0103ng; s\xFAng m\xE1y t\u1EF1 v\u1EC7\n-
+    Trang b\u1ECB c\u1EA3m bi\u1EBFn EO/IR, radar/sonar (b\u1EA3n h\u1EA3i qu\xE2n),
+    li\xEAn l\u1EA1c chi\u1EBFn thu\u1EADt\n- T\u1EA3i tr\u1ECDng ph\xF9 h\u1EE3p
+    nhi\u1EC7m v\u1EE5 nh\u1EB9\u2013trung\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Harbin Z-9\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Trung Qu\u1ED1c (Harbin Aircraft Industry Group)"

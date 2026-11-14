@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TORNADO
+  m_EditorClassIdentifier: 
+  aircraftName: TORNADO
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY CHIEN
+    DAU CHIEN LUOC/TORNADO.prefab
+  prefab: {fileID: 612750592513417101, guid: 38c2c831ff0188842a98eef6eb752b7d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, c\xE1nh c\u1EE5p\u2013x\xF2e (variable-sweep
+    wing)\n- Bu\u1ED3ng l\xE1i 2 ch\u1ED7 ng\u1ED3i c\u1EA1nh nhau (side-by-side)\n-
+    Th\xE2n ch\u1EAFc, m\u0169i l\u1EDBn ch\u1EE9a radar; c\xE0ng \u0111\xE1p gia
+    c\u01B0\u1EDDng\n- Thi\u1EBFt k\u1EBF t\u1ED1i \u01B0u bay th\u1EA5p \u2013 t\u1ED1c
+    \u0111\u1ED9 cao\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ti\xEAm
+    k\xEDch\u2013c\u01B0\u1EDDng k\xEDch/\u0111\xE1nh bom chi\u1EBFn thu\u1EADt\n-
+    Chuy\xEAn x\xE2m nh\u1EADp t\u1EA7m th\u1EA5p, m\u1ECDi th\u1EDDi ti\u1EBFt,
+    xuy\xEAn ph\xF2ng kh\xF4ng\n- Bay nhanh \u1EDF \u0111\u1ED9 cao th\u1EA5p, b\xE1m
+    \u0111\u1ECBa h\xECnh t\u1ED1t\n- Nhi\u1EC1u bi\u1EBFn th\u1EC3 nhi\u1EC7m v\u1EE5:
+    IDS/GR (t\u1EA5n c\xF4ng), ADV (\u0111\xE1nh ch\u1EB7n)\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n (2 \xD7
+    27 mm Mauser)\n- Bom th\u01B0\u1EDDng/bom d\u1EABn \u0111\u01B0\u1EDDng, t\xEAn
+    l\u1EEDa \u0111\u1ED1i \u0111\u1EA5t, t\xEAn l\u1EEDa ch\u1ED1ng radar\n- Bi\u1EBFn
+    th\u1EC3 ADV mang t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m trung\n-
+    Trang b\u1ECB radar t\u1EA5n c\xF4ng/\u0111\xE1nh ch\u1EB7n, d\u1EABn \u0111\u01B0\u1EDDng
+    \u0111\u1ECBa h\xECnh, t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED\n- T\u1EA3i tr\u1ECDng
+    v\u0169 kh\xED l\u1EDBn nh\u1EDD nhi\u1EC1u \u0111i\u1EC3m treo ngo\xE0i\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Panavia Tornado\n- Qu\u1ED1c
+    gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Anh \u2013 \u0110\u1EE9c \u2013 \xDD
+    (li\xEAn doanh Panavia)"

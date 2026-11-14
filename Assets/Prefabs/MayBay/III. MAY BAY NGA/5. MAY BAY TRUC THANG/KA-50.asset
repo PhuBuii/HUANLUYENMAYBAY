@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: KA-50
+  m_EditorClassIdentifier: 
+  aircraftName: KA-50
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/KA-50.prefab
+  prefab: {fileID: 8133125335854691669, guid: abf8fae54fa30f949ae672624ad2b28c, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Tr\u1EF1c
+    th\u0103ng t\u1EA5n c\xF4ng, hai rotor \u0111\u1ED3ng tr\u1EE5c (kh\xF4ng c\xF3
+    rotor \u0111u\xF4i)\n- Bu\u1ED3ng l\xE1i 1 ch\u1ED7 ng\u1ED3i (hi\u1EBFm trong
+    tr\u1EF1c th\u0103ng t\u1EA5n c\xF4ng)\n- Th\xE2n g\u1ECDn, c\xE1nh ng\u1EAFn
+    treo v\u0169 kh\xED; d\xE1ng r\u1EA5t \u0111\u1EB7c tr\u01B0ng\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- T\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t, ch\u1ED1ng t\u0103ng,
+    y\u1EC3m tr\u1EE3 h\u1ECFa l\u1EF1c\n- C\u01A1 \u0111\u1ED9ng cao, \u1ED5n \u0111\u1ECBnh
+    khi b\u1EAFn nh\u1EDD rotor \u0111\u1ED3ng tr\u1EE5c\n- T\xE1c chi\u1EBFn ng\xE0y/\u0111\xEAm;
+    n\u1EC1n t\u1EA3ng cho Ka-52 (b\u1EA3n 2 ch\u1ED7)\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o 30 mm g\u1EAFn th\xE2n\n- T\xEAn
+    l\u1EEDa ch\u1ED1ng t\u0103ng (Vikhr), rocket 80 mm\n- C\u1EA3m bi\u1EBFn EO/IR;
+    kh\xF4ng ch\u1EDF qu\xE2n\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Kamov Ka-50 (Black Shark)\n- Qu\u1ED1c gia: Nga (Kamov)"

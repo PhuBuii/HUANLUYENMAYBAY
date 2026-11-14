@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: EA-6B
+  m_EditorClassIdentifier: 
+  aircraftName: EA-6B
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/EA-6B.prefab
+  prefab: {fileID: 1569394475388893147, guid: bd9806b649684994da04231877442c2b, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED 2 \u0111\u1ED9ng c\u01A1, c\xE1nh g\u1EADp
+    \u0111\u01B0\u1EE3c \u0111\u1EC3 ho\u1EA1t \u0111\u1ED9ng tr\xEAn t\xE0u s\xE2n
+    bay\n- Th\xE2n d\xE0i, bu\u1ED3ng l\xE1i 4 ch\u1ED7 ng\u1ED3i (phi c\xF4ng +
+    3 s\u0129 quan t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED)\n- Th\u01B0\u1EDDng
+    mang pod g\xE2y nhi\u1EC5u treo ngo\xE0i c\xE1nh/th\xE2n (ALQ-99), h\xECnh d\xE1ng
+    \u0111\u1EB7c tr\u01B0ng\n- D\u1EF1a tr\xEAn khung th\xE2n A-6 Intruder, k\xEDch
+    th\u01B0\u1EDBc trung b\xECnh\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m
+    v\u1EE5 ch\xEDnh: t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED (EW) \u2013 g\xE2y
+    nhi\u1EC5u radar, th\xF4ng tin li\xEAn l\u1EA1c \u0111\u1ED1i ph\u01B0\u01A1ng\n-
+    SEAD: y\u1EC3m tr\u1EE3 ch\u1EBF \xE1p/ph\xE1 h\u1EE7y ph\xF2ng kh\xF4ng cho
+    \u0111\u1ED9i h\xECnh t\u1EA5n c\xF4ng\n- Ho\u1EA1t \u0111\u1ED9ng tr\xEAn kh\xF4ng
+    v\xE0 t\u1EEB t\xE0u s\xE2n bay, ph\u1ED1i h\u1EE3p ch\u1EB7t v\u1EDBi ti\xEAm
+    k\xEDch \u2013 n\xE9m bom\n- \u0110\xE3 ph\u1EE5c v\u1EE5 l\xE2u d\xE0i trong
+    H\u1EA3i qu\xE2n/Th\u1EE7y qu\xE2n l\u1EE5c chi\u1EBFn M\u1EF9 (nay \u0111\xE3
+    r\xFAt bi\xEAn ch\u1EBF)\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Kh\xF4ng ph\u1EA3i m\xE1y bay t\u1EA5n c\xF4ng ch\u1EE7 l\u1EF1c\n-
+    Mang pod g\xE2y nhi\u1EC5u ALQ-99, h\u1EC7 th\u1ED1ng thu th\u1EADp t\xEDn hi\u1EC7u
+    \u0111i\u1EC7n t\u1EED (ESM)\n- C\xF3 kh\u1EA3 n\u0103ng mang t\xEAn l\u1EEDa
+    ch\u1ED1ng radar AGM-88 HARM (SEAD)\n-  T\u1EA3i tr\u1ECDng ch\u1EE7 y\u1EBFu
+    d\xE0nh cho thi\u1EBFt b\u1ECB EW v\xE0 nhi\xEAn li\u1EC7u\n4. Ghi ch\xFA\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: EA-6B Prowler\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Hoa K\u1EF3 (Grumman / Northrop Grumman)"

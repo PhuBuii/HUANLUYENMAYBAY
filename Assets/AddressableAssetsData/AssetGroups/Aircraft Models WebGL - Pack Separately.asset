@@ -1,0 +1,779 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Aircraft Models WebGL - Pack Separately
+  m_EditorClassIdentifier: 
+  m_GroupName: Aircraft Models WebGL - Pack Separately
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 86ab32d7e7583854eb9112455b082880
+  m_SerializeEntries:
+  - m_GUID: 00c8638cf4c5f454181d52cb2622dd38
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/AV-8.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0a92ba69da4ee2f4e996abc635a069e6
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/B-747.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ba076d5a358d754ab7b1d066dc1b4e1
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/P-3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ebda9a7b6c9ba4418a951b24c5b420b
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/1. MAY BAY NEM BOM/XIAN-H20.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1027e15249c5d144aa354be3ef02733e
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/AH-1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1275c75a8dfa0d14fad61a5a56160001
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/TOMAHAWK.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 151c4a4c0f36bd54383a90d2812e2717
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/ANKA-S.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16c5d00322dfb9e46a218c2d1f8b33c4
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/5. MAY BAY TRUC THANG/Z-8.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17316b655d94d6245bf7b8121793b0c9
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/PHANTOM-4.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 181e2a92d8ca81f4787919f44f3b8b09
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/TU-141.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18dbbff6b627a204b9326f5f6ab1350d
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/IL-78.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1903d0bd20dda3a478e1e18e15ddce2e
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/SU-57.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22e821f2f14f3c845a2288ec4dc34efb
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/SU-25.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 271b42fc55a747b4fba8ef2956586598
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/C-130.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c85655f0b5f1544ea7ecbd2a284a7fa
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/MOHAJER-6.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2cef0f93784f05a4f92f437a9620c79f
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/4. MAY BAY VAN TAI/Y-8.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2df9b99d45ea021448af34219b94b966
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/1. MAY BAY NEM BOM CHIEN LUOC/B-52.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31b526345d7099d418b6187cf4da9b7d
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/IL-62.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 32eb6d728ce627140b08585ea858b3d1
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/J-10.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 36e9a9f3a95167e4db8659440ce4089c
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/A-10.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38c2c831ff0188842a98eef6eb752b7d
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/TORNADO.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3d828c83daedb57438f8c4fc55f3fa41
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/3. MAY BAY TRINH SAT/A-50.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ee47e5b3649a0542a9d478ec2a071da
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/MQ-8.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ff17ebfac8c9e24ea366c96e7d06486
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/LANCET .prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4281bfdebf11f6d48bca4df62fb495b0
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/MIRAGE-2000.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 441c7d7abd39ad444b98ca8e75c6ddc1
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/SR-71.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 460d251c1d4d639418997e46ecfdd8d5
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/BEECHCRAFT.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49d30ab2554de624b95689b2186e47d9
+    m_Address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-320.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-dan-su
+    - aircraft-model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b231abd8923881479eb61e1056ab0cc
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/PD-100.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d1e46a3d55a1134ca268840ddb96495
+    m_Address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-350.glb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-dan-su
+    - aircraft-model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e74377f40850f44ea40a9eda7346841
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/BAYRAKTAR TB-2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 526e19716d4b05646b51da25936157f9
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/TU-95.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5274d0c59fd51db4e9a9bea20fcfb90e
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-117.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56eba5a8287759249879e1f307154b5b
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/Mi-24k.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57a0a169b73a7344e98a7bb0826f4ac6
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/FA-18F.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 57a25c4e6a864984586a194bba98d21a
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/2. MAY BAY
+      VAN TAI/F-27.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5883e1a5f30b60a4e96d135cb9909c62
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/1. MAY BAY NEM BOM/H-6.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b875a403484eed40b8cd2cc81317d8c
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/J-15.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5dfd9fee1be11e843bdde939fe20938c
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/MI-8AMT.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5fea30f336f73ff4ebb1c62250816940
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/2. MAY BAY
+      VAN TAI/P-68.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60b9a76900789d3418f03b25f824a81f
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/JH-7.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62d729e3789332c42b3cec07b2991b7d
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/RQ-4.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66159bea9c06a4948b37f578e83cd191
+    m_Address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/B-787.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-dan-su
+    - aircraft-model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71e37c08ae610414882ffbe8df108adc
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/SU-27.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71ea01eb221bf934e8ec0531d277bb0a
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI Matrice
+      300 RTK.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 76ec1f1c3cae4674db49ec73811ff795
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/SU-30.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78556d5131517044082a66ed0c270fbd
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/4. MAY BAY VAN TAI/Y-20.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 78a18d76c9e50fc4a9ad7d419c15bcfc
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/AN-26.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7be41532c878d574f9ccb4c6b9ab64be
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/C-17.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81b28fe729f1ca54b8fee3ca772a9b1d
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/SU-34.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8d798578341e55c489ab691d13e34798
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI MINI-2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8eb55c643903e0744bad13f41c863da1
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/UAV-WING_LOONG.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8efd63daf2ef69b44af7feb4424cc90f
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/CASA-212.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f5e12b6c86da224d9bce305b2776725
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/2. MAY BAY
+      VAN TAI/M-28.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8f739afba324932488ee2b67565a8fac
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/MIG-21.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92e17e83f32b1bc46b6a7037946ad226
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/1. MAY BAY NEM BOM CHIEN LUOC/B-1.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 938a29fd7339b3c4eb1f4604434eed95
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/3. MAY BAY
+      TRUC THANG/EC-135.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 93d4fec25ea06c5478462aed3130f65e
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/PC-7.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95d685722179a8842a1be319ac7330e4
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-35.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a017578213440da48b9ef71c40cf55b4
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/TU-22.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4ef0f9c7789533409b5aee65f286b7a
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI AIR-3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a71aa6b43146c124fa5ce4e342415a3b
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/BOEING_E-3A.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a913d3419f5b1b940ab70b834c42090b
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-15.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abe2af6b853310f4faba36e1b97e8f1d
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/V-22.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: abf8fae54fa30f949ae672624ad2b28c
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/KA-50.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad39fbfb39c27fa4c8d5e1f63822feb3
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/CH-53.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae1410aa1204de84cb95b4f0d0c9e183
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/A1-CM.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b0c3b7de8c5e52a42bff691948ecec0e
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/SCAN EAGLE.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3b81834322c656408cc04b067db9297
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/TYPHOON.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bb7f6f5a487396446a8ceccc024caee0
+    m_Address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-380.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-dan-su
+    - aircraft-model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bd9806b649684994da04231877442c2b
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/EA-6B.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf4743048c3877d4893354b9ff935579
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/J-31.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c01b373cd98d1e54abd9210f5e8e0f16
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/S-3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c17920d914592334bb560936136f6571
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/MI-17.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4d1c3eb523154640844274096f94b0b
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/TU-160.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c544c79ac3ffc2b4fa2e7a2f87f45b51
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-111.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c54abbb14f3a90447bca18c78e0a0a34
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/5. MAY BAY TRUC THANG/Z-10.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c56cbe86af26fb24d83894244714d9cd
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/1. MAY BAY NEM BOM CHIEN LUOC/B-2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c84a94b0b5b0c0f49a0140e7838c56dc
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/JAGUAR.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cab9f5209ef102c419533e38e62eb453
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/5. MAY BAY TRUC THANG/Z-9.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfcc853fa2655724db57ad7cc72d0e52
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-22.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db282b19b36aef342b776e08cd416ca8
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/SHAHED-136.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc0a642c03e34e04da1337c040646aef
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/3. MAY BAY TRINH SAT/KJ-2000.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc5e6ca1a1a68dc4a81d2a040869ec50
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/IL-76.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc5ecdc0dc9a6b247893cde0a710697e
+    m_Address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY
+      CHIEN DAU CHIEN LUOC/L-39.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nuoc-khac
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddaba57f710c4a947b1f95dcf87d9dad
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-16A.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e03c1ea71ef89a040893a4f8b6fb1431
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/J-20.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1947a7b0b1d60d4eb9226768f1ad22d
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/SU-24.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e1b46a14903340c4db5cc57b906dc9f9
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/C-141.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2ebd7d4b0ec3e4448ba1b95f8df7f37
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/U-2.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7ea5851f944003478af7a9ceeb48d4b
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/MQ-9.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9d3dde3ce70c8349bdc20978e13fb49
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/UH-1D.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ecc86748dadf7934ba1f05c0b90e7991
+    m_Address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU
+      CHIEN THUAT/J-8II.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-trung-quoc
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: edd726f6ad688374989681f5387a83a8
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/LIUTYI.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee94b1e768e5a4249b0ff4af083b01c8
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/UH-1Y.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eef66be6755cf784da361322b35ad199
+    m_Address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-321.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-dan-su
+    - aircraft-model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f16f21570f366a94683634fbfeed0c9f
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/MIG-31.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f242eaad45cce5745859fb7071c986d8
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN
+      THUAT/MIG-29.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5235f5cd4cc98240b55739ea302dcd2
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/UAV-DRONE.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f64f2320cfc0472478ae51614d4965ba
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/CH-47.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8b980f9f50881e41bb17dc6d0a9e1e4
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/AH-64.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f8d7cef1c1c7f87469137a0cb0ff4490
+    m_Address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-14B.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-my
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe8be3f494788a041bb953bac0134892
+    m_Address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI INSPRITE-3.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-uav
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ffd884a6ed7bb5e408955cd77e1895ec
+    m_Address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/TU-154.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - aircraft-model
+    - aircraft-nga
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 5aa266069d8509d4a8b7aff2d0ed2f7b, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: d55d61d1616304d46b47a27702155aea, type: 2}
+    - {fileID: 11400000, guid: 76f6fe0e2461e2e4782c11acacefe7a3, type: 2}

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SCAN EAGLE
+  m_EditorClassIdentifier: 
+  aircraftName: SCAN EAGLE
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/SCAN EAGLE.prefab
+  prefab: {fileID: 7623675387398383998, guid: b0c3b7de8c5e52a42bff691948ecec0e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\xE1nh
+    c\u1ED1 \u0111\u1ECBnh c\u1EE1 nh\u1ECF, th\xE2n thon d\xE0i, c\xE1nh s\u1EA3i
+    l\u1EDBn\n- \u0110\u1ED9ng c\u01A1 c\xE1nh qu\u1EA1t \u0111\u1EA9y ph\xEDa sau
+    (pusher)\n- Kh\xF4ng d\xF9ng c\xE0ng \u0111\xE1p; ph\xF3ng b\u1EB1ng b\u1EC7
+    catapult v\xE0 thu h\u1ED3i b\u1EB1ng h\u1EC7 th\u1ED1ng SkyHook (m\xF3c d\xE2y)\n-
+    D\xE1ng r\u1EA5t m\u1EA3nh, t\u1ED1i \u01B0u cho bay l\xE2u \u2013 ti\u1EBFt
+    ki\u1EC7m nhi\xEAn li\u1EC7u\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m
+    v\u1EE5: trinh s\xE1t \u2013 gi\xE1m s\xE1t \u2013 ch\u1EC9 th\u1ECB m\u1EE5c
+    ti\xEAu th\u1EDDi gian th\u1EF1c\n- Th\u1EDDi gian bay r\u1EA5t d\xE0i so v\u1EDBi
+    k\xEDch th\u01B0\u1EDBc (nhi\u1EC1u gi\u1EDD li\xEAn t\u1EE5c)\n- Ho\u1EA1t \u0111\u1ED9ng
+    t\u1EEB t\xE0u bi\u1EC3n ho\u1EB7c b\xE3i d\xE3 chi\u1EBFn tr\xEAn b\u1ED9\n-
+    Truy\u1EC1n video, d\u1EEF li\u1EC7u m\u1EE5c ti\xEAu cho \u0111\u01A1n v\u1ECB
+    m\u1EB7t \u0111\u1EA5t/t\xE0u chi\u1EBFn\n3. V\u0169 kh\xED \u2013 trang b\u1ECB
+    \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED t\u1EA5n c\xF4ng\n-
+    Mang c\u1EA3m bi\u1EBFn EO/IR, camera ng\xE0y\u2013\u0111\xEAm, theo d\xF5i m\u1EE5c
+    ti\xEAu\n- H\u1EC7 th\u1ED1ng li\xEAn k\u1EBFt d\u1EEF li\u1EC7u, tr\u1EA1m \u0111i\u1EC1u
+    khi\u1EC3n m\u1EB7t \u0111\u1EA5t\n- T\u1EA3i h\u1EEFu \xEDch nh\u1EB9, t\u1EADp
+    trung cho c\u1EA3m bi\u1EBFn trinh s\xE1t\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: ScanEagle (Insitu ScanEagle)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Hoa K\u1EF3 (Insitu \u2013 c\xF4ng ty con c\u1EE7a Boeing)"

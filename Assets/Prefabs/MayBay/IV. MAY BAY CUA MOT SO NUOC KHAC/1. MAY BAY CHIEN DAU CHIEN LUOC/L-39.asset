@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: L-39
+  m_EditorClassIdentifier: 
+  aircraftName: L-39
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY CHIEN
+    DAU CHIEN LUOC/L-39.prefab
+  prefab: {fileID: 6508159887515242145, guid: dc5ecdc0dc9a6b247893cde0a710697e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    hu\u1EA5n luy\u1EC7n ph\u1EA3n l\u1EF1c, 1 \u0111\u1ED9ng c\u01A1\n- C\xE1nh
+    th\u1EB3ng g\u1EAFn th\u1EA5p, th\xE2n nh\u1ECF g\u1ECDn\n- Bu\u1ED3ng l\xE1i
+    2 ch\u1ED7 ng\u1ED3i tr\u01B0\u1EDBc\u2013sau (tandem) v\u1EDBi canopy d\xE0i\n-
+    D\xE1ng \u0111\u01A1n gi\u1EA3n, d\u1EC5 nh\u1EADn di\u1EC7n c\u1EE7a m\xE1y
+    bay hu\u1EA5n luy\u1EC7n\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay
+    hu\u1EA5n luy\u1EC7n ph\u1EA3n l\u1EF1c c\u01A1 b\u1EA3n\u2013n\xE2ng cao\n-
+    D\xF9ng \u0111\xE0o t\u1EA1o phi c\xF4ng tr\u01B0\u1EDBc khi chuy\u1EC3n sang
+    ti\xEAm k\xEDch\n- Bay \u1ED5n \u0111\u1ECBnh, chi ph\xED v\u1EADn h\xE0nh th\u1EA5p,
+    d\u1EC5 b\u1EA3o d\u01B0\u1EE1ng\n- C\xF3 th\u1EC3 \u0111\u1EA3m nhi\u1EC7m vai
+    tr\xF2 t\u1EA5n c\xF4ng h\u1EA1ng nh\u1EB9 \u1EDF m\u1EE9c h\u1EA1n ch\u1EBF\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Phi\xEAn b\u1EA3n
+    hu\u1EA5n luy\u1EC7n: kh\xF4ng mang v\u0169 kh\xED\n- Phi\xEAn b\u1EA3n L-39ZA/L-39C
+    c\u1EA3i bi\xEAn:\n- Rocket, bom nh\u1EB9, pod s\xFAng\n- Trang b\u1ECB avionics
+    c\u01A1 b\u1EA3n, ph\xF9 h\u1EE3p \u0111\xE0o t\u1EA1o\n- Kh\xF4ng ch\u1EDF qu\xE2n;
+    t\u1EA3i v\u0169 kh\xED nh\u1EB9\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Aero L-39 Albatros\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Ti\u1EC7p
+    Kh\u1EAFc (nay l\xE0 C\u1ED9ng h\xF2a S\xE9c \u2013 Aero Vodochody)"

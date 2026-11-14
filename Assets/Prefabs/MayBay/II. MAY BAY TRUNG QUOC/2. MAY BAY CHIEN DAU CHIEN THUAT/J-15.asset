@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: J-15
+  m_EditorClassIdentifier: 
+  aircraftName: J-15
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU CHIEN
+    THUAT/J-15.prefab
+  prefab: {fileID: 8695849861250951970, guid: 5b875a403484eed40b8cd2cc81317d8c, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n l\u1EDBn, c\xE1nh g\u1EADp
+    \u0111\u01B0\u1EE3c \u0111\u1EC3 ho\u1EA1t \u0111\u1ED9ng tr\xEAn t\xE0u s\xE2n
+    bay\n- C\u1EA5u h\xECnh canard\u2013delta (c\xE1nh m\u0169i + c\xE1nh ch\xEDnh)\n-
+    C\xE0ng \u0111\xE1p gia c\u01B0\u1EDDng, m\xF3c h\xE3m \u0111\xE0 ph\xEDa sau
+    th\xE2n\n- H\xECnh d\xE1ng t\u1ED5ng th\u1EC3 t\u01B0\u01A1ng t\u1EF1 Su-33,
+    k\xEDch th\u01B0\u1EDBc \u0111\u1ED3 s\u1ED9\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    Ti\xEAm k\xEDch h\u1EA1m t\xE0u \u0111a n\u0103ng: ph\xF2ng kh\xF4ng h\u1EA1m
+    \u0111\u1ED9i, t\u1EA5n c\xF4ng m\u1EE5c ti\xEAu m\u1EB7t \u0111\u1EA5t/bi\u1EC3n\n-
+    Ho\u1EA1t \u0111\u1ED9ng t\u1EEB t\xE0u s\xE2n bay c\u1EA7u nh\u1EA3y (ski-jump)\n-
+    C\u01A1 \u0111\u1ED9ng t\u1ED1t \u1EDF t\u1ED1c \u0111\u1ED9 th\u1EA5p khi c\u1EA5t/h\u1EA1
+    c\xE1nh tr\xEAn t\xE0u\n- Nhi\u1EC1u bi\u1EBFn th\u1EC3 n\xE2ng c\u1EA5p (J-15B/J-15T)
+    v\u1EDBi avionics hi\u1EC7n \u0111\u1EA1i h\u01A1n\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n\n- T\xEAn
+    l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m ng\u1EAFn/trung (PL-8, PL-10,
+    PL-12, PL-15 \u2013 t\xF9y bi\u1EBFn th\u1EC3)\n- Bom d\u1EABn \u0111\u01B0\u1EDDng,
+    t\xEAn l\u1EEDa \u0111\u1ED1i h\u1EA1m treo ngo\xE0i\n- Trang b\u1ECB radar,
+    EO/IR, h\u1EC7 th\u1ED1ng t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED, li\xEAn k\u1EBFt
+    d\u1EEF li\u1EC7u\n- T\u1EA3i v\u0169 kh\xED l\u1EDBn nh\u01B0ng b\u1ECB h\u1EA1n
+    ch\u1EBF khi c\u1EA5t c\xE1nh ki\u1EC3u ski-jump\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Shenyang J-15\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Trung Qu\u1ED1c (Shenyang Aircraft Corporation)"

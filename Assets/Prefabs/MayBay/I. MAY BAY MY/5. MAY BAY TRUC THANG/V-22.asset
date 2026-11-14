@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: V-22
+  m_EditorClassIdentifier: 
+  aircraftName: V-22
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/V-22.prefab
+  prefab: {fileID: 3758365504502313848, guid: abe2af6b853310f4faba36e1b97e8f1d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    tiltrotor: hai \u0111\u1ED9ng c\u01A1\u2013c\xE1nh qu\u1EA1t l\u1EDBn \u1EDF
+    \u0111\u1EA7u c\xE1nh c\xF3 th\u1EC3 xoay\n- C\u1EA5t/h\u1EA1 c\xE1nh th\u1EB3ng
+    \u0111\u1EE9ng nh\u01B0 tr\u1EF1c th\u0103ng, bay h\xE0nh tr\xECnh nh\u01B0 m\xE1y
+    bay c\xE1nh c\u1ED1 \u0111\u1ECBnh\n- Th\xE2n d\xE0i, c\xE1nh cao; c\u1EEDa khoang
+    b\xEAn h\xF4ng v\xE0 ramp ph\xEDa sau\n- H\xECnh d\xE1ng r\u1EA5t \u0111\u1EB7c
+    tr\u01B0ng khi c\xE1nh qu\u1EA1t xoay th\u1EB3ng \u0111\u1EE9ng ho\u1EB7c n\u1EB1m
+    ngang\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5: v\u1EADn
+    t\u1EA3i \u0111\u1ED5 b\u1ED9, ti\u1EBFp t\u1EBF, c\u1EE9u h\u1ED9, x\xE2m nh\u1EADp
+    nhanh\n- K\u1EBFt h\u1EE3p t\u1ED1c \u0111\u1ED9/t\u1EA7m bay cao c\u1EE7a m\xE1y
+    bay v\u1EDBi VTOL c\u1EE7a tr\u1EF1c th\u0103ng\n- Ho\u1EA1t \u0111\u1ED9ng t\u1ED1t
+    cho t\xE1c chi\u1EBFn \u0111\u1ED5 b\u1ED9 t\u1EEB t\xE0u \u0111\u1ED5 b\u1ED9/\u0111\u01B0\u1EDDng
+    b\u0103ng ng\u1EAFn\n- C\xE1c bi\u1EBFn th\u1EC3 ch\xEDnh: MV-22 (Th\u1EE7y qu\xE2n
+    l\u1EE5c chi\u1EBFn), CV-22 (Kh\xF4ng qu\xE2n \u2013 \u0111\u1EB7c nhi\u1EC7m)\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng ph\u1EA3i
+    m\xE1y bay t\u1EA5n c\xF4ng\n- S\u1EE9c ch\u1EDF: kho\u1EA3ng 24 binh s\u0129
+    ho\u1EB7c h\xE0ng h\xF3a t\u01B0\u01A1ng \u0111\u01B0\u01A1ng\n- C\xF3 th\u1EC3
+    trang b\u1ECB s\xFAng m\xE1y t\u1EF1 v\u1EC7 (c\u1EEDa/ramp)\n- Avionics s\u1ED1
+    h\xF3a, li\xEAn l\u1EA1c chi\u1EBFn thu\u1EADt; khoang h\xE0ng linh ho\u1EA1t\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: V-22 Osprey\n- Qu\u1ED1c gia
+    ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Hoa K\u1EF3 (Bell Boeing)"

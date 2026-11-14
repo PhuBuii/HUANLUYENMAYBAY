@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: EC-135
+  m_EditorClassIdentifier: 
+  aircraftName: EC-135
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/3. MAY BAY TRUC
+    THANG/EC-135.prefab
+  prefab: {fileID: 2022812965582074545, guid: 938a29fd7339b3c4eb1f4604434eed95, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Tr\u1EF1c
+    th\u0103ng h\u1EA1ng nh\u1EB9, 2 \u0111\u1ED9ng c\u01A1 turbine, k\xEDch th\u01B0\u1EDBc
+    nh\u1ECF g\u1ECDn\n- Rotor ch\xEDnh 4 c\xE1nh, \u0111u\xF4i Fenestron (c\xE1nh
+    qu\u1EA1t \u0111u\xF4i n\u1EB1m trong v\xF2ng tr\xF2n) \u2013 r\u1EA5t d\u1EC5
+    nh\u1EADn bi\u1EBFt\n- Bu\u1ED3ng l\xE1i k\xEDnh l\u1EDBn, th\xE2n tr\xF2n, c\xE0ng
+    \u0111\xE1p d\u1EA1ng thanh tr\u01B0\u1EE3t\n- Thi\u1EBFt k\u1EBF hi\u1EC7n \u0111\u1EA1i,
+    \u0111\u1ED9 \u1ED3n th\u1EA5p\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Tr\u1EF1c
+    th\u0103ng \u0111a nhi\u1EC7m: hu\u1EA5n luy\u1EC7n, tu\u1EA7n tra, c\u1EE9u
+    th\u01B0\u01A1ng, li\xEAn l\u1EA1c\n- Bay \u1ED5n \u0111\u1ECBnh, \u0111i\u1EC1u
+    khi\u1EC3n nh\u1EB9, ph\xF9 h\u1EE3p hu\u1EA5n luy\u1EC7n phi c\xF4ng\n- Ho\u1EA1t
+    \u0111\u1ED9ng t\u1ED1t trong \u0111\xF4 th\u1ECB nh\u1EDD \u0111\u1ED9 \u1ED3n
+    th\u1EA5p v\xE0 an to\xE0n cao\n- \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng r\u1ED9ng
+    r\xE3i trong qu\xE2n s\u1EF1, c\u1EA3nh s\xE1t v\xE0 d\xE2n s\u1EF1\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng trang b\u1ECB
+    v\u0169 kh\xED (phi\xEAn b\u1EA3n ti\xEAu chu\u1EA9n)\n- S\u1EE9c ch\u1EDF: 1\u20132
+    phi c\xF4ng + 4\u20136 ng\u01B0\u1EDDi (t\xF9y c\u1EA5u h\xECnh)\n- C\xF3 th\u1EC3
+    l\u1EAFp thi\u1EBFt b\u1ECB nhi\u1EC7m v\u1EE5: camera quan s\xE1t, \u0111\xE8n
+    t\xECm ki\u1EBFm, thi\u1EBFt b\u1ECB c\u1EE9u th\u01B0\u01A1ng (MEDEVAC)\n- Avionics
+    hi\u1EC7n \u0111\u1EA1i, bu\u1ED3ng l\xE1i s\u1ED1 (glass cockpit)\n4. Ghi ch\xFA\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: Eurocopter EC135\n- Nh\xE0 s\u1EA3n xu\u1EA5t:
+    Eurocopter (nay l\xE0 Airbus Helicopters)\n- Qu\u1ED1c gia: Ph\xE1p / \u0110\u1EE9c"

@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: A-321
+  m_EditorClassIdentifier: 
+  aircraftName: A-321
+  category: "D\xE2n s\u1EF1"
+  address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-321.prefab
+  prefab: {fileID: 8386174603290579939, guid: eef66be6755cf784da361322b35ad199, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n   Th\xE2n
+    h\u1EB9p (single-aisle) nh\u01B0ng d\xE0i h\u01A1n A320 r\xF5 r\u1EC7t\r\n  
+    Chi\u1EC1u d\xE0i th\xE2n t\u0103ng, c\u1EEDa tho\xE1t hi\u1EC3m b\u1ED5 sung
+    \u1EDF gi\u1EEFa th\xE2n (\u0111i\u1EC3m nh\u1EADn d\u1EA1ng quan tr\u1ECDng
+    so v\u1EDBi A320)\r\n   C\xE1nh \u0111\u1EB7t th\u1EA5p, th\u01B0\u1EDDng trang
+    b\u1ECB sharklet (\u0111\u1EA7u c\xE1nh cong l\xEAn)\r\n   \u0110\u1ED9ng c\u01A1
+    ph\u1EA3n l\u1EF1c g\u1EAFn d\u01B0\u1EDBi c\xE1nh, k\xEDch th\u01B0\u1EDBc l\u1EDBn\r\n  
+    \u0110u\xF4i \u0111\u1EE9ng cao, c\xE1nh \u0111u\xF4i ngang \u0111\u1EB7t th\u1EA5p\r\n  
+    C\xE0ng \u0111\xE1p 3 \u0111i\u1EC3m, c\u1EA5u h\xECnh b\xE1nh t\u01B0\u01A1ng
+    t\u1EF1 A320\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n   Lo\u1EA1i: M\xE1y
+    bay ph\u1EA3n l\u1EF1c ch\u1EDF kh\xE1ch t\u1EA7m ng\u1EAFn \u2013 trung b\xECnh\r\n  
+    T\u1ED1c \u0111\u1ED9 h\xE0nh tr\xECnh: ~840 km/h (Mach ~0,78)\r\n   T\u1EA7m
+    bay: A321 ti\xEAu chu\u1EA9n: ~5.900 km; A321LR/XLR (bi\u1EBFn th\u1EC3): c\xF3
+    th\u1EC3 v\u01B0\u1EE3t 7.400 \u2013 8.700 km\r\n   \u0110\u1ED9 cao bay: ~11.800
+    m (39.000 ft)\r\n   \u0110\u1ED9ng c\u01A1: CFM56-5B / IAE V2500\r\n3. S\u1EE9c
+    ch\u1EDF\r\n   Phi h\xE0nh \u0111o\xE0n: 02 phi c\xF4ng; 04\u201306 ti\u1EBFp
+    vi\xEAn (t\xF9y c\u1EA5u h\xECnh)\r\n   H\xE0nh kh\xE1ch: Ph\u1ED5 bi\u1EBFn:
+    180\u2013220 ng\u01B0\u1EDDi;T\u1ED1i \u0111a: 230\u2013240 ng\u01B0\u1EDDi.\r\n4.
+    Ghi ch\xFA\r\n   Airbus A321 th\xE2n d\xE0i nh\u1EA5t trong h\u1ECD A320 truy\u1EC1n
+    th\u1ED1ng.R\u1EA5t hay b\u1ECB nh\u1EA7m v\u1EDBi A320, \u0111i\u1EC3m ph\xE2n
+    bi\u1EC7t nhanh nh\u1EA5t l\xE0 th\xE2n d\xE0i + c\u1EEDa tho\xE1t hi\u1EC3m
+    gi\u1EEFa th\xE2n. \u0110\u01B0\u1EE3c nhi\u1EC1u h\xE3ng s\u1EED d\u1EE5ng:
+    Vietnam Airlines, VietJet Air, American Airlines, Lufthansa\u2026"

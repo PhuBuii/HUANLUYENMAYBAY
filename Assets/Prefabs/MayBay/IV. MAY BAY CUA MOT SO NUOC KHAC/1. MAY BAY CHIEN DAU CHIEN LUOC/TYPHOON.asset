@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TYPHOON
+  m_EditorClassIdentifier: 
+  aircraftName: TYPHOON
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY CHIEN
+    DAU CHIEN LUOC/TYPHOON.prefab
+  prefab: {fileID: 8334619603779088999, guid: b3b81834322c656408cc04b067db9297, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, c\u1EA5u h\xECnh canard\u2013delta
+    (c\xE1nh m\u0169i + c\xE1nh tam gi\xE1c)\n- \u0110u\xF4i \u0111\u1EE9ng \u0111\xF4i,
+    th\xE2n g\u1ECDn, kh\xED \u0111\u1ED9ng h\u1ECDc s\u1EA1ch\n- C\u1EEDa h\xFAt
+    kh\xED hai b\xEAn th\xE2n; bu\u1ED3ng l\xE1i k\xEDnh li\u1EC1n\n- D\xE1ng bay
+    c\u01A1 \u0111\u1ED9ng, hi\u1EC7n \u0111\u1EA1i\n2. T\xEDnh n\u0103ng c\u01A1
+    b\u1EA3n\n- Ti\xEAm k\xEDch \u0111a n\u0103ng th\u1EBF h\u1EC7 4.5: kh\xF4ng
+    chi\u1EBFn, t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t/bi\u1EC3n\n- C\u01A1 \u0111\u1ED9ng
+    r\u1EA5t cao, ph\u1EA3n h\u1ED3i \u0111i\u1EC1u khi\u1EC3n nhanh\n- T\xE1c chi\u1EBFn
+    ng\xE0y/\u0111\xEAm, m\u1ECDi th\u1EDDi ti\u1EBFt, li\xEAn k\u1EBFt d\u1EEF li\u1EC7u
+    m\u1EA1ng\n- C\xE1c g\xF3i n\xE2ng c\u1EA5p t\u0103ng c\u01B0\u1EDDng kh\u1EA3
+    n\u0103ng t\u1EA5n c\xF4ng ch\xEDnh x\xE1c v\xE0 t\xE1c chi\u1EBFn \u0111i\u1EC7n
+    t\u1EED\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o
+    g\u1EAFn trong th\xE2n (27 mm Mauser)\n- T\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng
+    (AIM-120 AMRAAM, IRIS-T/ASRAAM; Meteor \u1EDF c\xE1c b\u1EA3n m\u1EDBi)\n- V\u0169
+    kh\xED \u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i h\u1EA1m: bom d\u1EABn \u0111\u01B0\u1EDDng,
+    t\xEAn l\u1EEDa h\xE0nh tr\xECnh (t\xF9y c\u1EA5u h\xECnh)\n- Trang b\u1ECB radar
+    AESA (Captor-E), IRST, m\u0169 bay hi\u1EC3n th\u1ECB, h\u1EC7 th\u1ED1ng t\u1EF1
+    v\u1EC7\n- Nhi\u1EC1u \u0111i\u1EC3m treo ngo\xE0i, t\u1EA3i v\u0169 kh\xED linh
+    ho\u1EA1t\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Eurofighter Typhoon\n-
+    Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Anh \u2013 \u0110\u1EE9c
+    \u2013 \xDD \u2013 T\xE2y Ban Nha (li\xEAn doanh Eurofighter)"

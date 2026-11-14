@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: KJ-2000
+  m_EditorClassIdentifier: 
+  aircraftName: KJ-2000
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/3. MAY BAY TRINH SAT/KJ-2000.prefab
+  prefab: {fileID: 1975363502692973232, guid: dc0a642c03e34e04da1337c040646aef, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    c\u1EA3nh b\xE1o s\u1EDBm tr\xEAn kh\xF4ng (AWACS) d\u1EF1a tr\xEAn khung th\xE2n
+    Il-76\n- 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, c\xE1nh cao, \u0111u\xF4i
+    ch\u1EEF T\n- Tr\xEAn l\u01B0ng c\xF3 \u0111\u0129a radar tr\xF2n c\u1ED1 \u0111\u1ECBnh
+    (rotodome) k\xEDch th\u01B0\u1EDBc l\u1EDBn \u2013 d\u1EA5u hi\u1EC7u nh\u1EADn
+    bi\u1EBFt r\xF5 nh\u1EA5t\n- Th\xE2n to, d\xE1ng t\u01B0\u01A1ng t\u1EF1 A-50
+    nh\u01B0ng c\xF3 kh\xE1c bi\u1EC7t v\u1EC1 c\u1EA5u tr\xFAc \u0103ng-ten v\xE0
+    \u1ED1p th\xE2n\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Th\u1EF1c hi\u1EC7n
+    nhi\u1EC7m v\u1EE5 c\u1EA3nh b\xE1o s\u1EDBm, gi\xE1m s\xE1t kh\xF4ng ph\u1EADn
+    v\xE0 ch\u1EC9 huy \u2013 \u0111i\u1EC1u ph\u1ED1i t\xE1c chi\u1EBFn\n- Ph\xE1t
+    hi\u1EC7n/ theo d\xF5i nhi\u1EC1u m\u1EE5c ti\xEAu tr\xEAn kh\xF4ng v\xE0 tr\xEAn
+    bi\u1EC3n \u1EDF ph\u1EA1m vi r\u1EA5t r\u1ED9ng\n- L\xE0 trung t\xE2m ch\u1EC9
+    huy bay cho ti\xEAm k\xEDch, ph\xF2ng kh\xF4ng v\xE0 l\u1EF1c l\u01B0\u1EE3ng
+    m\u1EB7t \u0111\u1EA5t\n- Ho\u1EA1t \u0111\u1ED9ng d\xE0i gi\u1EDD \u1EDF khu
+    v\u1EF1c an to\xE0n ph\xEDa sau tuy\u1EBFn \u0111\u1EA7u\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED t\u1EA5n
+    c\xF4ng\n- Trang b\u1ECB radar m\u1EA3ng pha ch\u1EE7 \u0111\u1ED9ng (AESA) trong
+    rotodome, kh\u1EA3 n\u0103ng qu\xE9t 360\xB0\n- H\u1EC7 th\u1ED1ng C2, li\xEAn
+    k\u1EBFt d\u1EEF li\u1EC7u, th\xF4ng tin \u2013 d\u1EABn \u0111\u01B0\u1EDDng
+    \u2013 t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED\n- Khoang trong b\u1ED1 tr\xED
+    cho k\xEDp tr\u1EAFc th\u1EE7 radar v\xE0 thi\u1EBFt b\u1ECB \u0111i\u1EC1u khi\u1EC3n
+    nhi\u1EC7m v\u1EE5\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: KJ-2000
+    (KongJing-2000)\n- N\u01A1i ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Trung Qu\u1ED1c
+    \u2013 do T\u1EADp \u0111o\xE0n Xian/AVIC ph\xE1t tri\u1EC3n tr\xEAn khung Il-76"

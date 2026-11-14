@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TU-141
+  m_EditorClassIdentifier: 
+  aircraftName: TU-141
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/TU-141.prefab
+  prefab: {fileID: 2895525820896880361, guid: 181e2a92d8ca81f4787919f44f3b8b09, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\u1EE1
+    l\u1EDBn, th\xE2n d\xE0i d\u1EA1ng t\xEAn l\u1EEDa\n- C\xE1nh tam gi\xE1c g\u1EADp
+    ng\u01B0\u1EE3c (delta wing), kh\xF4ng c\xE1nh qu\u1EA1t l\u1ED9 ngo\xE0i\n-
+    \u0110\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c \u0111\u1EB7t ph\xEDa tr\xEAn th\xE2n
+    sau\n- C\u1EA5t c\xE1nh b\u1EB1ng t\xEAn l\u1EEDa tr\u1EE3 ph\xF3ng, h\u1EA1
+    c\xE1nh b\u1EB1ng d\xF9\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- UAV trinh s\xE1t
+    chi\u1EBFn l\u01B0\u1EE3c t\u1EA7m xa, bay t\u1ED1c \u0111\u1ED9 cao\n- Ho\u1EA1t
+    \u0111\u1ED9ng \u1EDF \u0111\u1ED9 cao l\u1EDBn, qu\xE3ng bay h\xE0ng tr\u0103m
+    \u0111\u1EBFn h\xE0ng ngh\xECn km\n- D\u1EABn \u0111\u01B0\u1EDDng theo qu\xE1n
+    t\xEDnh, bay theo l\u1ED9 tr\xECnh l\u1EADp tr\xECnh s\u1EB5n\n- Kh\xF4ng \u0111i\u1EC1u
+    khi\u1EC3n th\u1EDDi gian th\u1EF1c li\xEAn t\u1EE5c\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED chi\u1EBFn
+    \u0111\u1EA5u ti\xEAu chu\u1EA9n\n- Trang b\u1ECB camera trinh s\xE1t, thi\u1EBFt
+    b\u1ECB ghi \u1EA3nh/thu t\xEDn hi\u1EC7u\n- C\xF3 th\u1EC3 mang \u0111\u1EA7u
+    n\u1ED5 khi c\u1EA3i bi\u1EBFn nhi\u1EC7m v\u1EE5 (phi\xEAn b\u1EA3n s\u1EED
+    d\u1EE5ng hi\u1EC7n \u0111\u1EA1i)\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Tupolev Tu-141 \u201CStrizh\u201D\n- Qu\u1ED1c gia s\u1EA3n xu\u1EA5t: Li\xEAn
+    X\xF4 (Nga/Ukraine tr\u01B0\u1EDBc \u0111\xE2y)\n- Ph\xE2n lo\u1EA1i: UAV trinh
+    s\xE1t chi\u1EBFn l\u01B0\u1EE3c, \u0111\u1EDDi c\u0169 nh\u01B0ng c\xF2n \u0111\u01B0\u1EE3c
+    c\u1EA3i bi\u1EBFn s\u1EED d\u1EE5ng"

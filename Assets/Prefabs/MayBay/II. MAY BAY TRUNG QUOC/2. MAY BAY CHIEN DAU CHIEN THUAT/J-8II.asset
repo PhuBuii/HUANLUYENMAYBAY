@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: J-8II
+  m_EditorClassIdentifier: 
+  aircraftName: J-8II
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU CHIEN
+    THUAT/J-8II.prefab
+  prefab: {fileID: 8476472525005406381, guid: ecc86748dadf7934ba1f05c0b90e7991, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    ti\xEAm k\xEDch 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n d\xE0i,
+    m\u0169i nh\u1ECDn\n- C\u1EEDa h\xFAt kh\xED hai b\xEAn th\xE2n (\u0111i\u1EC3m
+    kh\xE1c bi\u1EC7t l\u1EDBn so v\u1EDBi J-8 \u0111\u1EDDi \u0111\u1EA7u h\xFAt
+    kh\xED m\u0169i)\n- C\xE1nh tam gi\xE1c xu\xF4i, \u0111u\xF4i \u0111\u1EE9ng
+    cao\n- K\xEDch th\u01B0\u1EDBc l\u1EDBn, d\xE1ng \u201C\u0111\xE1nh ch\u1EB7n\u201D
+    \u0111\u1EB7c tr\u01B0ng\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Ti\xEAm k\xEDch
+    \u0111\xE1nh ch\u1EB7n t\u1EA7m cao \u2013 t\u1ED1c \u0111\u1ED9 cao\n- T\u1ED1c
+    \u0111\u1ED9 t\u1ED1i \u0111a kho\u1EA3ng Mach 2+\n- Ho\u1EA1t \u0111\u1ED9ng
+    t\u1ED1t \u1EDF \u0111\u1ED9 cao l\u1EDBn, nhi\u1EC7m v\u1EE5 ph\xF2ng kh\xF4ng
+    khu v\u1EF1c\n- Avionics v\xE0 radar \u0111\u01B0\u1EE3c c\u1EA3i ti\u1EBFn so
+    v\u1EDBi J-8 th\u1EBF h\u1EC7 \u0111\u1EA7u\n3. V\u0169 kh\xED \u2013 trang b\u1ECB
+    \u2013 s\u1EE9c ch\u1EDF\nPh\xE1o g\u1EAFn trong th\xE2n\n- Mang t\xEAn l\u1EEDa
+    kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m ng\u1EAFn/trung (PL-2, PL-5, PL-8\u2026
+    t\xF9y bi\u1EBFn th\u1EC3)\n- Trang b\u1ECB radar \u0111\xE1nh ch\u1EB7n, h\u1EC7
+    th\u1ED1ng d\u1EABn \u0111\u01B0\u1EDDng \u2013 ng\u1EAFm b\u1EAFn\n- Kh\xF4ng
+    t\u1ED1i \u01B0u cho nhi\u1EC7m v\u1EE5 t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t
+    n\u1EB7ng\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Shenyang J-8II
+    (c\xF2n g\u1ECDi J-8LL trong m\u1ED9t s\u1ED1 t\xE0i li\u1EC7u)\n- Qu\u1ED1c
+    gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Trung Qu\u1ED1c (Shenyang Aircraft
+    Corporation)"

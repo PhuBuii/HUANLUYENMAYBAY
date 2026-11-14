@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: PC-7
+  m_EditorClassIdentifier: 
+  aircraftName: PC-7
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY CHIEN
+    DAU CHIEN LUOC/PC-7.prefab
+  prefab: {fileID: 1917380396555452994, guid: 93d4fec25ea06c5478462aed3130f65e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    hu\u1EA5n luy\u1EC7n c\xE1nh qu\u1EA1t, 1 \u0111\u1ED9ng c\u01A1 turboprop\n-
+    C\xE1nh th\u1EB3ng g\u1EAFn th\u1EA5p, th\xE2n g\u1ECDn nh\u1EB9\n- Bu\u1ED3ng
+    l\xE1i 2 ch\u1ED7 ng\u1ED3i tr\u01B0\u1EDBc\u2013sau (tandem), canopy trong su\u1ED1t\n-
+    D\xE1ng th\u1EC3 thao, \u0111\u01A1n gi\u1EA3n, d\u1EC5 nh\u1EADn bi\u1EBFt\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay hu\u1EA5n luy\u1EC7n c\u01A1
+    b\u1EA3n \u2013 n\xE2ng cao cho phi c\xF4ng qu\xE2n s\u1EF1\n- Bay \u1ED5n \u0111\u1ECBnh,
+    ph\u1EA3n h\u1ED3i \u0111i\u1EC1u khi\u1EC3n t\u1ED1t, ph\xF9 h\u1EE3p \u0111\xE0o
+    t\u1EA1o ban \u0111\u1EA7u\n- Chi ph\xED v\u1EADn h\xE0nh th\u1EA5p, \u0111\u1ED9
+    tin c\u1EADy cao\n- C\xF3 th\u1EC3 c\u1EA3i bi\u1EBFn l\xE0m t\u1EA5n c\xF4ng
+    h\u1EA1ng nh\u1EB9 ho\u1EB7c tu\u1EA7n tra (t\xF9y c\u1EA5u h\xECnh)\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Phi\xEAn b\u1EA3n hu\u1EA5n
+    luy\u1EC7n: kh\xF4ng mang v\u0169 kh\xED\n- Phi\xEAn b\u1EA3n v\u0169 trang nh\u1EB9:
+    rocket, bom nh\u1EB9, pod s\xFAng (t\xF9y kh\xE1ch h\xE0ng)\n- Avionics hu\u1EA5n
+    luy\u1EC7n c\u01A1 b\u1EA3n; kh\xF4ng ch\u1EDF qu\xE2n\n- T\u1EA3i v\u0169 kh\xED
+    nh\u1EB9, ph\u1EE5c v\u1EE5 nhi\u1EC7m v\u1EE5 h\u1ED7 tr\u1EE3 h\u1EA1n ch\u1EBF\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Pilatus PC-7\n- Qu\u1ED1c gia
+    ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Th\u1EE5y S\u0129 (Pilatus Aircraft)"

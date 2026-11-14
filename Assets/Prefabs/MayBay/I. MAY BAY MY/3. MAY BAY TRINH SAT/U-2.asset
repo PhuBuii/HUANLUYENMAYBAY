@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: U-2
+  m_EditorClassIdentifier: 
+  aircraftName: U-2
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/U-2.prefab
+  prefab: {fileID: 3066407270493058837, guid: e2ebd7d4b0ec3e4448ba1b95f8df7f37, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    trinh s\xE1t c\xE1nh r\u1EA5t d\xE0i v\xE0 m\u1ECFng, s\u1EA3i c\xE1nh l\u1EDBn
+    b\u1EA5t th\u01B0\u1EDDng\n- M\u1ED9t \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c,
+    th\xE2n thon, d\xE1ng nh\u01B0 t\xE0u l\u01B0\u1EE3n\n- B\u1ED9 c\xE0ng ph\u1EE5
+    (pogos) th\xE1o r\u1EDDi khi c\u1EA5t c\xE1nh/h\u1EA1 c\xE1nh\n- Bu\u1ED3ng l\xE1i
+    \u0111\u01A1n, k\xEDnh canopy n\u1ED5i cao\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    M\xE1y bay trinh s\xE1t t\u1EA7m cao chi\u1EBFn l\u01B0\u1EE3c (bay \u1EDF \u0111\u1ED9
+    cao r\u1EA5t l\u1EDBn)\n- Th\u1EF1c hi\u1EC7n nhi\u1EC7m v\u1EE5 ISR: gi\xE1m
+    s\xE1t, ch\u1EE5p \u1EA3nh, thu t\xEDn hi\u1EC7u \u0111i\u1EC7n t\u1EED\n- Bay
+    l\xE2u, \u0111i\u1EC1u khi\u1EC3n tr\u1EF1c ti\u1EBFp b\u1EDFi phi c\xF4ng\n-
+    Ho\u1EA1t \u0111\u1ED9ng t\u1EEB c\u0103n c\u1EE9 m\u1EB7t \u0111\u1EA5t; c\u1EA7n
+    k\u1EF9 thu\u1EADt h\u1EA1 c\xE1nh \u0111\u1EB7c th\xF9\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED\n- Trang
+    b\u1ECB camera trinh s\xE1t quang h\u1ECDc, EO/IR, radar SAR, thi\u1EBFt b\u1ECB
+    SIGINT/ELINT\n- Khoang t\u1EA3i trong th\xE2n v\xE0 pod d\u01B0\u1EDBi c\xE1nh
+    cho c\u1EA3m bi\u1EBFn chuy\xEAn d\u1EE5ng\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Lockheed U-2 Dragon Lady\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Hoa K\u1EF3 (Lockheed Martin)"

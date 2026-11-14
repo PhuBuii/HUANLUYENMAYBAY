@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: AH-1
+  m_EditorClassIdentifier: 
+  aircraftName: AH-1
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/AH-1.prefab
+  prefab: {fileID: 8130664382168677866, guid: 1027e15249c5d144aa354be3ef02733e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Tr\u1EF1c
+    th\u0103ng t\u1EA5n c\xF4ng, th\xE2n thon h\u1EB9p, bu\u1ED3ng l\xE1i tandem
+    (2 ch\u1ED7 tr\u01B0\u1EDBc\u2013sau)\n- Rotor ch\xEDnh 2 c\xE1nh (c\xE1c bi\u1EBFn
+    th\u1EC3 \u0111\u1EDDi \u0111\u1EA7u), \u0111u\xF4i d\xE0i g\u1ECDn\n- M\u0169i
+    nh\u1ECDn, c\xE1nh ng\u1EAFn hai b\xEAn \u0111\u1EC3 treo v\u0169 kh\xED\n- H\xECnh
+    d\xE1ng \u201Cr\u1EAFn h\u1ED5 mang\u201D \u0111\u1EB7c tr\u01B0ng\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5 ch\xEDnh: t\u1EA5n c\xF4ng m\u1EB7t
+    \u0111\u1EA5t, y\u1EC3m tr\u1EE3 h\u1ECFa l\u1EF1c t\u1EA7m g\u1EA7n, ch\u1ED1ng
+    t\u0103ng\n- C\u01A1 \u0111\u1ED9ng cao \u1EDF \u0111\u1ED9 cao th\u1EA5p, ph\u1ED1i
+    h\u1EE3p b\u1ED9 binh \u2013 thi\u1EBFt gi\xE1p\n- Nhi\u1EC1u bi\u1EBFn th\u1EC3
+    qua th\u1EDDi gian (AH-1G, AH-1F, AH-1W, AH-1Z)\n- Phi\xEAn b\u1EA3n m\u1EDBi
+    (AH-1Z) c\xF3 c\u1EA3m bi\u1EBFn hi\u1EC7n \u0111\u1EA1i, t\xE1c chi\u1EBFn ng\xE0y/\u0111\xEAm\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o/turret
+    m\u0169i (20 mm) ho\u1EB7c s\xFAng m\xE1y t\xF9y bi\u1EBFn th\u1EC3\n- T\xEAn
+    l\u1EEDa ch\u1ED1ng t\u0103ng (TOW, Hellfire), rocket 70 mm\n- Trang b\u1ECB
+    c\u1EA3m bi\u1EBFn EO/IR, m\u0169 bay hi\u1EC3n th\u1ECB, h\u1EC7 th\u1ED1ng
+    t\u1EF1 v\u1EC7\n- Kh\xF4ng ch\u1EDF qu\xE2n; t\u1EA3i tr\u1ECDng t\u1EADp trung
+    cho v\u0169 kh\xED v\xE0 nhi\xEAn li\u1EC7u\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: AH-1 Cobra (bi\u1EBFn th\u1EC3 hi\u1EC7n \u0111\u1EA1i: AH-1Z Viper)\n-
+    Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Hoa K\u1EF3 (Bell Helicopter)"

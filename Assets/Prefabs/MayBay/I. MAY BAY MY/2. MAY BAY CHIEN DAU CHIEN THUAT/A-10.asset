@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: A-10
+  m_EditorClassIdentifier: 
+  aircraftName: A-10
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/A-10.prefab
+  prefab: {fileID: 3495825529625834025, guid: 36e9a9f3a95167e4db8659440ce4089c, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\_\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u b\u1EA7u d\u1EE5c; hai c\u1EEDa h\xFAt kh\xED
+    to k\u1EB9p hai b\xEAn th\xE2n tr\xEAn c\xE1nh; c\xE1nh d\u01B0\u1EDBi th\xE2n,
+    c\xF3 g\xF3c ng\u1EEDa, \u0111u\xF4i \u0111\u1EE9ng k\xE9p \u1EDF hai \u0111\u1EA7u
+    \u0111u\xF4i ngang.\_\r\n- Nh\xECn ng\u1EEDa; \u0111\u1EA7u d\xE0i t\xF9; c\xE1nh
+    g\u1EA7n nh\u01B0 h\xECnh ch\u1EEF nh\u1EADt; 2 \u0111\u1ED9ng c\u01A1 \u1EDF
+    2 b\xEAn th\xE2n, sau c\xE1nh; \u0111u\xF4i ngang h\xECnh ch\u1EEF nh\u1EADt.\_\r\n-
+    Nh\xECn ngang: \u0111\u1EA7u h\u01A1i t\xF9; n\u1EAFp bu\u1ED3ng l\xE1i cao;
+    th\xE2n tr\u01B0\u1EDBc to, thon nh\u1ECF v\u1EC1 sau, \u0111\u1ED9ng c\u01A1
+    sau c\xE1nh, cao h\u01A1n th\xE2n; \u0111u\xF4i \u0111\u1EE9ng h\xECnh thang.\_\r\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n- T\u1ED5 bay: 1 ng\u01B0\u1EDDi.\_\r\n-
+    Th\xE2n d\xE0i: 16,14m.\_\r\n- S\u1EA3i c\xE1nh: 17,53m.\_\r\n- Chi\u1EC1u cao:
+    4,39m.\_\r\n- \u0110\u1ED9ng c\u01A1: 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\_\r\n-
+    Vmax: 740km/h; Vtb: 550km/h (153m/s); Vkc: 30m/s.\_\r\n- Hmax: 12.500m; Htb:
+    1.500 \u0111\u1EBFn 3.000m.\_\r\n- T\u1EA7m bay xa: 4.647km.\_\r\n- B\xE1n k\xEDnh
+    ho\u1EA1t \u0111\u1ED9ng: 1.000 \u0111\u1EBFn 1.200km.\_\r\n- Th\u1EDDi gian
+    ho\u1EA1t \u0111\u1ED9ng: 6 \u0111\u1EBFn 8h (c\xF3 ti\u1EBFp d\u1EA7u). \r\n-
+    G\xF3c b\u1ED5 nh\xE0o 30\xB0 \u0111\u1EBFn 400.\_\r\n3. V\u0169 kh\xED - trang
+    b\u1ECB - s\u1EE9c ch\u1EDF\_\r\n- S\u1EE9c ch\u1EDF: 7.240kg bom \u0111\u1EA1n
+    (bom: 4.500kg lo\u1EA1i MK-84, MK-82; CBU-52/71, CBU-6); t\xEAn l\u1EEDa: 6 t\xEAn
+    l\u1EEDa \"K- \u0110\" Maverick, 1 ph\xE1o 30 ly 7 n\xF2ng.\_\r\n- Rada s\u1EE5c
+    s\u1EA1o ch\u1EC9 th\u1ECB m\u1EE5c ti\xEAu; h\u1EC7 th\u1ED1ng \u0111i\u1EC1u
+    khi\u1EC3n bom, t\xEAn\_l\u1EEDa, trinh s\xE1t v\xE0 g\xE2y nhi\u1EC5u.\_\r\n4.
+    Ghi ch\xFA\_\r\nA-10 l\xE0 m\xE1y bay c\u01B0\u1EDDng k\xEDch chi vi\u1EC7n ho\u1EA3
+    l\u1EF1c do M\u1EF9 s\u1EA3n xu\u1EA5t (trang b\u1ECB ch\u1EE7 y\u1EBFu cho l\u1EE5c
+    qu\xE2n).\_\r"

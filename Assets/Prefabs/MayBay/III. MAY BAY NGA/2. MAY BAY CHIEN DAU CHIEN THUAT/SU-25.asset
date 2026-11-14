@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SU-25
+  m_EditorClassIdentifier: 
+  aircraftName: SU-25
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN THUAT/SU-25.prefab
+  prefab: {fileID: 6461658314621210242, guid: 22e821f2f14f3c845a2288ec4dc34efb, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    c\u01B0\u1EDDng k\xEDch t\u1EA7m th\u1EA5p, 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n
+    l\u1EF1c g\u1EAFn cao hai b\xEAn th\xE2n sau\n- C\xE1nh th\u1EB3ng g\u1EAFn th\u1EA5p,
+    d\xE0y v\xE0 kh\u1ECFe, t\u1ED1i \u01B0u bay ch\u1EADm \u2013 \u1ED5n \u0111\u1ECBnh\n-
+    Bu\u1ED3ng l\xE1i b\u1ECDc gi\xE1p d\xE0y (titan), m\u0169i tr\xF2n\n- D\xE1ng
+    t\u1ED5ng th\u1EC3 \u201Cth\xF4, ch\u1EAFc\u201D, t\u01B0\u01A1ng t\u1EF1 A-10
+    c\u1EE7a M\u1EF9\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5
+    ch\xEDnh: y\u1EC3m tr\u1EE3 h\u1ECFa l\u1EF1c t\u1EA7m g\u1EA7n (CAS) cho b\u1ED9
+    binh\n- Ho\u1EA1t \u0111\u1ED9ng hi\u1EC7u qu\u1EA3 \u1EDF \u0111\u1ED9 cao th\u1EA5p,
+    ch\u1ECBu \u0111\u01B0\u1EE3c h\u1ECFa l\u1EF1c ph\xF2ng kh\xF4ng nh\u1EB9\n-
+    Bay \u0111\u01A1n gi\u1EA3n, d\u1EC5 b\u1EA3o d\u01B0\u1EE1ng, ph\xF9 h\u1EE3p
+    s\xE2n bay d\xE3 chi\u1EBFn\n- Phi\xEAn b\u1EA3n n\xE2ng c\u1EA5p (Su-25SM/SM3)
+    c\xF3 avionics hi\u1EC7n \u0111\u1EA1i h\u01A1n\n3. V\u0169 kh\xED \u2013 trang
+    b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n 30 mm (GSh-30-2)\n-
+    Mang rocket, bom th\u01B0\u1EDDng/bom d\u1EABn \u0111\u01B0\u1EDDng, t\xEAn l\u1EEDa
+    \u0111\u1ED1i \u0111\u1EA5t\n- C\xF3 th\u1EC3 mang t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng
+    t\u1EA7m ng\u1EAFn \u0111\u1EC3 t\u1EF1 v\u1EC7\n- T\u1EA3i tr\u1ECDng v\u0169
+    kh\xED l\u1EDBn so v\u1EDBi k\xEDch th\u01B0\u1EDBc; nhi\u1EC1u \u0111i\u1EC3m
+    treo ngo\xE0i\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Sukhoi Su-25\n-
+    Bi\u1EC7t danh NATO: Frogfoot\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Li\xEAn X\xF4 / Nga (Sukhoi)"

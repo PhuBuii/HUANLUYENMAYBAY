@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: LIUTYI
+  m_EditorClassIdentifier: 
+  aircraftName: LIUTYI
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/LIUTYI.prefab
+  prefab: {fileID: 3306099413607142655, guid: edd726f6ad688374989681f5387a83a8, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\xE1nh
+    th\u1EB3ng, th\xE2n d\xE0i, \u0111u\xF4i ch\u1EEF V\n- \u0110\u1ED9ng c\u01A1
+    c\xE1nh qu\u1EA1t \u0111\u1EA9y (pusher propeller) ph\xEDa sau\n- K\xEDch th\u01B0\u1EDBc
+    trung b\xECnh, thi\u1EBFt k\u1EBF \u0111\u01A1n gi\u1EA3n\n- H\xECnh d\xE1ng
+    ph\xF9 h\u1EE3p UAV t\u1EA5n c\xF4ng t\u1EA7m xa gi\xE1 r\u1EBB\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- UAV t\u1EA5n c\xF4ng t\u1EA7m xa / UAV c\u1EA3m t\u1EED\n-
+    Bay theo l\u1ED9 tr\xECnh l\u1EADp tr\xECnh tr\u01B0\u1EDBc (GPS/INS)\n- T\u1EA7m
+    ho\u1EA1t \u0111\u1ED9ng xa, d\xF9ng \u0111\u1EC3 \u0111\xE1nh m\u1EE5c ti\xEAu
+    c\u1ED1 \u0111\u1ECBnh\n- Kh\xF4ng y\xEAu c\u1EA7u \u0111i\u1EC1u khi\u1EC3n
+    li\xEAn t\u1EE5c\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Mang \u0111\u1EA7u n\u1ED5 t\xEDch h\u1EE3p trong th\xE2n\n- Kh\xF4ng mang c\u1EA3m
+    bi\u1EBFn ISR ph\u1EE9c t\u1EA1p\n- T\u1ED1i \u01B0u cho nhi\u1EC7m v\u1EE5 t\u1EA5n
+    c\xF4ng m\u1ED9t chi\u1EC1u\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Liutyi UAV\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n: Ukraine\n- Ph\xE2n lo\u1EA1i:
+    UAV t\u1EA5n c\xF4ng t\u1EA7m xa / loitering-strike UAV"

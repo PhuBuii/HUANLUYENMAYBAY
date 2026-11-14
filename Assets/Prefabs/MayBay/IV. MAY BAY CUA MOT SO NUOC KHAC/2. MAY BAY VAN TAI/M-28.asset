@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: M-28
+  m_EditorClassIdentifier: 
+  aircraftName: M-28
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/2. MAY BAY VAN
+    TAI/M-28.prefab
+  prefab: {fileID: 3063984929772118428, guid: 8f5e12b6c86da224d9bce305b2776725, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    v\u1EADn t\u1EA3i c\xE1nh cao, 2 \u0111\u1ED9ng c\u01A1 c\xE1nh qu\u1EA1t (turboprop)\n-
+    Th\xE2n ng\u1EAFn, ch\u1EAFc; \u0111u\xF4i ch\u1EEF T\n- C\u1EEDa khoang sau
+    hai c\xE1nh m\u1EDF (clamshell) \u0111\u1EC3 b\u1ED1c d\u1EE1\n- Thi\u1EBFt k\u1EBF
+    t\u1ED1i \u01B0u STOL (c\u1EA5t/h\u1EA1 c\xE1nh r\u1EA5t ng\u1EAFn)\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay v\u1EADn t\u1EA3i h\u1EA1ng nh\u1EB9
+    \u2013 \u0111a nhi\u1EC7m\n- Ho\u1EA1t \u0111\u1ED9ng hi\u1EC7u qu\u1EA3 \u1EDF
+    s\xE2n bay ng\u1EAFn, \u0111\u01B0\u1EDDng b\u0103ng d\xE3 chi\u1EBFn, \u0111\u1ECBa
+    h\xECnh kh\xF3\n- Nhi\u1EC7m v\u1EE5: v\u1EADn t\u1EA3i, ti\u1EBFp t\u1EBF, th\u1EA3
+    h\xE0ng, c\u1EE9u tr\u1EE3, tu\u1EA7n tra (t\xF9y bi\u1EBFn th\u1EC3)\n- C\xF3
+    c\xE1c phi\xEAn b\u1EA3n qu\xE2n s\u1EF1, b\xE1n qu\xE2n s\u1EF1 v\xE0 d\xE2n
+    d\u1EE5ng\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Kh\xF4ng trang b\u1ECB v\u0169 kh\xED t\u1EA5n c\xF4ng (b\u1EA3n v\u1EADn t\u1EA3i
+    ti\xEAu chu\u1EA9n)\n- S\u1EE9c ch\u1EDF kho\u1EA3ng 15\u201319 binh s\u0129/h\xE0nh
+    kh\xE1ch ho\u1EB7c h\xE0ng h\xF3a t\u01B0\u01A1ng \u0111\u01B0\u01A1ng\n- C\xF3
+    th\u1EC3 l\u1EAFp thi\u1EBFt b\u1ECB nhi\u1EC7m v\u1EE5: radar quan s\xE1t, EO/IR,
+    li\xEAn l\u1EA1c t\u0103ng c\u01B0\u1EDDng (b\u1EA3n \u0111\u1EB7c bi\u1EC7t)\n-
+    Khoang h\xE0ng linh ho\u1EA1t, h\u1ED7 tr\u1EE3 th\u1EA3 h\xE0ng b\u1EB1ng d\xF9\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: PZL M28 Skytruck (qu\xE2n s\u1EF1
+    Ba Lan g\u1ECDi M-28 Bryza)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Ba Lan (PZL Mielec)"

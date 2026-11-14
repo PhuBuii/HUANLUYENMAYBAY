@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SU-24
+  m_EditorClassIdentifier: 
+  aircraftName: SU-24
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/SU-24.prefab
+  prefab: {fileID: 8107826525147043319, guid: e1947a7b0b1d60d4eb9226768f1ad22d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, c\xE1nh c\u1EE5p\u2013x\xF2e (variable-sweep)\n-
+    Bu\u1ED3ng l\xE1i 2 ch\u1ED7 ng\u1ED3i c\u1EA1nh nhau (side-by-side) \u2013 r\u1EA5t
+    \u0111\u1EB7c tr\u01B0ng\n- Th\xE2n ch\u1EAFc, m\u0169i l\u1EDBn ch\u1EE9a radar;
+    c\xE0ng \u0111\xE1p gia c\u01B0\u1EDDng\n- Thi\u1EBFt k\u1EBF t\u1ED1i \u01B0u
+    bay th\u1EA5p \u2013 nhanh \u2013 mang t\u1EA3i n\u1EB7ng\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- M\xE1y bay c\u01B0\u1EDDng k\xEDch/ti\xEAm k\xEDch-bom chi\u1EBFn
+    thu\u1EADt\n- Th\u1EF1c hi\u1EC7n t\u1EA5n c\xF4ng t\u1EA7m th\u1EA5p, m\u1ECDi
+    th\u1EDDi ti\u1EBFt, xuy\xEAn ph\xF2ng kh\xF4ng\n- Bay nhanh \u1EDF \u0111\u1ED9
+    cao th\u1EA5p, b\xE1m \u0111\u1ECBa h\xECnh\n- \u0110\xE3 ph\u1EE5c v\u1EE5 r\u1ED9ng
+    r\xE3i th\u1EDDi Chi\u1EBFn tranh L\u1EA1nh; hi\u1EC7n nhi\u1EC1u n\u01B0\u1EDBc
+    v\u1EABn khai th\xE1c\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n\n- Mang bom th\u01B0\u1EDDng/bom d\u1EABn
+    \u0111\u01B0\u1EDDng, t\xEAn l\u1EEDa \u0111\u1ED1i \u0111\u1EA5t, t\xEAn l\u1EEDa
+    ch\u1ED1ng h\u1EA1m\n- C\xF3 th\u1EC3 mang t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng
+    t\u1EA7m ng\u1EAFn \u0111\u1EC3 t\u1EF1 v\u1EC7\n- Trang b\u1ECB radar t\u1EA5n
+    c\xF4ng, h\u1EC7 th\u1ED1ng d\u1EABn \u0111\u01B0\u1EDDng \u2013 t\xE1c chi\u1EBFn
+    \u0111i\u1EC7n t\u1EED\n- T\u1EA3i tr\u1ECDng v\u0169 kh\xED l\u1EDBn nh\u1EDD
+    nhi\u1EC1u \u0111i\u1EC3m treo ngo\xE0i\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Sukhoi Su-24 (bi\u1EC7t danh NATO: Fencer)\n- Qu\u1ED1c gia ph\xE1t
+    tri\u1EC3n/s\u1EA3n xu\u1EA5t: Li\xEAn X\xF4/Nga (Sukhoi)"

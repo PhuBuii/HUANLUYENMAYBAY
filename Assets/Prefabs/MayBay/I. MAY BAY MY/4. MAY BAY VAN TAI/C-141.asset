@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: C-141
+  m_EditorClassIdentifier: 
+  aircraftName: C-141
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/C-141.prefab
+  prefab: {fileID: 8799722400507097889, guid: e1b46a14903340c4db5cc57b906dc9f9, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    v\u1EADn t\u1EA3i qu\xE2n s\u1EF1 ph\u1EA3n l\u1EF1c, 4 \u0111\u1ED9ng c\u01A1
+    treo d\u01B0\u1EDBi c\xE1nh\n- C\xE1nh cao, th\xE2n d\xE0i; \u0111u\xF4i ch\u1EEF
+    T\n- Th\xE2n tr\u01A1n, kh\xF4ng c\xF3 c\xE1nh qu\u1EA1t (kh\xE1c C-130)\n- C\u1EEDa
+    khoang h\xE0ng ph\xEDa sau (m\u1ED9t s\u1ED1 bi\u1EBFn th\u1EC3 c\xF3 kh\u1EA3
+    n\u0103ng ti\u1EBFp nhi\xEAn li\u1EC7u tr\xEAn kh\xF4ng)\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5 v\u1EADn t\u1EA3i chi\u1EBFn l\u01B0\u1EE3c
+    t\u1EA7m xa cho qu\xE2n \u0111\u1ED9i\n- Bay nhanh h\u01A1n m\xE1y bay v\u1EADn
+    t\u1EA3i c\xE1nh qu\u1EA1t, ph\xF9 h\u1EE3p tuy\u1EBFn li\xEAn l\u1EE5c \u0111\u1ECBa\n-
+    Chuy\xEAn ch\u1EDF binh l\xEDnh, trang b\u1ECB, h\xE0ng ti\u1EBFp t\u1EBF s\u1ED1
+    l\u01B0\u1EE3ng l\u1EDBn\n- \u0110\xE3 t\u1EEBng l\xE0 x\u01B0\u01A1ng s\u1ED1ng
+    v\u1EADn t\u1EA3i chi\u1EBFn l\u01B0\u1EE3c c\u1EE7a Kh\xF4ng qu\xE2n M\u1EF9
+    (nay \u0111\xE3 ngh\u1EC9 h\u01B0u)\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013
+    s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169 kh\xED t\u1EA5n c\xF4ng\n- T\u1EA3i
+    tr\u1ECDng kho\u1EA3ng 30\u201332 t\u1EA5n\n- Ch\u1EDF \u0111\u01B0\u1EE3c h\xE0ng
+    tr\u0103m binh s\u0129 ho\u1EB7c c\xE1ng c\u1EE9u th\u01B0\u01A1ng\n- Trang b\u1ECB
+    h\u1EC7 th\u1ED1ng d\u1EABn \u0111\u01B0\u1EDDng, li\xEAn l\u1EA1c qu\xE2n s\u1EF1
+    ti\xEAu chu\u1EA9n th\u1EDDi k\u1EF3 Cold War\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: C-141 Starlifter\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Hoa K\u1EF3 (Lockheed)"

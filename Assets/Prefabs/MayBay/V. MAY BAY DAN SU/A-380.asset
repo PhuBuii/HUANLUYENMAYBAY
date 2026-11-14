@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: A-380
+  m_EditorClassIdentifier: 
+  aircraftName: A-380
+  category: "D\xE2n s\u1EF1"
+  address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-380.prefab
+  prefab: {fileID: 7520460276073862054, guid: bb7f6f5a487396446a8ceccc024caee0, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    th\xE2n r\u1ED9ng si\xEAu l\u1EDBn, 2 t\u1EA7ng (double-deck) ch\u1EA1y su\u1ED1t
+    th\xE2n\n- 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c treo d\u01B0\u1EDBi c\xE1nh\n-
+    C\xE1nh r\u1EA5t l\u1EDBn, c\xE0ng \u0111\xE1p nhi\u1EC1u b\xE1nh; k\xEDch th\u01B0\u1EDBc
+    \u0111\u1ED3 s\u1ED9 nh\u1EA5t trong h\xE0ng kh\xF4ng d\xE2n d\u1EE5ng\n- D\xE1ng
+    t\u1ED5ng th\u1EC3 b\u1EC1 th\u1EBF, c\u1EEDa s\u1ED5 hai t\u1EA7ng d\u1EC5 nh\u1EADn
+    bi\u1EBFt\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ch\u1EDF kh\xE1ch
+    si\xEAu l\u1EDBn t\u1EA7m xa \u2013 li\xEAn l\u1EE5c \u0111\u1ECBa\n- T\u1ED1i
+    \u01B0u cho \u0111\u01B0\u1EDDng bay tr\u1EE5c ch\xEDnh, s\xE2n bay l\u1EDBn,
+    m\u1EADt \u0111\u1ED9 h\xE0nh kh\xE1ch cao\n- Bay \xEAm, \u0111\u1ED9 \u1ED3n
+    th\u1EA5p so v\u1EDBi k\xEDch th\u01B0\u1EDBc; \u1ED5n \u0111\u1ECBnh \u1EDF
+    h\xE0nh tr\xECnh d\xE0i\n- Hi\u1EC7u qu\u1EA3 khi khai th\xE1c \u0111\u1EA7y
+    t\u1EA3i; y\xEAu c\u1EA7u h\u1EA1 t\u1EA7ng s\xE2n bay ph\xF9 h\u1EE3p\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng trang b\u1ECB
+    v\u0169 kh\xED\n- S\u1EE9c ch\u1EDF \u0111i\u1EC3n h\xECnh kho\u1EA3ng 450\u2013550
+    h\xE0nh kh\xE1ch (t\u1ED1i \u0111a >800 theo c\u1EA5u h\xECnh d\xE0y)\n- Bu\u1ED3ng
+    l\xE1i k\xEDnh hi\u1EC7n \u0111\u1EA1i; khoang h\xE0nh l\xFD r\u1EA5t l\u1EDBn\n-
+    Ti\u1EC7n nghi khoang h\xE0nh kh\xE1ch \u0111a d\u1EA1ng (t\xF9y h\xE3ng): qu\u1EA7y
+    bar, lounge, ph\xF2ng ngh\u1EC9\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Airbus A380\n- Nh\xE0 s\u1EA3n xu\u1EA5t: Airbus (Ch\xE2u \xC2u)"

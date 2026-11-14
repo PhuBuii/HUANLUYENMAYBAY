@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: F-35
+  m_EditorClassIdentifier: 
+  aircraftName: F-35
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-35.prefab
+  prefab: {fileID: 1549832880606900419, guid: 95d685722179a8842a1be319ac7330e4, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    ti\xEAm k\xEDch t\xE0ng h\xECnh th\u1EBF h\u1EC7 5, th\xE2n g\xF3c c\u1EA1nh,
+    b\u1EC1 m\u1EB7t ph\u1EE7 v\u1EADt li\u1EC7u h\u1EA5p th\u1EE5 s\xF3ng radar\n-
+    M\u1ED9t \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c \u0111\u1EB7t trong th\xE2n,
+    c\u1EEDa h\xFAt kh\xED ch\u1EEF S\n- C\xE1nh tam gi\xE1c bi\u1EBFn d\u1EA1ng,
+    \u0111u\xF4i \u0111\u1EE9ng \u0111\xF4i nghi\xEAng ra ngo\xE0i\n- Bu\u1ED3ng
+    l\xE1i k\xEDnh li\u1EC1n kh\u1ED1i (canopy m\u1ED9t m\u1EA3nh), kh\xF4ng c\xF3
+    khung che\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5 \u0111a
+    n\u0103ng: chi\u1EBFm \u01B0u th\u1EBF tr\xEAn kh\xF4ng, t\u1EA5n c\xF4ng m\u1EB7t
+    \u0111\u1EA5t, trinh s\xE1t \u2013 t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED\n-
+    T\xE0ng h\xECnh cao (gi\u1EA3m RCS), h\u1EE3p nh\u1EA5t c\u1EA3m bi\u1EBFn (sensor
+    fusion) v\xE0 li\xEAn k\u1EBFt d\u1EEF li\u1EC7u m\u1EA1ng\n- Ba bi\u1EBFn th\u1EC3
+    ch\xEDnh:\n + F-35A (c\u1EA5t h\u1EA1 c\xE1nh th\xF4ng th\u01B0\u1EDDng)\n +
+    F-35B (c\u1EA5t c\xE1nh ng\u1EAFn/h\u1EA1 c\xE1nh th\u1EB3ng \u0111\u1EE9ng \u2013
+    STOVL)\n + F-35C (ho\u1EA1t \u0111\u1ED9ng tr\xEAn t\xE0u s\xE2n bay)\n- T\u1ED1c
+    \u0111\u1ED9 t\u1ED1i \u0111a kho\u1EA3ng Mach 1.6, tr\u1EA7n bay cao, b\xE1n
+    k\xEDnh t\xE1c chi\u1EBFn l\u1EDBn\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013
+    s\u1EE9c ch\u1EDF\n- V\u0169 kh\xED trong khoang (gi\u1EEF t\xE0ng h\xECnh):
+    t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng, bom d\u1EABn \u0111\u01B0\u1EDDng
+    ch\xEDnh x\xE1c\n\u0110i\u1EC3m treo ngo\xE0i (khi kh\xF4ng c\u1EA7n t\xE0ng
+    h\xECnh) \u0111\u1EC3 t\u0103ng t\u1EA3i v\u0169 kh\xED\n- Trang b\u1ECB c\u1EA3m
+    bi\u1EBFn: radar AESA, h\u1EC7 th\u1ED1ng quang-\u0111i\u1EC7n EO/IR, m\u0169
+    bay hi\u1EC3n th\u1ECB t\xEDch h\u1EE3p\n- Ph\xE1o g\u1EAFn trong (F-35A) ho\u1EB7c
+    pod ph\xE1o (B/C) t\xF9y bi\u1EBFn th\u1EC3\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: F-35 Lightning II\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Hoa K\u1EF3 (ch\u01B0\u01A1ng tr\xECnh h\u1EE3p t\xE1c \u0111a qu\u1ED1c
+    gia)"

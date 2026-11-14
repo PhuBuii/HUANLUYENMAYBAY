@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: B-1
+  m_EditorClassIdentifier: 
+  aircraftName: B-1
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/1. MAY BAY NEM BOM CHIEN LUOC/B-1.prefab
+  prefab: {fileID: 8357192652283020672, guid: 92e17e83f32b1bc46b6a7037946ad226, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u tam gi\xE1c; c\xE1nh d\u01B0\u1EDBi th\xE2n, 4
+    c\u1EEDa h\xFAt kh\xED h\xECnh vu\xF4ng k\u1EB9p hai b\xEAn th\xE2n \r\n(m\u1ED7i
+    b\xEAn 2 c\u1EEDa) d\u01B0\u1EDBi c\xE1nh; \u0111u\xF4i \u0111\u1EE9ng \u0111\u01A1n;
+    \u0111u\xF4i ngang n\u1EB1m ch\xE2n \u0111u\xF4i \u0111\u1EE9ng\r\n- Nh\xECn
+    ng\u1EEDa: \u0111\u1EA7u nh\u1ECDn; th\xE2n gi\u1EEFa to; c\xE1nh v\xE1t t\xEAn,
+    c\xF3 th\u1EC3 thay \u0111\u1ED5i g\xF3c (c\u1EE5p, xo\xE8); \u0111u\xF4i \r\nngang
+    v\u1EADt t\xEAn.\r\n- Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn; bu\u1ED3ng l\xE1i
+    h\u01A1i cao; th\xE2n d\xE0i, thon; \u0111\u1ED9ng c\u01A1 n\u1EB1m \u1EDF d\u01B0\u1EDBi
+    th\xE2n; \r\n\u0111u\xF4i \u0111\u1EE9ng v\xE1t tr\u01B0\u1EDBc ng\u1EA3 v\u1EC1
+    sau.\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n- T\u1ED5 bay: 4 ng\u01B0\u1EDDi.\r\n-
+    Th\xE2n d\xE0i: 44.81m.\r\n- S\u1EA3i c\xE1nh: 41,67m (c\u1EE5p: 23,84m).\r\n-
+    Chi\u1EC1u cao: 10,36m.\r\n- \u0110\u1ED9ng c\u01A1: 4 \u0111\u1ED9ng c\u01A1
+    ph\u1EA3n l\u1EF1c.\r\n- Vmax: 2.316km/h; Vtb: 965 \u0111\u1EBFn 1.019km/h (267
+    \u0111\u1EBFn 283m/s).\r\n- Hmax: 15.200m: Htb: 12.000m.\r\n- T\u1EA7m bay xa:
+    12.000km.\r\n- B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 3.000km.\r\n- Th\u1EDDi
+    gian ho\u1EA1t \u0111\u1ED9ng: 8 \u0111\u1EBFn 9h.\r\n3. V\u0169 kh\xED - trang
+    b\u1ECB - s\u1EE9c ch\u1EDF\r\nS\u1EE9c ch\u1EDF: c\xF3 kh\u1EA3 n\u0103ng mang
+    33.975kg bom th\xF4ng th\u01B0\u1EDDng (MK-82, MK-84) ho\u1EB7c v\u0169 kh\xED
+    h\u1EA1t\r\nnh\xE2n (B-28, B-61, B-83) ho\u1EB7c 24 - 32 t\xEAn l\u1EEDa SRAM-69
+    ho\u1EB7c AGM-86B,\r\n4. Ghi ch\xFA\r\nB-1 l\xE0 m\xE1y bay n\xE9m bom chi\u1EBFn
+    l\u01B0\u1EE3c \u0111a n\u0103ng t\u1EA7m xa do M\u1EF9 s\u1EA3n xu\u1EA5t, \u0111\xE3
+    \u0111\u01B0\u1EE3c M\u1EF9 s\u1EED d\u1EE5ng trong chi\u1EBFn tranh \u1EDF Nam
+    T\u01B0, I-r\u1EAFc, \xC1p-ga-ni-xtan\r"

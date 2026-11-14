@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: MI-17
+  m_EditorClassIdentifier: 
+  aircraftName: MI-17
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/MI-17.prefab
+  prefab: {fileID: 3966542274682276353, guid: c17920d914592334bb560936136f6571, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Bi\u1EBFn
+    th\u1EC3 xu\u1EA5t kh\u1EA9u/n\xE2ng c\u1EA5p c\u1EE7a Mi-8\n- \u0110\u1ED9ng
+    c\u01A1 m\u1EA1nh h\u01A1n, c\u1EEDa h\xFAt kh\xED c\u1EA3i ti\u1EBFn\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- V\u1EADn t\u1EA3i \u0111a nhi\u1EC7m: qu\xE2n,
+    h\xE0ng, c\u1EE9u tr\u1EE3\n- Tin c\u1EADy cao, d\xF9ng r\u1ED9ng r\xE3i to\xE0n
+    c\u1EA7u\n- Ho\u1EA1t \u0111\u1ED9ng t\u1ED1t \u0111\u1ECBa h\xECnh n\xF3ng/cao\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ch\u1EDF 20\u201324
+    binh s\u0129 ho\u1EB7c h\xE0ng n\u1EB7ng\n- C\xF3 th\u1EC3 g\u1EAFn s\xFAng m\xE1y/rocket\n-
+    Avionics t\xF9y c\u1EA5u h\xECnh qu\u1ED1c gia\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Mil Mi-17\n- Qu\u1ED1c gia: Nga (Mil)"

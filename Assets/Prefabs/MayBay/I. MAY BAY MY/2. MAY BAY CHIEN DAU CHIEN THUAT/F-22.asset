@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: F-22
+  m_EditorClassIdentifier: 
+  aircraftName: F-22
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-22.prefab
+  prefab: {fileID: 3466097106187157810, guid: cfcc853fa2655724db57ad7cc72d0e52, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\_\r\n- Nh\xECn
+    tr\u01B0\u1EDBc; \u0111\u1EA7u g\u1EA7n nh\u01B0 h\xECnh thoi; bu\u1ED3ng l\xE1i
+    nh\xF4 cao, hai c\u1EEDa hui khi h\xECnh ch\u1EEF nh\u1EADt k\u1EB9p s\xE1t hai
+    b\xEAn th\xE2n d\u01B0\u1EDBi c\xE1nh; c\u1EA3nh tr\xEAn th\u1EA7n, \u0111u\xF4i
+    k\xE9p \u0111\u1EE9ng, ng\u1EA3 ra ngo\xE0i.\_\r\n- Nh\xECn ng\u1EEDa: \u0111\u1EA7u
+    nh\u1ECDn d\xE0i; th\xE2n h\xECnh ch\u1EEF nh\u1EADt, to; c\xE1nh g\u1EA7n nh\u01B0
+    h\xECnh tam gi\xE1c; \u0111u\xF4i ngang v\xE1t t\xEAn.\_\r\n- Nh\xECn ngang:
+    \u0111\u1EA7u nh\u1ECDn, v\xE1t \u0111\u1EC1u; bu\u1ED3ng l\xE1i cao; th\xE2n
+    thon b\u1EE5ng v\xE1t l\xEAn nh\u1ECDn v\u1EC1 \u0111u\xF4i; \u0111u\xF4i \u0111\u1EE9ng
+    h\xECnh thang v\xE1t \u0111\u1EC1u.\_\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n-
+    T\u1ED5 bay: 1 ng\u01B0\u1EDDi.\_\r\n- Th\xE2n d\xE0i: 16,92m.\_\r\n- S\u1EA3i
+    c\xE1nh: 13,56m.\_\r\n- Chi\u1EC1u cao: 5,08m.\_\r\n- \u0110\u1ED9ng c\u01A1:
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\_\r\n- Vmax: 1.482km/h; Vtb: 900
+    \u0111\u1EBFn 1.000km/h (250 \u0111\u1EBFn 277m/s). - Hmax: 15.240m; Htb: 9.150m.\_\r\n3.
+    V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\_\r\n- 1 s\xFAng 20 ly 6 n\xF2ng;
+    bom GBU-22; \u0111\u1EA1n th\xF4ng minh 32 JDAM; ho\u1EB7c t\xEAn l\u1EEDa \"K-
+    K\" lo\u1EA1i AIM-9X, AIM-120; t\xEAn l\u1EEDa \"K - \u0110\" AGM-88.\_\r\n-
+    Rada AN/APG-77; thi\u1EBFt b\u1ECB t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED ALR-94;
+    thi\u1EBFt b\u1ECB \u0111\u1ED1i ph\xF3 h\u1ED3ng ngo\u1EA1i ALE-52.\_\r\n4.
+    Ghi ch\xFA\_\r\nF-22 l\xE0 m\xE1y bay chi\u1EBFn \u0111\u1EA5u \u0111a n\u0103ng
+    do M\u1EF9 s\u1EA3n xu\u1EA5t v\xE0 \u0111\u01B0a v\xE0o bi\xEAn ch\u1EBF n\u0103m
+    2005. \r"

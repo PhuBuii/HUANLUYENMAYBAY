@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SU-30
+  m_EditorClassIdentifier: 
+  aircraftName: Su-30
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN THUAT/SU-30.prefab
+  prefab: {fileID: 3804904872518956188, guid: 76ec1f1c3cae4674db49ec73811ff795, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n l\u1EDBn, c\xE1nh xu\xF4i
+    r\u1ED9ng\n- Bu\u1ED3ng l\xE1i 2 ch\u1ED7 ng\u1ED3i tr\u01B0\u1EDBc\u2013sau
+    (tandem)\n- \u0110u\xF4i \u0111\u1EE9ng \u0111\xF4i, th\xE2n li\u1EC1n c\xE1nh
+    m\u01B0\u1EE3t (d\xF2ng Flanker)\n- Nhi\u1EC1u bi\u1EBFn th\u1EC3 c\xF3 c\xE1nh
+    m\u0169i (canard) v\xE0/ho\u1EB7c \u0111i\u1EC1u khi\u1EC3n vect\u01A1 l\u1EF1c
+    \u0111\u1EA9y\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Ti\xEAm k\xEDch \u0111a
+    n\u0103ng h\u1EA1ng n\u1EB7ng: kh\xF4ng chi\u1EBFn, t\u1EA5n c\xF4ng m\u1EB7t
+    \u0111\u1EA5t/bi\u1EC3n, h\u1ED9 t\u1ED1ng\n- T\u1EA7m bay xa, th\u1EDDi gian
+    bay d\xE0i; t\xE1c chi\u1EBFn ng\xE0y/\u0111\xEAm, m\u1ECDi th\u1EDDi ti\u1EBFt\n-
+    C\u01A1 \u0111\u1ED9ng r\u1EA5t cao (\u0111\u1EB7c bi\u1EC7t c\xE1c b\u1EA3n
+    MKI/MKM/MKA v\u1EDBi canard & TVC)\n- Avionics hi\u1EC7n \u0111\u1EA1i, li\xEAn
+    k\u1EBFt d\u1EEF li\u1EC7u, d\u1EABn \u0111\u01B0\u1EDDng \u2013 t\xE1c chi\u1EBFn
+    \u0111i\u1EC7n t\u1EED m\u1EA1nh\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013
+    s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n 30 mm\n- T\xEAn l\u1EEDa
+    kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m xa/trung/ng\u1EAFn (R-27, R-77, R-73\u2026
+    t\xF9y bi\u1EBFn th\u1EC3)\n- V\u0169 kh\xED \u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i
+    h\u1EA1m: bom d\u1EABn \u0111\u01B0\u1EDDng, t\xEAn l\u1EEDa h\xE0nh tr\xECnh/ch\u1ED1ng
+    h\u1EA1m\n- Trang b\u1ECB radar (m\u1ED9t s\u1ED1 b\u1EA3n d\xF9ng m\u1EA3ng
+    pha/AESA), IRST, m\u0169 bay hi\u1EC3n th\u1ECB\n- T\u1EA3i tr\u1ECDng v\u0169
+    kh\xED l\u1EDBn nh\u1EDD nhi\u1EC1u \u0111i\u1EC3m treo ngo\xE0i\n4. Ghi ch\xFA\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: Sukhoi Su-30\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Nga (Sukhoi)"

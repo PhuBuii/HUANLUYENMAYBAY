@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: C-130
+  m_EditorClassIdentifier: 
+  aircraftName: C-130
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/C-130.prefab
+  prefab: {fileID: 1743538875317876331, guid: 271b42fc55a747b4fba8ef2956586598, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    v\u1EADn t\u1EA3i qu\xE2n s\u1EF1 c\xE1nh cao, 4 \u0111\u1ED9ng c\u01A1 c\xE1nh
+    qu\u1EA1t (turboprop)\n- Th\xE2n th\u1EB3ng, \u0111u\xF4i ch\u1EEF T, c\xE1nh
+    l\u1EDBn cho l\u1EF1c n\xE2ng t\u1ED1t \u1EDF t\u1ED1c \u0111\u1ED9 th\u1EA5p\n-
+    C\u1EEDa khoang sau d\u1EA1ng ramp \u0111\u1EC3 b\u1ED1c d\u1EE1, th\u1EA3 h\xE0ng/nh\u1EA3y
+    d\xF9\n- Thi\u1EBFt k\u1EBF ch\u1EAFc ch\u1EAFn, ph\xF9 h\u1EE3p s\xE2n bay d\xE3
+    chi\u1EBFn\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5 v\u1EADn
+    t\u1EA3i chi\u1EBFn thu\u1EADt: ch\u1EDF qu\xE2n, h\xE0ng, ti\u1EBFp t\u1EBF
+    ti\u1EC1n ph\u01B0\u01A1ng\n- C\u1EA5t/h\u1EA1 c\xE1nh ng\u1EAFn (STOL) tr\xEAn
+    \u0111\u01B0\u1EDDng b\u0103ng \u0111\u1EA5t/\u0111\xE1\n- Bay \u1ED5n \u0111\u1ECBnh
+    t\u1EA7m trung, linh ho\u1EA1t cho nhi\u1EC1u nhi\u1EC7m v\u1EE5 (MEDEVAC, c\u1EE9u
+    tr\u1EE3, tu\u1EA7n tra)\n- C\xF3 nhi\u1EC1u bi\u1EBFn th\u1EC3 chuy\xEAn d\u1EE5ng
+    (trinh s\xE1t, t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED, c\u1EE9u h\u1ED9)\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang
+    v\u0169 kh\xED t\u1EA5n c\xF4ng (phi\xEAn b\u1EA3n ti\xEAu chu\u1EA9n)\n- T\u1EA3i
+    tr\u1ECDng t\u1ED1i \u0111a ~20 t\u1EA5n (t\xF9y bi\u1EBFn th\u1EC3)\n- Trang
+    b\u1ECB h\u1EC7 th\u1ED1ng t\u1EF1 v\u1EC7 (c\u1EA3nh b\xE1o t\xEAn l\u1EEDa,
+    m\u1ED3i b\u1EABy) tr\xEAn b\u1EA3n qu\xE2n s\u1EF1\n- Khoang h\xE0ng r\u1ED9ng,
+    c\u1EA5u h\xECnh nhanh cho th\u1EA3 d\xF9, c\u1EE9u th\u01B0\u01A1ng\n4. Ghi
+    ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: C-130 Hercules\n- Qu\u1ED1c gia
+    ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Hoa K\u1EF3 (Lockheed Martin)"

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TU-95
+  m_EditorClassIdentifier: 
+  aircraftName: TU-95
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/TU-95.prefab
+  prefab: {fileID: 6978829911729663114, guid: 526e19716d4b05646b51da25936157f9, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    n\xE9m bom chi\u1EBFn l\u01B0\u1EE3c c\u1EE1 l\u1EDBn, 4 \u0111\u1ED9ng c\u01A1
+    c\xE1nh qu\u1EA1t ph\u1EA3n l\u1EF1c (turboprop)\n- C\xE1nh qu\u1EA1t quay ng\u01B0\u1EE3c
+    chi\u1EC1u (contra-rotating propellers) \u2013 d\u1EA5u hi\u1EC7u nh\u1EADn d\u1EA1ng
+    r\u1EA5t \u0111\u1EB7c tr\u01B0ng\n- C\xE1nh xu\xF4i g\u1EAFn th\u1EA5p, th\xE2n
+    d\xE0i; \u0111u\xF4i \u0111\u1EE9ng cao\n- K\xEDch th\u01B0\u1EDBc l\u1EDBn,
+    ti\u1EBFng \u1ED3n r\u1EA5t l\u1EDBn khi bay\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    M\xE1y bay n\xE9m bom chi\u1EBFn l\u01B0\u1EE3c t\u1EA7m r\u1EA5t xa\n- T\u1EA7m
+    bay li\xEAn l\u1EE5c \u0111\u1ECBa, th\u1EDDi gian bay d\xE0i\n- Nhi\u1EC7m v\u1EE5
+    ch\xEDnh: r\u0103n \u0111e h\u1EA1t nh\xE2n, mang t\xEAn l\u1EEDa h\xE0nh tr\xECnh
+    t\u1EA7m xa\n- D\xF9 thi\u1EBFt k\u1EBF c\u0169, v\u1EABn \u0111\u01B0\u1EE3c
+    n\xE2ng c\u1EA5p avionics v\xE0 c\xF2n ph\u1EE5c v\u1EE5 \u0111\u1EBFn nay\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Mang t\xEAn l\u1EEDa
+    h\xE0nh tr\xECnh t\u1EA7m xa (\u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i h\u1EA1m,
+    c\u1EA3 h\u1EA1t nh\xE2n v\xE0 th\u01B0\u1EDDng)\n- Bom trong khoang (\u1EDF
+    c\u1EA5u h\xECnh truy\u1EC1n th\u1ED1ng)\n- Trang b\u1ECB radar, h\u1EC7 th\u1ED1ng
+    d\u1EABn \u0111\u01B0\u1EDDng \u2013 t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED,
+    li\xEAn k\u1EBFt d\u1EEF li\u1EC7u\n- T\u1EA3i tr\u1ECDng v\u0169 kh\xED l\u1EDBn,
+    ch\u1EE7 y\u1EBFu t\u1ED1i \u01B0u cho t\xEAn l\u1EEDa h\xE0nh tr\xECnh\n4. Ghi
+    ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Tupolev Tu-95 (bi\u1EC7t danh NATO:
+    Bear)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Li\xEAn X\xF4 /
+    Nga (Tupolev)"

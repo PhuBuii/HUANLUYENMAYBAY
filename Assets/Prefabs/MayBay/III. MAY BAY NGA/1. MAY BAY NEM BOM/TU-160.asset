@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TU-160
+  m_EditorClassIdentifier: 
+  aircraftName: TU-160
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/1. MAY BAY NEM BOM/TU-160.prefab
+  prefab: {fileID: 7967879524548242062, guid: c4d1c3eb523154640844274096f94b0b, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    n\xE9m bom chi\u1EBFn l\u01B0\u1EE3c si\xEAu \xE2m, 4 \u0111\u1ED9ng c\u01A1
+    ph\u1EA3n l\u1EF1c\n- C\xE1nh c\u1EE5p\u2013x\xF2e (variable-sweep) k\xEDch th\u01B0\u1EDBc
+    r\u1EA5t l\u1EDBn\n- Th\xE2n d\xE0i, m\u0169i nh\u1ECDn; k\xEDch th\u01B0\u1EDBc
+    \u0111\u1ED3 s\u1ED9 nh\u1EA5t trong c\xE1c n\xE9m bom hi\u1EC7n nay\n- B\u1EC1
+    m\u1EB7t tr\u01A1n, s\u01A1n tr\u1EAFng/x\xE1m; d\xE1ng bay uy l\u1EF1c\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5: r\u0103n \u0111e chi\u1EBFn
+    l\u01B0\u1EE3c, t\u1EA5n c\xF4ng t\u1EA7m xa\n- T\u1ED1c \u0111\u1ED9 si\xEAu
+    \xE2m (Mach > 2) \u1EDF \u0111\u1ED9 cao l\u1EDBn\n- T\u1EA7m bay r\u1EA5t xa,
+    c\xF3 th\u1EC3 ti\u1EBFp nhi\xEAn li\u1EC7u tr\xEAn kh\xF4ng\n- Avionics \u0111\u01B0\u1EE3c
+    n\xE2ng c\u1EA5p \u1EDF c\xE1c bi\u1EBFn th\u1EC3 hi\u1EC7n \u0111\u1EA1i (Tu-160M)\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Khoang v\u0169
+    kh\xED trong th\xE2n (2 khoang l\u1EDBn)\n- Mang t\xEAn l\u1EEDa h\xE0nh tr\xECnh
+    t\u1EA7m xa (\u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i h\u1EA1m; th\u01B0\u1EDDng
+    v\xE0 h\u1EA1t nh\xE2n)\n- Trang b\u1ECB radar, t\xE1c chi\u1EBFn \u0111i\u1EC7n
+    t\u1EED, d\u1EABn \u0111\u01B0\u1EDDng chi\u1EBFn l\u01B0\u1EE3c\n- T\u1EA3i
+    tr\u1ECDng v\u0169 kh\xED r\u1EA5t l\u1EDBn, t\u1ED1i \u01B0u cho t\xEAn l\u1EEDa
+    h\xE0nh tr\xECnh\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Tupolev
+    Tu-160 (bi\u1EC7t danh NATO: Blackjack)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Li\xEAn X\xF4 / Nga (Tupolev)"

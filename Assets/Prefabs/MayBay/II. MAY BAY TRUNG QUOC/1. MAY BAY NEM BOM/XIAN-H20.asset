@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: XIAN-H20
+  m_EditorClassIdentifier: 
+  aircraftName: XIAN-H20
+  category: "N\xE9m bom"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/1. MAY BAY NEM BOM/XIAN-H20.prefab
+  prefab: {fileID: 8216931204052767754, guid: 0ebda9a7b6c9ba4418a951b24c5b420b, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    n\xE9m bom t\xE0ng h\xECnh, thi\u1EBFt k\u1EBF c\xE1nh bay (flying wing)\n- Kh\xF4ng
+    c\xF3 \u0111u\xF4i \u0111\u1EE9ng, th\xE2n li\u1EC1n kh\u1ED1i, h\xECnh d\xE1ng
+    t\u01B0\u01A1ng t\u1EF1 B-2/B-21\n- B\u1EC1 m\u1EB7t g\xF3c c\u1EA1nh, t\u1ED1i
+    \u01B0u gi\u1EA3m ph\u1EA3n x\u1EA1 radar\n- Khoang v\u0169 kh\xED trong th\xE2n,
+    kh\xF4ng treo ngo\xE0i khi t\xE1c chi\u1EBFn t\xE0ng h\xECnh\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- M\xE1y bay n\xE9m bom chi\u1EBFn l\u01B0\u1EE3c th\u1EBF
+    h\u1EC7 m\u1EDBi, t\u1EADp trung t\xE0ng h\xECnh \u2013 t\u1EA7m xa\n- D\u1EF1
+    ki\u1EBFn th\u1EF1c hi\u1EC7n nhi\u1EC7m v\u1EE5 r\u0103n \u0111e chi\u1EBFn
+    l\u01B0\u1EE3c, t\u1EA5n c\xF4ng m\u1EE5c ti\xEAu m\u1EB7t \u0111\u1EA5t/bi\u1EC3n
+    t\u1EEB kho\u1EA3ng c\xE1ch xa\n- Bay \u0111\u01B0\u1EDDng d\xE0i, ho\u1EA1t
+    \u0111\u1ED9ng ngo\xE0i t\u1EA7m ph\xF2ng kh\xF4ng \u0111\u1ED1i ph\u01B0\u01A1ng\n-
+    Hi\u1EC7n ch\u01B0a c\xF4ng b\u1ED1 ch\xEDnh th\u1EE9c, th\xF4ng tin ch\u1EE7
+    y\u1EBFu t\u1EEB tuy\xEAn b\u1ED1 v\xE0 ph\xE2n t\xEDch qu\xE2n s\u1EF1\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- D\u1EF1 ki\u1EBFn mang
+    t\xEAn l\u1EEDa h\xE0nh tr\xECnh t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t, t\xEAn
+    l\u1EEDa ch\u1ED1ng h\u1EA1m\n- C\xF3 kh\u1EA3 n\u0103ng mang v\u0169 kh\xED
+    h\u1EA1t nh\xE2n (theo \u0111\xE1nh gi\xE1 qu\u1ED1c t\u1EBF)\n- Trang b\u1ECB
+    radar hi\u1EC7n \u0111\u1EA1i, t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED, li\xEAn
+    k\u1EBFt d\u1EEF li\u1EC7u\n- V\u0169 kh\xED \u0111\u1EB7t trong khoang k\xEDn
+    \u0111\u1EC3 duy tr\xEC t\xE0ng h\xECnh\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Xian H-20\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Trung Qu\u1ED1c (Xi\u2019an Aircraft Industrial Corporation)"

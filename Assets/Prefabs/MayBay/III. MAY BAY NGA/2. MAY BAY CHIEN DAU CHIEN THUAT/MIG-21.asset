@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: MIG-21
+  m_EditorClassIdentifier: 
+  aircraftName: MIG-21
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN THUAT/MIG-21.prefab
+  prefab: {fileID: 1371359289410164918, guid: 8f739afba324932488ee2b67565a8fac, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    1 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n nh\u1ECF g\u1ECDn\n- C\xE1nh
+    tam gi\xE1c (delta wing) \u0111\u1EB7c tr\u01B0ng\n- C\u1EEDa h\xFAt kh\xED tr\xF2n
+    \u1EDF m\u0169i (nhi\u1EC1u bi\u1EBFn th\u1EC3 c\xF3 n\xF3n radar \u1EDF gi\u1EEFa)\n-
+    \u0110u\xF4i \u0111\u1EE9ng cao; h\xECnh d\xE1ng r\u1EA5t d\u1EC5 nh\u1EADn bi\u1EBFt\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Ti\xEAm k\xEDch \u0111\xE1nh ch\u1EB7n/kh\xF4ng
+    chi\u1EBFn h\u1EA1ng nh\u1EB9\n- T\u1ED1c \u0111\u1ED9 t\u1ED1i \u0111a Mach
+    2 (\u1EDF \u0111\u1ED9 cao l\u1EDBn)\n- Leo cao nhanh, ph\xF9 h\u1EE3p ph\xF2ng
+    kh\xF4ng \u0111i\u1EC3m\n- \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng r\u1ED9ng r\xE3i
+    tr\xEAn to\xE0n th\u1EBF gi\u1EDBi; nhi\u1EC1u bi\u1EBFn th\u1EC3 v\xE0 g\xF3i
+    n\xE2ng c\u1EA5p\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Ph\xE1o g\u1EAFn trong (ho\u1EB7c pod ph\xE1o t\xF9y bi\u1EBFn th\u1EC3)\n- T\xEAn
+    l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m ng\u1EAFn/trung (R-3, R-60,
+    R-13\u2026 t\xF9y phi\xEAn b\u1EA3n)\n- C\xF3 th\u1EC3 mang bom/rocket nh\u1EB9
+    cho nhi\u1EC7m v\u1EE5 t\u1EA5n c\xF4ng h\u1EA1n ch\u1EBF\n- Radar \u0111\xE1nh
+    ch\u1EB7n c\u01A1 b\u1EA3n (\u1EDF c\xE1c bi\u1EBFn th\u1EC3 sau)\n4. Ghi ch\xFA\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: Mikoyan\u2011Gurevich MiG\u201121 (bi\u1EC7t
+    danh NATO: Fishbed)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Li\xEAn
+    X\xF4 (Mikoyan-Gurevich)"

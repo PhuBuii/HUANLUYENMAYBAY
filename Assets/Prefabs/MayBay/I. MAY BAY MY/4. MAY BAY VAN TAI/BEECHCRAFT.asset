@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: BEECHCRAFT
+  m_EditorClassIdentifier: 
+  aircraftName: BEECHCRAFT
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/4. MAY BAY VAN TAI/BEECHCRAFT.prefab
+  prefab: {fileID: 3779358411354920331, guid: 460d251c1d4d639418997e46ecfdd8d5, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- M\xE1y bay
+    c\xE1nh th\u1EA5p, thi\u1EBFt k\u1EBF g\u1ECDn, h\xECnh d\xE1ng truy\u1EC1n th\u1ED1ng\r\n-
+    Ph\u1ED5 bi\u1EBFn v\u1EDBi 2 \u0111\u1ED9ng c\u01A1 c\xE1nh qu\u1EA1t (King
+    Air, Baron) ho\u1EB7c 1 \u0111\u1ED9ng c\u01A1 (Bonanza)\r\n- \u0110u\xF4i \u0111\u1EE9ng
+    cao, th\xE2n tr\xF2n, c\xE0ng \u0111\xE1p ch\u1EAFc ch\u1EAFn\r\n- Nh\u1EADn
+    di\u1EC7n nhi\u1EC1u \u1EDF m\xE0u s\u01A1n d\xE2n d\u1EE5ng ho\u1EB7c qu\xE2n
+    s\u1EF1 hu\u1EA5n luy\u1EC7n\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n- D\xF2ng
+    m\xE1y bay \u0111a nhi\u1EC7m: d\xE2n d\u1EE5ng, hu\u1EA5n luy\u1EC7n, tu\u1EA7n
+    tra, v\u1EADn t\u1EA3i nh\u1EB9\r\n- \u0110\u1ED9 tin c\u1EADy cao, bay \u1ED5n
+    \u0111\u1ECBnh, d\u1EC5 b\u1EA3o d\u01B0\u1EE1ng\r\n- Ho\u1EA1t \u0111\u1ED9ng
+    t\u1ED1t tr\xEAn \u0111\u01B0\u1EDDng b\u0103ng ng\u1EAFn, s\xE2n bay d\xE3 chi\u1EBFn
+    (m\u1ED9t s\u1ED1 bi\u1EBFn th\u1EC3)\r\n- \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng
+    r\u1ED9ng r\xE3i trong qu\xE2n \u0111\u1ED9i, c\u1EA3nh s\xE1t, h\xE0ng kh\xF4ng
+    d\xE2n d\u1EE5ng\r\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\r\n-
+    Phi\xEAn b\u1EA3n d\xE2n d\u1EE5ng: kh\xF4ng mang v\u0169 kh\xED, ch\u1EDF 4\u201311
+    ng\u01B0\u1EDDi t\xF9y m\u1EABu\r\n- Phi\xEAn b\u1EA3n qu\xE2n s\u1EF1/\u0111\u1EB7c
+    bi\u1EC7t:\r\n- Trang b\u1ECB radar quan s\xE1t, c\u1EA3m bi\u1EBFn trinh s\xE1t,
+    thi\u1EBFt b\u1ECB li\xEAn l\u1EA1c\r\n- C\xF3 th\u1EC3 c\u1EA3i bi\u1EBFn cho
+    tu\u1EA7n tra bi\u1EC3n, hu\u1EA5n luy\u1EC7n phi c\xF4ng\r\n- Kh\xF4ng ph\u1EA3i
+    m\xE1y bay t\u1EA5n c\xF4ng v\u0169 trang ti\xEAu chu\u1EA9n\r\n4. Ghi ch\xFA\r\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: Beechcraft\r\n- Qu\u1ED1c gia: Hoa K\u1EF3\r\r"

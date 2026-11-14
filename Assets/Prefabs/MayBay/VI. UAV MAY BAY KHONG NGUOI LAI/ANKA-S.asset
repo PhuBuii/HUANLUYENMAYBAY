@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: ANKA-S
+  m_EditorClassIdentifier: 
+  aircraftName: ANKA-S
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/ANKA-S.prefab
+  prefab: {fileID: 5796782187615484926, guid: 151c4a4c0f36bd54383a90d2812e2717, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\xE1nh
+    c\u1ED1 \u0111\u1ECBnh c\u1EE1 trung\u2013l\u1EDBn, th\xE2n d\xE0i v\u1EDBi \u0111\u1ED9ng
+    c\u01A1 c\xE1nh qu\u1EA1t \u0111\u1EA9y ph\xEDa sau\n- C\xE1nh s\u1EA3i l\u1EDBn,
+    \u0111u\xF4i ch\u1EEF V ng\u01B0\u1EE3c \u0111\u1EB7c tr\u01B0ng\n- C\xF3 c\xE0ng
+    \u0111\xE1p ba b\xE1nh \u0111\u1EC3 c\u1EA5t h\u1EA1 c\xE1nh nh\u01B0 m\xE1y
+    bay th\xF4ng th\u01B0\u1EDDng\n- Th\u01B0\u1EDDng mang c\u1EE5m c\u1EA3m bi\u1EBFn
+    EO/IR d\u1EA1ng \u201Cth\xE1p c\u1EA7u\u201D d\u01B0\u1EDBi m\u0169i\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- UAV MALE \u0111a nhi\u1EC7m: trinh s\xE1t, gi\xE1m
+    s\xE1t, ch\u1EC9 th\u1ECB m\u1EE5c ti\xEAu v\xE0 t\u1EA5n c\xF4ng ch\xEDnh x\xE1c\n-
+    \u0110i\u1EC1u khi\u1EC3n ngo\xE0i t\u1EA7m nh\xECn qua v\u1EC7 tinh (SATCOM)
+    \u1EDF bi\u1EBFn th\u1EC3 ANKA-S\n- Th\u1EDDi gian bay d\xE0i, ho\u1EA1t \u0111\u1ED9ng
+    ng\xE0y/\u0111\xEAm v\xE0 m\u1ECDi th\u1EDDi ti\u1EBFt\n- T\xEDch h\u1EE3p v\xE0o
+    m\u1EA1ng ch\u1EC9 huy\u2013\u0111i\u1EC1u khi\u1EC3n c\u1EE7a kh\xF4ng qu\xE2n
+    Th\u1ED5 Nh\u0129 K\u1EF3\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Mang bom/t\xEAn l\u1EEDa d\u1EABn \u0111\u01B0\u1EDDng h\u1EA1ng
+    nh\u1EB9 (MAM-L, MAM-C\u2026) d\u01B0\u1EDBi c\xE1nh\n- Trang b\u1ECB c\u1EA3m
+    bi\u1EBFn EO/IR, laser ch\u1EC9 th\u1ECB m\u1EE5c ti\xEAu, radar kh\u1EA9u \u0111\u1ED9
+    t\u1ED5ng h\u1EE3p (t\xF9y c\u1EA5u h\xECnh)\n- H\u1EC7 th\u1ED1ng li\xEAn k\u1EBFt
+    d\u1EEF li\u1EC7u, tr\u1EA1m \u0111i\u1EC1u khi\u1EC3n m\u1EB7t \u0111\u1EA5t
+    v\xE0 SATCOM\n- T\u1EA3i h\u1EEFu \xEDch k\u1EBFt h\u1EE3p gi\u1EEFa c\u1EA3m
+    bi\u1EBFn trinh s\xE1t v\xE0 v\u0169 kh\xED ch\xEDnh x\xE1c\n4. Ghi ch\xFA\n-
+    T\xEAn \u0111\u1EA7y \u0111\u1EE7: TAI ANKA-S\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Th\u1ED5 Nh\u0129 K\u1EF3 (Turkish Aerospace Industries \u2013 TAI)"

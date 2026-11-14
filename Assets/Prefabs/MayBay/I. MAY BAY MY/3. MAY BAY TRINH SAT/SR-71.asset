@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SR-71
+  m_EditorClassIdentifier: 
+  aircraftName: SR-71
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/3. MAY BAY TRINH SAT/SR-71.prefab
+  prefab: {fileID: 3326044501737180050, guid: 441c7d7abd39ad444b98ca8e75c6ddc1, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\_\r\nNh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u h\xECnh tam gi\xE1c; 2 \u0111\u1ED9ng c\u01A1
+    2 b\xEAn c\xE1nh; \u0111u\xF4i \u0111\u1EE9ng k\xE9p ng\u1EA3 v\xE0o.\_\r\nNh\xECn
+    ng\u1EEDa: \u0111\u1EA7u nh\u1ECDn d\xE0i; th\xE2n t\u01A1; c\xE1nh tam gi\xE1c,
+    2 \u0111\u1ED9ng c\u01A1 d\u01B0\u1EDBi c\u1EA3nh nh\xF4 ra tr\u01B0\u1EDBc.\_\r\n-
+    Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn; th\xE2n d\xE0i; ch\xF3p \u0111u\xF4i
+    nh\u1ECDn; nh\xF4 ra sau; \u0111u\xF4i \u0111\u1EE9ng h\xECnh thang.\_\r\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n- T\u1ED5 bay: 2 ng\u01B0\u1EDDi.\r\n
+    - Th\xE2n d\xE0i: 32,74m.\_\r\n- S\u1EA3i c\xE1nh: 16,95m. \r\n- Chi\u1EC1u cao:
+    5,64m.\_\r\n- \u0110\u1ED9ng c\u01A1: 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\_\r\n-
+    Vmax: 3.490km/h; Vtb: 2.800 \u0111\u1EBFn 3.100km/h (778 \u0111\u1EBFn 870m/s).\r\n- 
+    Hmax: 30.500m; Htb: 20.000 \u0111\u1EBFn 24.000m.\_\r\n- T\u1EA7m bay xa: 6.480km.\_\r\n-
+    B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 2.200km.\_\r\n- Th\u1EDDi gian ho\u1EA1t
+    \u0111\u1ED9ng: 2h.\_\r\n3. V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\_\r\nM\xE1y
+    \u1EA3nh KA-5, KA-55, KA-18, c\xF3 th\u1EC3 quan s\xE1t v\xE0 ch\u1EE5p \u1EA3nh
+    trong m\u1ED9t gi\u1EDD \u0111\u01B0\u1EE3c 155.400km,\_\r\n4. Ghi ch\xFA\_\r\nSR-71
+    l\xE0 m\xE1y bay trinh s\xE1t chi\u1EBFn thu\u1EADt, chi\u1EBFn l\u01B0\u1EE3c
+    t\u1ED1c \u0111\u1ED9 nhanh, t\u1EA7ng cao c\u1EE7a M\u1EF9, kh\xF3 ph\xE1t hi\u1EC7n
+    b\u1EB1ng m\u1EAFt (ch\u1EC9 ph\xE1t hi\u1EC7n sau khi nghe 2 ti\u1EBFng n\u1ED5
+    t\u0103ng t\u1ED1c). M\u1EF9 \u0111\xE3 s\u1EED d\u1EE5ng t\u1EEB chi\u1EBFn
+    tranh \u0110\xF4ng D\u01B0\u01A1ng.\_\r"

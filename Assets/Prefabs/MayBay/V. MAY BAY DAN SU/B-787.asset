@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: B-787
+  m_EditorClassIdentifier: 
+  aircraftName: B-787
+  category: "D\xE2n s\u1EF1"
+  address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/B-787.prefab
+  prefab: {fileID: 4295789325959017512, guid: 66159bea9c06a4948b37f578e83cd191, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    th\xE2n r\u1ED9ng (wide-body), 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c treo
+    d\u01B0\u1EDBi c\xE1nh\n- C\xE1nh d\xE0i, u\u1ED1n cong m\u1EA1nh v\u1EDBi \u0111\u1EA7u
+    c\xE1nh raked tips (\u0111\u1ED9 cong r\u1EA5t d\u1EC5 nh\u1EADn)\n- Th\xE2n
+    tr\u01A1n b\u1EB1ng v\u1EADt li\u1EC7u composite, c\u1EEDa s\u1ED5 l\u1EDBn h\u01A1n
+    m\xE1y bay truy\u1EC1n th\u1ED1ng\n- D\xE1ng hi\u1EC7n \u0111\u1EA1i, bu\u1ED3ng
+    l\xE1i k\xEDnh th\u1EBF h\u1EC7 m\u1EDBi\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    M\xE1y bay ch\u1EDF kh\xE1ch t\u1EA7m xa \u2013 li\xEAn l\u1EE5c \u0111\u1ECBa\n-
+    Ti\u1EBFt ki\u1EC7m nhi\xEAn li\u1EC7u cao, hi\u1EC7u qu\u1EA3 khai th\xE1c \u0111\u01B0\u1EDDng
+    bay d\xE0i v\xE0 trung b\xECnh\n- Bay \xEAm, \u0111\u1ED9 \u1EA9m & \xE1p su\u1EA5t
+    khoang cao h\u01A1n \u2192 h\xE0nh kh\xE1ch \xEDt m\u1EC7t\n- Linh ho\u1EA1t
+    m\u1EDF \u0111\u01B0\u1EDDng bay th\u1EB3ng gi\u1EEFa c\xE1c th\xE0nh ph\u1ED1
+    kh\xF4ng c\u1EA7n hub l\u1EDBn\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013
+    s\u1EE9c ch\u1EDF\n- Kh\xF4ng trang b\u1ECB v\u0169 kh\xED\n- S\u1EE9c ch\u1EDF
+    \u0111i\u1EC3n h\xECnh: 210\u2013330 h\xE0nh kh\xE1ch (t\xF9y bi\u1EBFn th\u1EC3
+    787-8 / 787-9 / 787-10 & c\u1EA5u h\xECnh)\n- Avionics hi\u1EC7n \u0111\u1EA1i,
+    bu\u1ED3ng l\xE1i s\u1ED1; h\u1EC7 th\u1ED1ng \u0111i\u1EC7n h\xF3a m\u1EA1nh
+    (\xEDt d\xF9ng kh\xED n\xE9n)\n- Khoang h\xE0nh l\xFD r\u1ED9ng, ph\xF9 h\u1EE3p
+    chuy\u1EBFn bay d\xE0i\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Boeing
+    787 Dreamliner\n- Nh\xE0 s\u1EA3n xu\u1EA5t: Boeing, Hoa K\u1EF3"

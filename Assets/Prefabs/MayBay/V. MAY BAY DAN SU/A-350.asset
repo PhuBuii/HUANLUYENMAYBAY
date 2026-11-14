@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: A-350
+  m_EditorClassIdentifier: 
+  aircraftName: A-350
+  category: "D\xE2n s\u1EF1"
+  address: Assets/Prefabs/MayBay/V. MAY BAY DAN SU/A-350.glb
+  prefab: {fileID: -6689036041284674117, guid: 4d1e46a3d55a1134ca268840ddb96495, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    th\xE2n r\u1ED9ng (wide-body), 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c treo
+    d\u01B0\u1EDBi c\xE1nh\n- C\xE1nh d\xE0i v\u1EDBi \u0111\u1EA7u c\xE1nh u\u1ED1n
+    cong (sharklet/raked tips)\n- Th\xE2n tr\u01A1n, c\u1EEDa s\u1ED5 bu\u1ED3ng
+    l\xE1i vi\u1EC1n \u0111en \u0111\u1EB7c tr\u01B0ng Airbus th\u1EBF h\u1EC7 m\u1EDBi\n-
+    K\xEDch th\u01B0\u1EDBc l\u1EDBn, d\xE1ng hi\u1EC7n \u0111\u1EA1i\n2. T\xEDnh
+    n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ch\u1EDF kh\xE1ch t\u1EA7m xa \u2013
+    li\xEAn l\u1EE5c \u0111\u1ECBa\n- Ti\u1EBFt ki\u1EC7m nhi\xEAn li\u1EC7u nh\u1EDD
+    v\u1EADt li\u1EC7u composite v\xE0 kh\xED \u0111\u1ED9ng h\u1ECDc t\u1ED1i \u01B0u\n-
+    Bay \xEAm, \u0111\u1ED9 \u1ED3n th\u1EA5p; hi\u1EC7u qu\u1EA3 khai th\xE1c cao\n-
+    Thi\u1EBFt k\u1EBF cho \u0111\u01B0\u1EDDng bay d\xE0i, m\u1EADt \u0111\u1ED9
+    h\xE0nh kh\xE1ch l\u1EDBn\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c
+    ch\u1EDF\n- Kh\xF4ng trang b\u1ECB v\u0169 kh\xED\n- S\u1EE9c ch\u1EDF \u0111i\u1EC3n
+    h\xECnh kho\u1EA3ng 250\u2013410 h\xE0nh kh\xE1ch (t\xF9y bi\u1EBFn th\u1EC3
+    A350-900/-1000 & c\u1EA5u h\xECnh)\n- Trang b\u1ECB avionics hi\u1EC7n \u0111\u1EA1i,
+    bu\u1ED3ng l\xE1i k\xEDnh, h\u1EC7 th\u1ED1ng gi\u1EA3i tr\xED h\xE0nh kh\xE1ch\n-
+    Khoang h\xE0nh l\xFD l\u1EDBn, t\u1ED1i \u01B0u cho chuy\u1EBFn bay d\xE0i\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Airbus A350 XWB\n- Nh\xE0 s\u1EA3n
+    xu\u1EA5t: Airbus\n- Qu\u1ED1c gia: Ch\xE2u \xC2u"

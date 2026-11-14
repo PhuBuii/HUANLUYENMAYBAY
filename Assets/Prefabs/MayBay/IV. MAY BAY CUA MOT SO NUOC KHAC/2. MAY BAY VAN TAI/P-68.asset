@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: P-68
+  m_EditorClassIdentifier: 
+  aircraftName: P-68
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/2. MAY BAY VAN
+    TAI/P-68.prefab
+  prefab: {fileID: 485918026795263026, guid: 5fea30f336f73ff4ebb1c62250816940, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    c\xE1nh cao, 2 \u0111\u1ED9ng c\u01A1 c\xE1nh qu\u1EA1t g\u1EAFn tr\xEAn c\xE1nh\n-
+    Th\xE2n nh\u1ECF g\u1ECDn, \u0111u\xF4i ch\u1EEF T\n- M\u0169i k\xEDnh r\u1ED9ng
+    (\u0111\u1EB7c bi\u1EC7t \u1EDF b\u1EA3n Observer), t\u1EA7m nh\xECn r\u1EA5t
+    t\u1ED1t\n- D\xE1ng m\xE1y bay trinh s\xE1t/\u0111a d\u1EE5ng h\u1EA1ng nh\u1EB9,
+    c\xE0ng \u0111\xE1p c\u1ED1 \u0111\u1ECBnh\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    M\xE1y bay \u0111a nhi\u1EC7m h\u1EA1ng nh\u1EB9: trinh s\xE1t, tu\u1EA7n tra,
+    hu\u1EA5n luy\u1EC7n, li\xEAn l\u1EA1c\n- Bay ch\u1EADm, \u1ED5n \u0111\u1ECBnh,
+    th\u1EDDi gian bay d\xE0i\n- Ph\xF9 h\u1EE3p nhi\u1EC7m v\u1EE5 quan s\xE1t,
+    gi\xE1m s\xE1t m\u1EB7t \u0111\u1EA5t/bi\xEAn gi\u1EDBi\n- Chi ph\xED v\u1EADn
+    h\xE0nh th\u1EA5p, d\u1EC5 b\u1EA3o d\u01B0\u1EE1ng\n3. V\u0169 kh\xED \u2013
+    trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng trang b\u1ECB v\u0169 kh\xED\n-
+    S\u1EE9c ch\u1EDF th\u01B0\u1EDDng 5\u20136 ng\u01B0\u1EDDi (phi c\xF4ng + h\xE0nh
+    kh\xE1ch/quan s\xE1t vi\xEAn)\n- C\xF3 th\u1EC3 l\u1EAFp thi\u1EBFt b\u1ECB nhi\u1EC7m
+    v\u1EE5: camera quan s\xE1t, EO/IR, thi\u1EBFt b\u1ECB ch\u1EE5p \u1EA3nh h\xE0ng
+    kh\xF4ng\n- Avionics bay \u2013 d\u1EABn \u0111\u01B0\u1EDDng d\xE2n d\u1EE5ng/\u0111\u1EB7c
+    th\xF9 nhi\u1EC7m v\u1EE5\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Vulcanair / Partenavia P-68 (bi\u1EBFn th\u1EC3 qu\xE2n s\u1EF1 th\u01B0\u1EDDng
+    g\u1ECDi P-68 Observer)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    \xDD (Partenavia, nay l\xE0 Vulcanair)"

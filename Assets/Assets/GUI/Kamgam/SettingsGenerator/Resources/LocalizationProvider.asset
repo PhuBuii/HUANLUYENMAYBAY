@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c18b71ffdbba2845a258ee0a53f629f, type: 3}
+  m_Name: LocalizationProvider
+  m_EditorClassIdentifier: 
+  _localization:
+    DefaultLanguage: "Vi\u1EC7t Nam"
+    AutoDetectLanguage: 1
+    _languages:
+    - "Vi\u1EC7t Nam"
+    - English
+    _translations:
+    - _term: "M\u1EF9"
+      _texts:
+      - "M\u1EF9"
+      - 
+    - _term: "Trung Qu\u1ED1c"
+      _texts:
+      - "Trung Qu\u1ED1c"
+      - 
+    - _term: Nga
+      _texts:
+      - Nga
+      - 
+    - _term: "N\u01B0\u1EDBc Kh\xE1c"
+      _texts:
+      - "N\u01B0\u1EDBc Kh\xE1c"
+      - 
+    - _term: "D\xE2n S\u1EF1"
+      _texts:
+      - "D\xE2n S\u1EF1"
+      - 
+    - _term: UAV
+      _texts:
+      - UAV
+      - 
+    OnLanguageChangedEvent:
+      m_PersistentCalls:
+        m_Calls: []

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: MQ-8
+  m_EditorClassIdentifier: 
+  aircraftName: MQ-8
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/MQ-8.prefab
+  prefab: {fileID: 8058533000782083248, guid: 3ee47e5b3649a0542a9d478ec2a071da, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV d\u1EA1ng
+    tr\u1EF1c th\u0103ng kh\xF4ng ng\u01B0\u1EDDi l\xE1i, 1 rotor ch\xEDnh + rotor
+    \u0111u\xF4i\n- Th\xE2n nh\u1ECF g\u1ECDn, c\xE0ng \u0111\xE1p ki\u1EC3u thanh
+    tr\u01B0\u1EE3t\n- Th\u01B0\u1EDDng mang th\xE1p c\u1EA3m bi\u1EBFn EO/IR d\u01B0\u1EDBi
+    m\u0169i\n- C\xF3 c\xE1c bi\u1EBFn th\u1EC3: MQ-8B (d\u1EF1a tr\xEAn Schweizer
+    333) v\xE0 MQ-8C (d\u1EF1a tr\xEAn Bell 407, l\u1EDBn h\u01A1n)\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- Nhi\u1EC7m v\u1EE5: trinh s\xE1t, gi\xE1m s\xE1t, ch\u1EC9
+    th\u1ECB m\u1EE5c ti\xEAu cho h\u1EA3i qu\xE2n/l\u1EE5c qu\xE2n\n- C\u1EA5t h\u1EA1
+    c\xE1nh tr\xEAn t\xE0u chi\u1EBFn ho\u1EB7c b\xE3i \u0111\xE1p h\u1EB9p\n- Bay
+    treo \u1ED5n \u0111\u1ECBnh, theo d\xF5i m\u1EE5c ti\xEAu th\u1EDDi gian th\u1EF1c\n-
+    M\u1EDF r\u1ED9ng vai tr\xF2: chuy\u1EC3n ti\u1EBFp th\xF4ng tin, h\u1ED7 tr\u1EE3
+    d\u1EABn b\u1EAFn, ti\u1EBFp t\u1EBF nh\u1EB9\n3. V\u0169 kh\xED \u2013 trang
+    b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- B\u1EA3n ti\xEAu chu\u1EA9n kh\xF4ng mang
+    v\u0169 kh\xED; m\u1ED9t s\u1ED1 c\u1EA5u h\xECnh c\xF3 th\u1EC3 mang v\u0169
+    kh\xED h\u1EA1ng nh\u1EB9 th\u1EED nghi\u1EC7m\n- Trang b\u1ECB c\u1EA3m bi\u1EBFn
+    EO/IR, radar h\xE0ng h\u1EA3i, thi\u1EBFt b\u1ECB li\xEAn l\u1EA1c d\u1EEF li\u1EC7u\n-
+    Kh\u1EA3 n\u0103ng mang t\u1EA3i h\u1EEFu \xEDch nhi\u1EC7m v\u1EE5 (camera,
+    radar, thi\u1EBFt b\u1ECB trinh s\xE1t)\n- Li\xEAn k\u1EBFt tr\u1EF1c ti\u1EBFp
+    v\u1EDBi trung t\xE2m ch\u1EC9 huy tr\xEAn t\xE0u/m\u1EB7t \u0111\u1EA5t\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Northrop Grumman MQ-8 Fire Scout\n-
+    Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Hoa K\u1EF3"

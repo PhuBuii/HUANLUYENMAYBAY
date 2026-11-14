@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: F-16A
+  m_EditorClassIdentifier: 
+  aircraftName: F-16A
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-16A.prefab
+  prefab: {fileID: 4904171635843350683, guid: ddaba57f710c4a947b1f95dcf87d9dad, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc; \u0111\u1EA7u b\u1EA7u d\u1EE5c; c\u1EEDa h\xFAt kh\xED n\u1EB1m
+    d\u01B0\u1EDBi th\xE2n, c\xE1nh gi\u1EEFa th\u1EA7n; \u0111u\xF4i \u0111\u1EE9ng
+    \u0111\u01A1n, cao; \u0111u\xF4i ngang c\xF3 g\xF3c c\xFAp.\r\n- Nh\xECn ng\u1EEDa:
+    \u0111\u1EA7u nh\u1ECDn, th\xE2n to b\xE8; \u1ED1ng x\u1EA3 \u0111\u1ED9ng c\u01A1
+    nh\u1ECF sau \u0111u\xF4i; c\xE1nh tam gi\xE1c, hai m\xFAt c\xE1nh l\u1EAFp 2
+    t\xEAn l\u1EEDa; \u0111u\xF4i ngang h\xECnh tam gi\xE1c.\r\n- Nh\xECn ngang:
+    \u0111\u1EA7u nh\u1ECDn, bu\u1ED3ng l\xE1i cao; th\xE2n thon d\xE0i; \u0111\u1ED9ng
+    c\u01A1 d\u01B0\u1EDBi b\u1EE5ng, \u0111u\xF4i \u0111\u1EE9ng ng\u1EA3 sau, \u1ED1ng
+    x\u1EA3 \u0111\u1ED9ng c\u01A1 nh\xF4 ra sau. 2. T\xEDnh n\u0103ng c\u01A1\r\nb\u1EA3n\r\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n- T\u1ED5 bay: 1 ng\u01B0\u1EDDi.\r\n-
+    Th\xE2n d\xE0i: 15,03m.\r\n- S\u1EA3i c\xE1nh: 9,45m (10,00m t\xEDnh c\u1EA3
+    t\xEAn l\u1EEDa).\r\n- Chi\u1EC1u cao: 5,09m.\r\n- \u0110\u1ED9ng c\u01A1: 1
+    \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c d\u01B0\u1EDBi th\xE2n.\r\n- Vmax:
+    2.376km/h; Vtb: 900 \u0111\u1EBFn 1.200km/h (250 \u0111\u1EBFn 333m/s).\r\n-
+    Hmax: 15.200m; Htb: 8.000m.\r\n- T\u1EA7m bay xa: 3.700km.\r\n- B\xE1n k\xEDnh
+    ho\u1EA1t \u0111\u1ED9ng: 900 \u0111\u1EBFn 1.200km.\r\n- Th\u1EDDi gian ho\u1EA1t
+    \u0111\u1ED9ng: 3 \u0111\u1EBFn 4h.\r\n- G\xF3c b\u1ED5 nh\xE0o 30\xB0 \u0111\u1EBFn
+    40.\r\n3. V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\r\n- 1 s\xFAng 20
+    ly 6 n\xF2ng; 6.885kg bom, \u0111\u1EA1n, g\u1ED3m: Bom GBU-10, 15, 22, 27; ho\u1EB7c
+    t\xEAn l\u1EEDa \"K-K\" lo\u1EA1i AIM-7, AIM-9, AIM-120; ho\u1EB7c t\xEAn l\u1EEDa
+    \"K-\u0110\": \r\nAGM-65, 88; t\xEAn l\u1EEDa \"K-K\" AGM-84.\r\n- Rada m\u1EA1ng
+    pha AN/APG-68, c\xF9ng m\u1ED9t l\xFAc theo d\xF5i 10 m\u1EE5c ti\xEAu; h\u1EC7
+    th\u1ED1ng g\xE2y nhi\u1EC5u \u0111i\u1EC7n t\u1EED ALQ-131; b\u1ED9 r\u1EA3i
+    nhi\u1EC5u ALE-50. 4. Ghi ch\xFA\r\n- F-16 l\xE0 m\xE1y bay chi\u1EBFn \u0111\u1EA5u
+    da n\u0103ng do M\u1EF9 s\u1EA3n xu\u1EA5t c\xF3 th\u1EC3 l\xE0m nhi\u1EC7m v\u1EE5
+    c\u01B0\u1EDDng k\xEDch thay cho F-4G v\xE0 A-10, trinh s\xE1t thay th\u1EBF
+    RF-4C, ho\u1EA1t \r\n\u0111\u1ED9ng trong m\u1ECDi \u0111i\u1EC1u ki\u1EC7n th\u1EDDi
+    ti\u1EBFt. M\u1EF9 \u0111\xE3 s\u1EED d\u1EE5ng nhi\u1EC1u trong c\xE1c cu\u1ED9c
+    chi\u1EBFn tranh v\xF9ng V\u1ECBnh; C\xF4-s\xF4-v\xF4; \xC1p-ga-ni-xtan.\r"

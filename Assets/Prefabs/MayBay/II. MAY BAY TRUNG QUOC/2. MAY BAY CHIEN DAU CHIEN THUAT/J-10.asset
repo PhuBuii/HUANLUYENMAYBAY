@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: J-10
+  m_EditorClassIdentifier: 
+  aircraftName: J-10
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/II. MAY BAY TRUNG QUOC/2. MAY BAY CHIEN DAU CHIEN
+    THUAT/J-10.prefab
+  prefab: {fileID: 7600629561977339499, guid: 32eb6d728ce627140b08585ea858b3d1, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    1 \u0111\u1ED9ng c\u01A1, c\u1EA5u h\xECnh canard\u2013delta (c\xE1nh tam gi\xE1c
+    + c\xE1nh m\u0169i)\n- C\u1EEDa h\xFAt kh\xED d\u01B0\u1EDBi m\u0169i (DSI \u1EDF
+    J-10B/C), m\u0169i nh\u1ECDn\n- Th\xE2n g\u1ECDn, c\u01A1 \u0111\u1ED9ng cao;
+    \u0111u\xF4i \u0111\u1EE9ng \u0111\u01A1n\n- H\xECnh d\xE1ng hi\u1EC7n \u0111\u1EA1i,
+    t\u01B0\u01A1ng t\u1EF1 c\xE1c ti\xEAm k\xEDch \u0111a n\u0103ng h\u1EA1ng nh\u1EB9\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Ti\xEAm k\xEDch \u0111a n\u0103ng: kh\xF4ng
+    chi\u1EBFn, t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t, ph\xF2ng kh\xF4ng\n- T\u1ED1c
+    \u0111\u1ED9 t\u1ED1i \u0111a kho\u1EA3ng Mach 2; c\u01A1 \u0111\u1ED9ng t\u1ED1t\n-
+    C\xE1c bi\u1EBFn th\u1EC3 J-10B/J-10C n\xE2ng c\u1EA5p avionics m\u1EA1nh; J-10C
+    c\xF3 radar AESA\n- T\xE1c chi\u1EBFn ng\xE0y/\u0111\xEAm, m\u1ECDi th\u1EDDi
+    ti\u1EBFt; li\xEAn k\u1EBFt d\u1EEF li\u1EC7u hi\u1EC7n \u0111\u1EA1i\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong
+    th\xE2n\n- T\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m ng\u1EAFn/trung
+    (PL-8, PL-10, PL-12, PL-15 \u2013 t\xF9y bi\u1EBFn th\u1EC3)\n- Bom d\u1EABn
+    \u0111\u01B0\u1EDDng, t\xEAn l\u1EEDa \u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i
+    h\u1EA1m\n- Trang b\u1ECB radar (AESA \u1EDF J-10C), EO/IR, m\u0169 bay hi\u1EC3n
+    th\u1ECB, h\u1EC7 th\u1ED1ng t\u1EF1 v\u1EC7\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Chengdu J-10\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Trung Qu\u1ED1c (Chengdu Aircraft Industry Group)"

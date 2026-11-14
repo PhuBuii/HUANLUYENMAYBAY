@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: RQ-4
+  m_EditorClassIdentifier: 
+  aircraftName: RQ-4
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/RQ-4.prefab
+  prefab: {fileID: 7366492297283987340, guid: 62d729e3789332c42b3cec07b2991b7d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- UAV c\u1EE1
+    r\u1EA5t l\u1EDBn, c\xE1nh s\u1EA3i d\xE0i v\xE0 m\u1EA3nh ki\u1EC3u t\xE0u l\u01B0\u1EE3n\n-
+    \u0110\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c \u0111\u01A1n \u0111\u1EB7t ph\xEDa
+    tr\xEAn th\xE2n sau\n- Th\xE2n d\xE0i, m\u0169i to ch\u1EE9a c\u1EA3m bi\u1EBFn;
+    kh\xF4ng mang v\u0169 kh\xED\n- C\xE0ng \u0111\xE1p ba b\xE1nh, thi\u1EBFt k\u1EBF
+    t\u1ED1i \u01B0u bay cao \u2013 l\xE2u\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n-
+    Nhi\u1EC7m v\u1EE5 ch\xEDnh: trinh s\xE1t chi\u1EBFn l\u01B0\u1EE3c t\u1EA7m
+    r\u1EA5t xa\n- Bay \u1EDF \u0111\u1ED9 cao r\u1EA5t l\u1EDBn v\u1EDBi th\u1EDDi
+    gian bay h\xE0ng ch\u1EE5c gi\u1EDD\n- Thu th\u1EADp \u1EA3nh, radar v\xE0 t\xEDn
+    hi\u1EC7u \u0111i\u1EC7n t\u1EED tr\xEAn di\u1EC7n r\u1ED9ng\n- Truy\u1EC1n d\u1EEF
+    li\u1EC7u th\u1EDDi gian th\u1EF1c v\u1EC1 trung t\xE2m ch\u1EC9 huy\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169
+    kh\xED t\u1EA5n c\xF4ng\n- Trang b\u1ECB c\u1EA3m bi\u1EBFn EO/IR, radar kh\u1EA9u
+    \u0111\u1ED9 t\u1ED5ng h\u1EE3p (SAR), thu th\u1EADp t\xEDn hi\u1EC7u (SIGINT)\n-
+    H\u1EC7 th\u1ED1ng li\xEAn l\u1EA1c v\u1EC7 tinh, tr\u1EA1m \u0111i\u1EC1u khi\u1EC3n
+    m\u1EB7t \u0111\u1EA5t\n- T\u1EA3i h\u1EEFu \xEDch chuy\xEAn cho trinh s\xE1t
+    \u2013 gi\xE1m s\xE1t \u2013 do th\xE1m\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: RQ-4 Global Hawk\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Hoa K\u1EF3 (Northrop Grumman)"

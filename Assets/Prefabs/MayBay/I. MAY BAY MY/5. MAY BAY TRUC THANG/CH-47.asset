@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: CH-47
+  m_EditorClassIdentifier: 
+  aircraftName: CH-47
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/5. MAY BAY TRUC THANG/CH-47.prefab
+  prefab: {fileID: 8419685848285832569, guid: f64f2320cfc0472478ae51614d4965ba, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Tr\u1EF1c
+    th\u0103ng v\u1EADn t\u1EA3i h\u1EA1ng n\u1EB7ng, hai rotor ch\xEDnh x\u1EBFp
+    d\u1ECDc (tandem rotor) \u2013 \u0111\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng
+    n\u1ED5i b\u1EADt\n- Th\xE2n d\xE0i, khoang h\xE0ng l\u1EDBn; \u0111u\xF4i kh\xF4ng
+    c\xF3 rotor \u0111u\xF4i\n- C\u1EEDa/ramp ph\xEDa sau \u0111\u1EC3 b\u1ED1c d\u1EE1
+    nhanh ho\u1EB7c th\u1EA3 h\xE0ng\n- Th\u01B0\u1EDDng s\u01A1n m\xE0u xanh \xF4-liu/sa
+    m\u1EA1c; k\xEDch th\u01B0\u1EDBc r\u1EA5t l\u1EDBn\n2. T\xEDnh n\u0103ng c\u01A1
+    b\u1EA3n\n- Nhi\u1EC7m v\u1EE5: v\u1EADn t\u1EA3i chi\u1EBFn thu\u1EADt, ch\u1EDF
+    qu\xE2n \u2013 trang b\u1ECB \u2013 ti\u1EBFp t\u1EBF ti\u1EC1n ph\u01B0\u01A1ng\n-
+    C\u01A1 \u0111\u1ED9ng t\u1ED1t \u1EDF \u0111\u1ECBa h\xECnh kh\xF3, c\u1EA5t/h\u1EA1
+    c\xE1nh tr\xEAn b\xE3i d\xE3 chi\u1EBFn\n- Bay \u1ED5n \u0111\u1ECBnh v\u1EDBi
+    t\u1EA3i n\u1EB7ng; nhi\u1EC1u bi\u1EBFn th\u1EC3 hi\u1EC7n \u0111\u1EA1i h\xF3a
+    (CH-47D/F)\n- \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng r\u1ED9ng r\xE3i trong qu\xE2n
+    \u0111\u1ED9i nhi\u1EC1u qu\u1ED1c gia\n3. V\u0169 kh\xED \u2013 trang b\u1ECB
+    \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng ph\u1EA3i tr\u1EF1c th\u0103ng t\u1EA5n
+    c\xF4ng\n- S\u1EE9c ch\u1EDF: 30\u201355 binh s\u0129 ho\u1EB7c t\u1EA3i treo
+    ngo\xE0i r\u1EA5t n\u1EB7ng (xe, ph\xE1o, container)\n- C\xF3 th\u1EC3 trang
+    b\u1ECB s\xFAng m\xE1y t\u1EF1 v\u1EC7 \u1EDF c\u1EEDa (t\xF9y c\u1EA5u h\xECnh)\n-
+    H\u1EC7 th\u1ED1ng t\u1EF1 v\u1EC7, d\u1EABn \u0111\u01B0\u1EDDng v\xE0 li\xEAn
+    l\u1EA1c qu\xE2n s\u1EF1; khoang h\xE0ng linh ho\u1EA1t\n4. Ghi ch\xFA\n- T\xEAn
+    \u0111\u1EA7y \u0111\u1EE7: CH-47 Chinook\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n
+    xu\u1EA5t: Hoa K\u1EF3 (Boeing)"

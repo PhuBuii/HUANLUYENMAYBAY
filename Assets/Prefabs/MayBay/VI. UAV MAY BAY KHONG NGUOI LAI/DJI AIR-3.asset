@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: DJI AIR-3
+  m_EditorClassIdentifier: 
+  aircraftName: DJI AIR-3
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/DJI AIR-3.prefab
+  prefab: {fileID: 625703654598923140, guid: a4ef0f9c7789533409b5aee65f286b7a, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Drone g\u1EADp
+    c\xE1nh c\u1EE1 trung\n- Thi\u1EBFt k\u1EBF hi\u1EC7n \u0111\u1EA1i, nh\u1ECF
+    g\u1ECDn\n- Camera k\xE9p ph\xEDa tr\u01B0\u1EDBc (wide + tele)\n- C\xF3 c\u1EA3m
+    bi\u1EBFn tr\xE1nh v\u1EADt c\u1EA3n \u0111a h\u01B0\u1EDBng\n2. T\xEDnh n\u0103ng
+    c\u01A1 b\u1EA3n\n- Th\u1EDDi gian bay ~46 ph\xFAt\n- Truy\u1EC1n h\xECnh \u1EA3nh
+    O4 HD, t\u1EA7m xa r\u1EA5t l\u1EDBn\n- \u0110\u1ECBnh v\u1ECB GPS \u1ED5n \u0111\u1ECBnh\n-
+    Bay t\u1EF1 \u0111\u1ED9ng, theo d\xF5i m\u1EE5c ti\xEAu, waypoint\n3. V\u0169
+    kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang v\u0169
+    kh\xED\n- Trang b\u1ECB camera k\xE9p 48 MP (g\xF3c r\u1ED9ng + tele)\n- Kh\xF4ng
+    h\u1ED7 tr\u1EE3 mang payload ngo\xE0i\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: DJI Air 3\n- Nh\xE0 s\u1EA3n xu\u1EA5t: DJI\n- Qu\u1ED1c gia s\u1EA3n
+    xu\u1EA5t: Trung Qu\u1ED1c"

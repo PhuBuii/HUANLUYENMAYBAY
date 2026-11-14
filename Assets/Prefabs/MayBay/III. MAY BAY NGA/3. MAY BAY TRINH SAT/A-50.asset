@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: A-50
+  m_EditorClassIdentifier: 
+  aircraftName: A-50
+  category: "Trinh s\xE1t"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/3. MAY BAY TRINH SAT/A-50.prefab
+  prefab: {fileID: 8988258030170321574, guid: 3d828c83daedb57438f8c4fc55f3fa41, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    c\u1EA3nh b\xE1o s\u1EDBm \u2013 ch\u1EC9 huy tr\xEAn kh\xF4ng (AWACS) c\u1EE1
+    l\u1EDBn\n- Khung th\xE2n Il-76, 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c\n-
+    \u0110\u0129a radar tr\xF2n l\u1EDBn (rotodome) g\u1EAFn tr\xEAn l\u01B0ng th\xE2n
+    \u2013 r\u1EA5t d\u1EC5 nh\u1EADn d\u1EA1ng\n- Th\xE2n l\u1EDBn, c\xE1nh cao,
+    \u0111u\xF4i ch\u1EEF T\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m
+    v\u1EE5: c\u1EA3nh b\xE1o s\u1EDBm, gi\xE1m s\xE1t kh\xF4ng ph\u1EADn, ch\u1EC9
+    huy \u2013 \u0111i\u1EC1u ph\u1ED1i t\xE1c chi\u1EBFn\n- Ph\xE1t hi\u1EC7n, theo
+    d\xF5i m\xE1y bay, UAV, t\xEAn l\u1EEDa tr\xEAn ph\u1EA1m vi r\u1ED9ng\n- \u0110\xF3ng
+    vai tr\xF2 trung t\xE2m ch\u1EC9 huy bay cho ti\xEAm k\xEDch v\xE0 ph\xF2ng kh\xF4ng
+    m\u1EB7t \u0111\u1EA5t\n- Th\u1EDDi gian bay d\xE0i; ho\u1EA1t \u0111\u1ED9ng
+    trong kh\xF4ng ph\u1EADn an to\xE0n ph\xEDa sau tuy\u1EBFn \u0111\u1EA7u\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang
+    v\u0169 kh\xED t\u1EA5n c\xF4ng\n- Trang b\u1ECB radar c\u1EA3nh gi\u1EDBi t\u1EA7m
+    xa trong rotodome\n- H\u1EC7 th\u1ED1ng C2 (Command & Control), li\xEAn k\u1EBFt
+    d\u1EEF li\u1EC7u, th\xF4ng tin li\xEAn l\u1EA1c qu\xE2n s\u1EF1\n- Khoang trong
+    b\u1ED1 tr\xED cho k\xEDp tr\u1EAFc th\u1EE7 radar v\xE0 thi\u1EBFt b\u1ECB \u0111i\u1EC7n
+    t\u1EED\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Beriev A-50 (bi\u1EC7t
+    danh NATO: Mainstay)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t:
+    Li\xEAn X\xF4 / Nga (Beriev \u2013 khung th\xE2n Il-76)"

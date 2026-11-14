@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: SU-57
+  m_EditorClassIdentifier: 
+  aircraftName: SU-57
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/2. MAY BAY CHIEN DAU CHIEN THUAT/SU-57.prefab
+  prefab: {fileID: 3494745379377905076, guid: 1903d0bd20dda3a478e1e18e15ddce2e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ti\xEAm k\xEDch
+    t\xE0ng h\xECnh, th\xE2n l\u1EDBn v\u1EDBi c\xE1c m\u1EB7t ph\u1EB3ng g\xF3c
+    c\u1EA1nh\n- 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, \u0111u\xF4i \u0111\u1EE9ng
+    \u0111\xF4i; c\xE1nh xu\xF4i r\u1ED9ng ki\u1EC3u Flanker c\u1EA3i ti\u1EBFn\n-
+    Khoang v\u0169 kh\xED trong th\xE2n; c\u1EEDa h\xFAt kh\xED d\u1EA1ng DSI\n-
+    D\xE1ng bay linh ho\u1EA1t, h\xECnh kh\u1ED1i \u201Cstealth\u201D r\xF5 r\u1EC7t\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Ti\xEAm k\xEDch \u0111a n\u0103ng t\xE0ng
+    h\xECnh th\u1EBF h\u1EC7 5\n- T\u1ED1i \u01B0u chi\u1EBFm \u01B0u th\u1EBF tr\xEAn
+    kh\xF4ng v\xE0 t\u1EA5n c\xF4ng ch\xEDnh x\xE1c\n- H\u1EE3p nh\u1EA5t c\u1EA3m
+    bi\u1EBFn, li\xEAn k\u1EBFt d\u1EEF li\u1EC7u; kh\u1EA3 n\u0103ng si\xEAu c\u01A1
+    \u0111\u1ED9ng\n- C\xE1c bi\u1EBFn th\u1EC3/\u0111\u1ED9ng c\u01A1 n\xE2ng c\u1EA5p
+    (Izdeliye 30) c\u1EA3i thi\u1EC7n l\u1EF1c \u0111\u1EA9y v\xE0 hi\u1EC7u su\u1EA5t\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Khoang v\u0169
+    kh\xED trong th\xE2n: t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m
+    xa/trung/ng\u1EAFn\n- V\u0169 kh\xED \u0111\u1ED1i \u0111\u1EA5t/\u0111\u1ED1i
+    h\u1EA1m d\u1EABn \u0111\u01B0\u1EDDng ch\xEDnh x\xE1c\n- Trang b\u1ECB radar
+    AESA, EO/IR, IRST, t\xE1c chi\u1EBFn \u0111i\u1EC7n t\u1EED, m\u0169 bay hi\u1EC3n
+    th\u1ECB\n- C\xF3 th\u1EC3 treo ngo\xE0i khi kh\xF4ng y\xEAu c\u1EA7u t\xE0ng
+    h\xECnh\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Sukhoi Su-57 (bi\u1EC7t
+    danh NATO: Felon)\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Nga
+    (Sukhoi)"

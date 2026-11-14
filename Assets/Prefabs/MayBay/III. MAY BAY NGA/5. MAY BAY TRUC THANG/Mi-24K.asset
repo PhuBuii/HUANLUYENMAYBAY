@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: Mi-24K
+  m_EditorClassIdentifier: 
+  aircraftName: Mi-24K
+  category: "Tr\u1EF1c th\u0103ng"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/5. MAY BAY TRUC THANG/Mi-24k.prefab
+  prefab: {fileID: 3239967332993889552, guid: 56eba5a8287759249879e1f307154b5b, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Th\xE2n l\u1EDBn
+    ki\u1EC3u Mi-24 (Hind), c\xF3 c\xE1nh ng\u1EAFn treo ngo\xE0i\n- M\u0169i c\u1EA3i
+    bi\u1EBFn (kh\xF4ng gi\u1ED1ng b\u1EA3n t\u1EA5n c\xF4ng thu\u1EA7n) \u0111\u1EC3
+    g\u1EAFn thi\u1EBFt b\u1ECB trinh s\xE1t/ch\u1EE5p \u1EA3nh\n- Bu\u1ED3ng l\xE1i
+    2 ch\u1ED7 tr\u01B0\u1EDBc\u2013sau; d\xE1ng \u201Ctr\u1EF1c th\u0103ng t\u1EA5n
+    c\xF4ng h\u1EA1ng n\u1EB7ng\u201D\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- Nhi\u1EC7m
+    v\u1EE5 ch\xEDnh: trinh s\xE1t chi\u1EBFn thu\u1EADt, ch\u1EC9 th\u1ECB m\u1EE5c
+    ti\xEAu, d\u1EABn b\u1EAFn\n- Bay th\u1EA5p, b\xE1m \u0111\u1ECBa h\xECnh; ho\u1EA1t
+    \u0111\u1ED9ng ng\xE0y/\u0111\xEAm (t\xF9y c\u1EA5u h\xECnh)\n- H\u1ED7 tr\u1EE3
+    \u0111\u1ED9i h\xECnh t\u1EA5n c\xF4ng m\u1EB7t \u0111\u1EA5t b\u1EB1ng th\xF4ng
+    tin trinh s\xE1t\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n-
+    Thi\u1EBFt b\u1ECB trinh s\xE1t quang h\u1ECDc/ch\u1EE5p \u1EA3nh \u0111\u1EB7t
+    \u1EDF m\u0169i\n- V\u0169 kh\xED t\u1EF1 v\u1EC7 h\u1EA1n ch\u1EBF (s\xFAng/rocket
+    nh\u1EB9 t\xF9y c\u1EA5u h\xECnh)\n- C\xF3 th\u1EC3 ch\u1EDF \xEDt qu\xE2n/thi\u1EBFt
+    b\u1ECB so v\u1EDBi Mi-24 t\u1EA5n c\xF4ng\u2013v\u1EADn t\u1EA3i ti\xEAu chu\u1EA9n\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: Mil Mi-24K\n- Qu\u1ED1c gia
+    ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Li\xEAn X\xF4 / Nga (Mil)"

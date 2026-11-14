@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: IL-62
+  m_EditorClassIdentifier: 
+  aircraftName: IL-62
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/IL-62.prefab
+  prefab: {fileID: 3490078839538359034, guid: 31b526345d7099d418b6187cf4da9b7d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    th\xE2n h\u1EB9p c\u1EE1 l\u1EDBn, 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c
+    \u0111\u1EB7t ph\xEDa sau th\xE2n\n- \u0110\u1ED9ng c\u01A1 b\u1ED1 tr\xED 2\u20132
+    hai b\xEAn \u0111u\xF4i, r\u1EA5t \u0111\u1EB7c tr\u01B0ng\n- \u0110u\xF4i ch\u1EEF
+    T, c\xE1nh xu\xF4i g\u1EAFn th\u1EA5p\n- D\xE1ng th\xE2n d\xE0i, m\u0169i tr\xF2n,
+    thi\u1EBFt k\u1EBF \u0111i\u1EC3n h\xECnh th\u1EDDi Chi\u1EBFn tranh L\u1EA1nh\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ch\u1EDF kh\xE1ch \u0111\u01B0\u1EDDng
+    d\xE0i (long-haul)\n- Bay tuy\u1EBFn qu\u1ED1c t\u1EBF, li\xEAn l\u1EE5c \u0111\u1ECBa\n-
+    \u1ED4n \u0111\u1ECBnh, t\u1EA7m bay xa so v\u1EDBi th\u1EDDi k\u1EF3 ra \u0111\u1EDDi\n-
+    \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng c\u1EA3 d\xE2n d\u1EE5ng v\xE0 qu\xE2n
+    s\u1EF1/ch\xEDnh ph\u1EE7 (chuy\xEAn c\u01A1)\n3. V\u0169 kh\xED \u2013 trang
+    b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng trang b\u1ECB v\u0169 kh\xED\n-
+    S\u1EE9c ch\u1EDF kho\u1EA3ng 160\u2013190 h\xE0nh kh\xE1ch (t\xF9y c\u1EA5u
+    h\xECnh)\n- Khoang h\xE0nh l\xFD d\u01B0\u1EDBi s\xE0n; radar th\u1EDDi ti\u1EBFt
+    v\xE0 d\u1EABn \u0111\u01B0\u1EDDng h\xE0ng kh\xF4ng ti\xEAu chu\u1EA9n\n- Phi\xEAn
+    b\u1EA3n qu\xE2n s\u1EF1/ch\xEDnh ph\u1EE7 c\u1EA3i bi\xEAn l\xE0m chuy\xEAn
+    c\u01A1, v\u1EADn t\u1EA3i VIP\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7:
+    Ilyushin Il-62\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Li\xEAn
+    X\xF4 (Ilyushin)"

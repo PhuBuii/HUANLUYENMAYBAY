@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: JAGUAR
+  m_EditorClassIdentifier: 
+  aircraftName: JAGUAR
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/IV. MAY BAY CUA MOT SO NUOC KHAC/1. MAY BAY CHIEN
+    DAU CHIEN LUOC/JAGUAR.prefab
+  prefab: {fileID: 1418647131077760000, guid: c84a94b0b5b0c0f49a0140e7838c56dc, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- M\xE1y bay
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c, th\xE2n thon d\xE0i\n- C\xE1nh xu\xF4i
+    g\u1EAFn cao v\u1EEBa ph\u1EA3i; \u0111u\xF4i \u0111\u1EE9ng \u0111\u01A1n\n-
+    C\u1EEDa h\xFAt kh\xED hai b\xEAn th\xE2n, m\u0169i nh\u1ECDn\n- K\xEDch th\u01B0\u1EDBc
+    trung b\xECnh, d\xE1ng thi\xEAn v\u1EC1 bay th\u1EA5p \u2013 t\u1ED1c \u0111\u1ED9
+    cao\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ti\xEAm k\xEDch\u2013c\u01B0\u1EDDng
+    k\xEDch chi\u1EBFn thu\u1EADt\n- T\u1ED1i \u01B0u t\u1EA5n c\xF4ng t\u1EA7m th\u1EA5p,
+    x\xE2m nh\u1EADp ph\xF2ng kh\xF4ng\n- Ho\u1EA1t \u0111\u1ED9ng ng\xE0y/\u0111\xEAm
+    (t\xF9y bi\u1EBFn th\u1EC3 n\xE2ng c\u1EA5p)\n- \u0110\u01B0\u1EE3c s\u1EED d\u1EE5ng
+    r\u1ED9ng r\xE3i trong Kh\xF4ng qu\xE2n Anh, Ph\xE1p, \u1EA4n \u0110\u1ED9 v\xE0
+    nhi\u1EC1u n\u01B0\u1EDBc kh\xE1c\n3. V\u0169 kh\xED \u2013 trang b\u1ECB \u2013
+    s\u1EE9c ch\u1EDF\n- Ph\xE1o g\u1EAFn trong th\xE2n (2 \xD7 30 mm ho\u1EB7c 2
+    \xD7 27 mm t\xF9y phi\xEAn b\u1EA3n)\n- Mang bom th\u01B0\u1EDDng/bom d\u1EABn
+    \u0111\u01B0\u1EDDng, rocket\n- T\xEAn l\u1EEDa \u0111\u1ED1i \u0111\u1EA5t/ch\u1ED1ng
+    radar; c\xF3 th\u1EC3 mang t\xEAn l\u1EEDa kh\xF4ng-\u0111\u1ED1i-kh\xF4ng t\u1EA7m
+    ng\u1EAFn \u0111\u1EC3 t\u1EF1 v\u1EC7\n- Nhi\u1EC1u \u0111i\u1EC3m treo ngo\xE0i,
+    t\u1EA3i v\u0169 kh\xED ph\xF9 h\u1EE3p nhi\u1EC7m v\u1EE5 c\u01B0\u1EDDng k\xEDch\n4.
+    Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: SEPECAT Jaguar\n- Qu\u1ED1c
+    gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Anh \u2013 Ph\xE1p (li\xEAn doanh
+    SEPECAT)"

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: TOMAHAWK
+  m_EditorClassIdentifier: 
+  aircraftName: TOMAHAWK
+  category: UAV
+  address: Assets/Prefabs/MayBay/VI. UAV MAY BAY KHONG NGUOI LAI/TOMAHAWK.prefab
+  prefab: {fileID: 3767117964780026165, guid: 1275c75a8dfa0d14fad61a5a56160001, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- V\u1EADt th\u1EC3
+    bay d\u1EA1ng t\xEAn l\u1EEDa h\xE0nh tr\xECnh, th\xE2n d\xE0i h\xECnh tr\u1EE5\n-
+    C\xE1nh g\u1EADp d\u1EA1ng th\u1EB3ng (c\xE1nh x\u1EBFp, bung ra sau khi ph\xF3ng)\n-
+    Kh\xF4ng c\xF3 c\xE1nh qu\u1EA1t l\u1ED9 ngo\xE0i; s\u1EED d\u1EE5ng \u0111\u1ED9ng
+    c\u01A1 ph\u1EA3n l\u1EF1c c\xE1nh qu\u1EA1t (turbofan)\n- K\xEDch th\u01B0\u1EDBc
+    g\u1ECDn, bay b\xE1m \u0111\u1ECBa h\xECnh \u1EDF \u0111\u1ED9 cao th\u1EA5p\n2.
+    T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- T\xEAn l\u1EEDa h\xE0nh tr\xECnh t\u1EA5n
+    c\xF4ng t\u1EA7m xa\n- Bay theo l\u1ED9 tr\xECnh l\u1EADp tr\xECnh s\u1EB5n,
+    b\xE1m \u0111\u1ECBa h\xECnh (terrain-following)\n- D\u1EABn \u0111\u01B0\u1EDDng
+    k\u1EBFt h\u1EE3p INS + GPS + so kh\u1EDBp \u0111\u1ECBa h\xECnh\n- Kh\xF4ng
+    \u0111i\u1EC1u khi\u1EC3n th\u1EE7 c\xF4ng th\u1EDDi gian th\u1EF1c sau khi ph\xF3ng\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Mang \u0111\u1EA7u
+    \u0111\u1EA1n n\u1ED5 m\u1EA1nh t\xEDch h\u1EE3p trong th\xE2n\n- Kh\xF4ng mang
+    payload trinh s\xE1t \u0111\u1ED9c l\u1EADp\n- Ch\u1EE9c n\u0103ng ch\xEDnh:
+    t\u1EA5n c\xF4ng ch\xEDnh x\xE1c m\u1EE5c ti\xEAu c\u1ED1 \u0111\u1ECBnh tr\xEAn
+    m\u1EB7t \u0111\u1EA5t\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y \u0111\u1EE7: BGM-109
+    Tomahawk\n- Qu\u1ED1c gia ph\xE1t tri\u1EC3n/s\u1EA3n xu\u1EA5t: Hoa K\u1EF3\n-
+    Ph\xE2n lo\u1EA1i: T\xEAn l\u1EEDa h\xE0nh tr\xECnh t\u1EA5n c\xF4ng t\u1EA7m
+    xa (kh\xF4ng ph\u1EA3i UAV)"

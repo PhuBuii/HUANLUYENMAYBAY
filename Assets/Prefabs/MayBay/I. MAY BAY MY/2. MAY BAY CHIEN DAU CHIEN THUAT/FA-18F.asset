@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: FA-18F
+  m_EditorClassIdentifier: 
+  aircraftName: FA-18F
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/FA-18F.prefab
+  prefab: {fileID: 927577039994272656, guid: 57a0a169b73a7344e98a7bb0826f4ac6, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u b\u1EA7u d\u1EE5c; hai c\u1EEDa h\xFAt kh\xED
+    k\u1EB9p s\xE1t hai b\xEAn th\xE2n d\u01B0\u1EDBi c\xE1nh; c\xE1nh gi\u1EEFa
+    th\xE2n, c\xF3 g\xF3c c\xFAp; \u0111u\xF4i \u0111\u1EE9ng k\xE9p ng\u1EA3 ra
+    hai b\xEAn.\r\n- Nh\xECn ng\u1EEDa: \u0111\u1EA7u nh\u1ECDn; th\xE2n thon to,
+    2 \u1ED1ng x\u1EA3 \u0111\u1ED9ng c\u01A1 nh\xF4 ra sau \u0111u\xF4i; c\xE1nh
+    tam gi\xE1c, hai m\xFAt c\xE1nh l\u1EAFp 2 t\xEAn l\u1EEDa, \u0111u\xF4i ngang
+    h\xECnh v\xE1t t\xEAn.\r\n- Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn; bu\u1ED3ng
+    l\xE1i cao, th\xE2n thon \u0111\u1EC1u v\u1EC1 sau, \u0111u\xF4i \u0111\u1EE9ng
+    v\xE1t tr\u01B0\u1EDBc sau th\u1EB3ng \u0111\u1EE9ng, \u1ED1ng x\u1EA3 \u0111\u1ED9ng
+    c\u01A1 nh\xF4 ra sau \u0111u\xF4i\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\r\n-
+    T\u1ED5 bay: 1 ng\u01B0\u1EDDi (F/A-18F; 2ng\u01B0\u1EDDi).\r\n- Th\xE2n d\xE0i:
+    18,38m.\r\n- S\u1EA3i c\xE1nh: 13,62m.\r\n- Chi\u1EC1u cao: 4,66m.\r\n- \u0110\u1ED9ng
+    c\u01A1: 2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\r\n- Vmax: 2.138km/h; Vtb:
+    900 \u0111\u1EBFn 1.000km/h (250 \u0111\u1EBFn 277m/s).\r\n- Hmax: 14.630m; Htb:
+    8.000 \u0111\u1EBFn 10.000m.\r\n- T\u1EA7m bay xa: 3.700km.\r\n- B\xE1n k\xEDnh
+    ho\u1EA1t \u0111\u1ED9ng: 1.400 \u0111\u1EBFn 1.700km.\r\n- Th\u1EDDi gian ho\u1EA1t
+    \u0111\u1ED9ng: 3 \u0111\u1EBFn 4h.\r\n3. V\u0169 kh\xED - trang b\u1ECB - s\u1EE9c
+    ch\u1EDF\r\n\"- 1 s\xFAng 20 ly 6 n\xF2ng; 6.000kg bom \u0111\u1EA1n, g\u1ED3m:
+    Bom GBU-10, GBU-12; ho\u1EB7c t\xEAn l\u1EEDa \"\"K - K\"\" lo\u1EA1i AIM-7 SideWinder
+    ho\u1EB7c AIM-9 Sparrow ho\u1EB7c \nAlM-120; ho\u1EB7c t\xEAn l\u1EEDa \"\"K-\u0110\"\"
+    AGM-65E, AGM-84.\"\r\n- Ra\u0111a quan s\xE1t APG- 65, thi\u1EBFt b\u1ECB b\xE1m
+    s\xE1t m\u1EE5c ti\xEAu b\u1EB1ng lade; h\u1EC7 th\u1ED1ng t\xE1c chi\u1EBFn
+    \u0111i\u1EC7n t\u1EED ALQ-165, ALQ-126, ALE-39.\r\n4. Ghi ch\xFA\r\n\"FIA-18E/F
+    l\xE0 m\xE1y bay chi\u1EBFn \u0111\u1EA5u \u0111a n\u0103ng do M\u1EF9 s\u1EA3n
+    xu\u1EA5t, ho\u1EA1t \u0111\u1ED9ng trong m\u1ECDi \u0111i\u1EC1u ki\u1EC7n th\u1EDDi
+    ti\u1EBFt, t\xEDnh c\u01A1 \u0111\u1ED9ng cao, \u0111\u01B0\u1EE3c trang b\u1ECB
+    cho t\xE0u \ns\xE2n bay v\xE0 h\u1EA3i qu\xE2n \u0111\xE1nh b\u1ED9. M\u1EF9
+    \u0111\xE3 s\u1EED d\u1EE5ng nhi\u1EC1u trong c\xE1c cu\u1ED9c chi\u1EBFn tranh
+    v\xF9ng V\u1ECBnh; C\xF4-s\xF4-v\xF4; \xC1p-ga-ni-xtan.\"\r"

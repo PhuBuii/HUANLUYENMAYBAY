@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: IL-78
+  m_EditorClassIdentifier: 
+  aircraftName: IL-78
+  category: "V\u1EADn t\u1EA3i"
+  address: Assets/Prefabs/MayBay/III. MAY BAY NGA/4. MAY BAY VAN TAI/IL-78.prefab
+  prefab: {fileID: 6200058197273733738, guid: 18dbbff6b627a204b9326f5f6ab1350d, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\n- Ngo\u1EA1i
+    h\xECnh gi\u1ED1ng Il-76, 4 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c\n- C\xE1nh
+    cao, \u0111u\xF4i ch\u1EEF T\n- G\u1EAFn pod ti\u1EBFp nhi\xEAn li\u1EC7u d\u01B0\u1EDBi
+    c\xE1nh/th\xE2n\n- Kh\xF4ng c\xF3 ramp h\xE0ng nh\u01B0 b\u1EA3n v\u1EADn t\u1EA3i
+    thu\u1EA7n\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\n- M\xE1y bay ti\u1EBFp d\u1EA7u
+    tr\xEAn kh\xF4ng\n- H\u1ED7 tr\u1EE3 ti\xEAm k\xEDch, n\xE9m bom, AWACS\n- K\xE9o
+    d\xE0i t\u1EA7m ho\u1EA1t \u0111\u1ED9ng cho \u0111\u1ED9i h\xECnh kh\xF4ng qu\xE2n\n-
+    Bay \u0111\u01B0\u1EDDng d\xE0i, tr\u1EF1c chi\u1EBFn h\u1EADu ph\u01B0\u01A1ng\n3.
+    V\u0169 kh\xED \u2013 trang b\u1ECB \u2013 s\u1EE9c ch\u1EDF\n- Kh\xF4ng mang
+    v\u0169 kh\xED\n- H\u1EC7 th\u1ED1ng b\u01A1m & c\u1EA7n ti\u1EBFp nhi\xEAn li\u1EC7u\n-
+    Mang nhi\xEAn li\u1EC7u s\u1ED1 l\u01B0\u1EE3ng l\u1EDBn\n- Avionics li\xEAn
+    l\u1EA1c \u2013 \u0111i\u1EC1u ph\u1ED1i bay\n4. Ghi ch\xFA\n- T\xEAn \u0111\u1EA7y
+    \u0111\u1EE7: Ilyushin Il-78\n- Qu\u1ED1c gia: Li\xEAn X\xF4 / Nga (Ilyushin)"

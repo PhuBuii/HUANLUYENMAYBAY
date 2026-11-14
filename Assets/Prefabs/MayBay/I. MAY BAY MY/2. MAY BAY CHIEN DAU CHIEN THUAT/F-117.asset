@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e22140efce451440b7b7cf580257395, type: 3}
+  m_Name: F-117
+  m_EditorClassIdentifier: 
+  aircraftName: F-117
+  category: "Chi\u1EBFn \u0111\u1EA5u"
+  address: Assets/Prefabs/MayBay/I. MAY BAY MY/2. MAY BAY CHIEN DAU CHIEN THUAT/F-117.prefab
+  prefab: {fileID: 4803176817809914173, guid: 5274d0c59fd51db4e9a9bea20fcfb90e, type: 3}
+  spawnEuler: {x: -90, y: 0, z: 0}
+  description: "1. \u0110\u1EB7c \u0111i\u1EC3m nh\u1EADn d\u1EA1ng\_\r\n- Nh\xECn
+    tr\u01B0\u1EDBc: \u0111\u1EA7u to, g\u1EA7n nh\u01B0 tam gi\xE1c; hai c\u1EEDa
+    h\xFAt kh\xED tr\xEAn hai b\xEAn th\xE2n tr\xEAn c\xE1nh; c\xE1nh d\u01B0\u1EDBi
+    th\xE2n, \u0111u\xF4i \u0111\u1EE9ng k\xE9p ng\u1EA3 ra hai b\xEAn.\_\r\n- Nh\xECn
+    ng\u1EEDa: \u0111\u1EA7u nh\u1ECDn; th\xE2n to li\u1EC1n c\xE1nh g\u1EA7n nh\u01B0
+    h\xECnh tam gi\xE1c, c\xE1nh v\xE1t t\xEAn, c\xE1nh \u0111u\xF4i v\xE1t t\xEAn.\_\r\n-
+    Nh\xECn ngang: \u0111\u1EA7u nh\u1ECDn d\xE0i; bu\u1ED3ng l\xE1i nh\xF4 cao;
+    l\u01B0ng th\xE2n v\xE1t d\u1EA7n v\u1EC1 \u0111u\xF4i; \u0111u\xF4i \u0111\u1EE9ng
+    cao, ng\u1EA3 v\u1EC1 sau.\_\r\n2. T\xEDnh n\u0103ng c\u01A1 b\u1EA3n\_\r\n-
+    T\u1ED5 bay: 1 ng\u01B0\u1EDDi.\_\r\n- S\u1EA3i c\xE1nh: 13,20m.\_\r\n- Th\xE2n
+    d\xE0i: 20,08m.\_\r\n- Chi\u1EC1u cao: 3,78m.\_\r\n- \u0110\u1ED9ng c\u01A1:
+    2 \u0111\u1ED9ng c\u01A1 ph\u1EA3n l\u1EF1c.\_\r\n- Vmax: 2.380km/h; Vtb: 900km/h
+    (250m/s).\r\n - Hmax: 15.000m; Htb: 3.000 \u0111\u1EBFn 7.000m.\_\r\n- T\u1EA7m
+    bay xa: 3.000km.\_\r\n- B\xE1n k\xEDnh ho\u1EA1t \u0111\u1ED9ng: 1.056km\r\n
+    - Th\u1EDDi gian ho\u1EA1t \u0111\u1ED9ng: 6 \u0111\u1EBFn 8h. \r\n3. V\u0169
+    kh\xED - trang b\u1ECB - s\u1EE9c ch\u1EDF\r\n- 2 t\xEAn l\u1EEDa \"K - \u0110\"
+    lo\u1EA1i AGM-65 ho\u1EB7c t\xEAn l\u1EEDa ch\u1ED1ng ra\u0111a AGM-88 ho\u1EB7c
+    t\xEAn l\u1EEDa \"K - K\" AIM-9; 2 bom BLU-109B ho\u1EB7c bom GBU-10, GBU-27,
+    c\xE1c bom \u0111i\u1EC1u khi\u1EC3n b\u1EB1ng lade.\_\r\n- Rada \u0111o cao
+    b\u1EAFt m\u1EE5c ti\xEAu b\u1EB1ng quang \u0111i\u1EC7n t\u1EED; quan s\xE1t
+    b\u1EB1ng Xenx\u01A1 h\u1ED3ng ngo\u1EA1i.\_\r\n4. Ghi ch\xFA\_\r\nF-117A l\xE0
+    m\xE1y bay chi\u1EBFn \u0111\u1EA5u t\xE0ng h\xECnh do M\u1EF9 s\u1EA3n xu\u1EA5t
+    \u0111\xE3 \u0111\u01B0\u1EE3c s\u1EED d\u1EE5ng trong c\xE1c cu\u1ED9c chi\u1EBFn
+    tranh Pa-ra-ma, I-r\u1EAFc, C\xF4-s\xF4-v\xF4, \xC1p-ga-ni-xtan.\_\r"
